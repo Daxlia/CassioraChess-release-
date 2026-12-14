@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "Nederlands"
+  },
+  "app": {
+    "startFailed": "CaissoraChess kon niet starten: {error}",
+    "viewFailed": "Dit onderdeel kon niet worden geladen: {error}",
+    "dbRecovered": "Je gegevensbestand was beschadigd. Het is apart gezet als {name} en er is een nieuw bestand gemaakt.",
+    "dbTemporary": "Caissora kan niet schrijven naar {name}. Je wijzigingen worden in deze sessie niet opgeslagen.",
+    "dataNoticeTitle": "Je gegevens",
+    "gotIt": "Begrepen"
+  },
+  "nav": {
+    "label": "Hoofdnavigatie",
+    "play": "Spelen",
+    "training": "Training",
+    "academy": "Academie",
+    "themes": "Thema’s",
+    "settings": "Instellingen",
+    "archive": "Archief",
+    "bots": "Bots"
+  },
+  "common": {
+    "retry": "Opnieuw proberen",
+    "cancel": "Annuleren"
+  },
+  "board": {
+    "flip": "Bord draaien",
+    "view": {
+      "label": "Camera",
+      "reset": "Herstellen",
+      "top": "Hoog",
+      "low": "Laag",
+      "hint": "Sleep het frame of de achtergrond om te draaien en te kantelen · scrollen of knijpen om te zoomen · dubbelklik op de achtergrond om te resetten",
+      "expand": "Vergroten",
+      "collapse": "Sluiten"
+    }
+  },
+  "piece": {
+    "queen": "Dame",
+    "rook": "Toren",
+    "bishop": "Loper",
+    "knight": "Paard",
+    "pawn": "Pion"
+  },
+  "replay": {
+    "start": "Begin",
+    "first": "Eerste zet",
+    "prev": "Vorige zet",
+    "next": "Volgende zet",
+    "last": "Laatste zet"
+  },
+  "play": {
+    "tab": {
+      "game": "Partij",
+      "archive": "Mijn partijen",
+      "tournaments": "Toernooien"
+    },
+    "moves": "Zetten",
+    "vsEngine": "Speel tegen Stockfish",
+    "engine": "Engine",
+    "you": "Jij",
+    "newGame": "Nieuwe partij",
+    "start": "Partij starten",
+    "resign": "Opgeven",
+    "offerDraw": "Remise aanbieden",
+    "undo": "Zet terugnemen",
+    "engineStarting": "Engine wordt gestart…",
+    "pressNew": "Druk op “Nieuwe partij” om te beginnen.",
+    "strength": "Sterkte van de engine",
+    "strengthElo": "Beperkt tot Elo {elo}",
+    "fullStrength": "Volle sterkte",
+    "eloNote": "Door de engine opgegeven bereik {min}–{max}. Dit is een instelling van de engine, geen officiële rating.",
+    "noEloSupport": "Deze versie van de engine kan haar sterkte niet beperken.",
+    "color": "Jouw kleur",
+    "white": "Wit",
+    "black": "Zwart",
+    "random": "Willekeurig",
+    "timeControl": "Bedenktijd",
+    "minutes": "Minuten",
+    "increment": "Increment (s)",
+    "tc": {
+      "bullet": "Bullet",
+      "blitz": "Blitz",
+      "rapid": "Rapid",
+      "classical": "Klassiek",
+      "unlimited": "Zonder klok",
+      "custom": "Aangepast"
+    },
+    "promoteTitle": "Promoveren tot",
+    "draw": "Remise",
+    "youWon": "Je hebt gewonnen",
+    "youLost": "Je hebt verloren",
+    "result": {
+      "checkmate": "schaakmat",
+      "stalemate": "pat",
+      "insufficient": "onvoldoende materiaal",
+      "fifty": "vijftigzettenregel",
+      "threefold": "driemaal dezelfde stelling",
+      "resigned": "opgave",
+      "timeout": "tijdsoverschrijding",
+      "agreed": "remise overeengekomen"
+    },
+    "drawDeclined": "De engine sloeg de remise af.",
+    "saveFailed": "De partij kon niet worden opgeslagen: {error}",
+    "adaptive": "Sterkte aanpassen aan mijn resultaten",
+    "adaptiveNote": "Voorgesteld op basis van je recente partijen: Elo {elo}",
+    "personality": {
+      "label": "Persoonlijkheid van de tegenstander",
+      "hint": "De engine kiest alleen uit zetten die weinig kosten; de persoonlijkheid kiest de zet die bij haar karakter past.",
+      "neutral": "Neutraal (beste zet)",
+      "random": "Elke partij willekeurig",
+      "aggressive": "Agressief",
+      "defensive": "Defensief",
+      "positional": "Positioneel",
+      "tactical": "Tactisch",
+      "unpredictable": "Onvoorspelbaar"
+    },
+    "reviewGame": "Partij beoordelen",
+    "weakNote": "Onder 1320 speelt de engine bewust als een beginner (willekeurige fouten). Deze niveaus zijn een schatting, geen gemeten rating.",
+    "bot": {
+      "label": "Tegenstander-bot",
+      "none": "Standaardengine"
+    },
+    "level": {
+      "title": "Hoe sterk ben je?",
+      "intro": "Kies een beginniveau. Je kunt het altijd wijzigen in de partij-instellingen. Heb je al een Elo, vul die dan hieronder in.",
+      "beginner": "Beginner",
+      "casual": "Gelegenheidsspeler",
+      "club": "Clubspeler",
+      "strong": "Sterke speler",
+      "custom": "Ik heb al een Elo",
+      "customHint": "Tussen {min} en {max}",
+      "skip": "Overslaan",
+      "useCustom": "Mijn Elo gebruiken"
+    }
+  },
+  "archive": {
+    "mine": "Mijn partijen",
+    "empty": "Nog geen opgeslagen partijen, speel een partij uit bij Spelen en die verschijnt hier.",
+    "pick": "Kies een partij om hem terug te spelen.",
+    "win": "Winst",
+    "loss": "Verlies",
+    "unfinished": "Onvoltooid",
+    "subtitle": "Beroemde partijen en toernooiuitzendingen, met terugspelen, engine-analyse en “wat als”.",
+    "tab": {
+      "historical": "Historische partijen",
+      "mine": "Mijn partijen",
+      "dna": "Schaak-DNA"
+    },
+    "back": "Terug naar de lijst",
+    "matches": "{n} partijen",
+    "noMatch": "Geen enkele partij past bij deze filters.",
+    "searchPlaceholder": "Speler of evenement",
+    "yearMin": "Vanaf jaar",
+    "yearMax": "Tot jaar",
+    "minElo": "Minimale Elo (van een van beide spelers)",
+    "result": "Uitslag",
+    "anyResult": "Elke uitslag",
+    "source": "Bron",
+    "allSources": "Alle bronnen",
+    "licence": "Licentie",
+    "round": "Ronde",
+    "original": "Originele partij op Lichess",
+    "sources": "Partijcollecties",
+    "aboutTitle": "Wat is dit?",
+    "about": "Echte partijen, gespeeld door meesters en in toptoernooien. Klik op een partij om hem zet voor zet terug te spelen, door de engine te laten analyseren of “wat als” te proberen vanuit elke stelling.",
+    "aboutMore": "Er zijn slechts enkele beroemde partijen opgenomen. Om er duizenden bij te krijgen, gebruik je links “Meer partijen toevoegen” (dit downloadt telkens één maand aan toernooipartijen).",
+    "whiteWins": "Wit won",
+    "blackWins": "Zwart won",
+    "drawn": "Remise",
+    "unknownResult": "Onvoltooid",
+    "moves": "zetten",
+    "broadcasts": "Lichess-toernooiuitzendingen",
+    "gamesCount": "{n} partijen",
+    "manage": "Toon de {n} geïnstalleerde bestanden",
+    "addMore": "Meer partijen toevoegen",
+    "broadcastText": "Toernooipartijen van Lichess Broadcasts (CC BY-SA 4.0): één bestand per maand, 1–30 MB. Partijen worden zet voor zet gecontroleerd en het originele bestand blijft onaangetast.",
+    "month": "Maand",
+    "download": "Downloaden",
+    "imported": "{month}: {games} partijen geïmporteerd ({skipped} overgeslagen omdat ze ongeldig zijn of geen standaardschaak betreffen)."
+  },
+  "training": {
+    "subtitle": "Oefen openingen en los puzzels op, alles draait op dit apparaat.",
+    "openings": "Openingenverkenner",
+    "puzzles": "Puzzels",
+    "memory": "Openingsgeheugen",
+    "help": {
+      "openings": "Blader door duizenden openingen met naam, bekijk de zetten op het bord en oefen ze zelf.",
+      "memory": "Gespreid herhalen van de openingen die je hebt opgeslagen: de app vraagt het je opnieuw vlak voordat je het zou vergeten.",
+      "puzzles": "Tactiekpuzzels uit echte partijen, te filteren op thema en moeilijkheid."
+    }
+  },
+  "openings": {
+    "preparing": "Openingendatabase wordt voorbereid…",
+    "downloading": "Openingen downloaden… {kb} KB",
+    "failed": "De openingendatabase kon niet worden voorbereid: {error}",
+    "searchPlaceholder": "Zoek op naam of ECO-code",
+    "savedOnly": "Alleen opgeslagen",
+    "noResults": "Geen enkele opening past bij je zoekopdracht.",
+    "noSaved": "Je hebt geen opgeslagen openingen.",
+    "pick": "Kies een opening om de variant te zien.",
+    "save": "Opslaan in bibliotheek",
+    "remove": "Uit bibliotheek verwijderen",
+    "practice": {
+      "title": "Deze opening oefenen",
+      "guided": "Begeleid oefenen",
+      "recall": "Uit het hoofd oefenen",
+      "go": "Jouw zet.",
+      "hint": "Hint tonen",
+      "correct": "Juist: dat is de theoriezet.",
+      "illegal": "Die zet is niet toegestaan.",
+      "deviation": "Toegestaan, maar geen onderdeel van deze variant. De variant gaat verder met {move}.",
+      "complete": "Variant voltooid.",
+      "doneTitle": "Opening voltooid!",
+      "doneText": "Je hebt de hele {name}-variant foutloos gespeeld.",
+      "again": "Opnieuw oefenen",
+      "notBook": "Niet de theoriezet"
+    }
+  },
+  "academy": {
+    "subtitle": "{done} van {total} lessen voltooid.",
+    "completed": "Voltooid",
+    "steps": "{n} stappen",
+    "back": "Lessen",
+    "next": "Volgende",
+    "finish": "Les afronden",
+    "correct": "Juist!",
+    "tryAgain": "Net niet: probeer het nog eens.",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "Basis van schaakmat",
+        "summary": "Geef mat met een toren en een dame.",
+        "s1": "Schaakmat beëindigt de partij: de koning staat schaak en kan niet ontsnappen, de aanval niet blokkeren en de aanvaller niet slaan.",
+        "s2": "Dit is een achterrijmat. De toren geeft schaak langs de eerste rij en de zwarte koning zit opgesloten achter zijn eigen pionnen.",
+        "s3": "Jouw beurt: de zwarte koning is ingesloten door zijn pionnen. Vind het schaakmat in één zet.",
+        "s4": "Koning en dame werken samen. Vind de zet die de koning schaak geeft terwijl hij de dame niet kan slaan."
+      },
+      "forks": {
+        "title": "Vorken",
+        "summary": "Val met een paard twee stukken tegelijk aan.",
+        "s1": "Een vork is een zet die twee of meer vijandelijke stukken tegelijk aanvalt. Paarden zijn hier uitstekend in omdat ze springen.",
+        "s2": "Het paard op f7 geeft schaak en valt tegelijk de dame aan. Zwart moet de koning redden en daarna slaat Wit de dame.",
+        "s3": "Vind de paardzet die zowel de koning als de dame aanvalt."
+      },
+      "opening-principles": {
+        "title": "Openingsprincipes",
+        "summary": "Beheers het centrum en ontwikkel je stukken.",
+        "s1": "Strijd in de opening om het centrum, ontwikkel je paarden en lopers en breng je koning in veiligheid.",
+        "s2": "Speel een goede eerste zet die om het centrum strijdt of een stuk ontwikkelt.",
+        "s3": "Zwart heeft ruimte genomen in het centrum. Ontwikkel een paard richting het centrum.",
+        "s4": "Goed gedaan. Onthoud: centrum, ontwikkeling, veilige koning."
+      },
+      "pawns": {
+        "title": "Pawns",
+        "summary": "How pawns move, capture and promote.",
+        "s1": "Pawns move straight ahead one square, or two from their starting square. They capture one square diagonally forward. A pawn that reaches the last rank becomes a queen (or another piece).",
+        "s2": "Capture the black pawn with your pawn. Pawns capture diagonally.",
+        "s3": "Push the pawn to the last rank to promote it to a queen."
+      },
+      "rook-bishop": {
+        "title": "Rook and bishop",
+        "summary": "Straight lines and diagonals.",
+        "s1": "The rook moves in straight lines along ranks and files. The bishop moves along diagonals and always stays on the same colour of square. Neither can jump over pieces.",
+        "s2": "The black pawn is undefended. Capture it with the rook.",
+        "s3": "Capture the knight with your bishop along the diagonal."
+      },
+      "knight": {
+        "title": "The knight",
+        "summary": "The only piece that jumps.",
+        "s1": "The knight moves in an L shape: two squares in one direction and one to the side. It is the only piece that can jump over others.",
+        "s2": "Capture the pawn with your knight, and notice that it also gives check."
+      },
+      "queen": {
+        "title": "The queen",
+        "summary": "Rook and bishop in one.",
+        "s1": "The queen is the strongest piece. She moves like a rook and a bishop together: any number of squares in a straight line or along a diagonal.",
+        "s2": "Take the pawn on c3 with your queen, moving along the diagonal."
+      },
+      "castling": {
+        "title": "Castling",
+        "summary": "Safety for the king, activity for the rook.",
+        "s1": "Castling moves the king two squares toward a rook, and the rook jumps to the other side of the king. You can only castle if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "s2": "Castle kingside: move the king two squares toward the h1 rook."
+      },
+      "en-passant": {
+        "title": "En passant",
+        "summary": "The special pawn capture.",
+        "s1": "If a pawn moves two squares and lands next to an enemy pawn, that pawn may capture it as if it had moved only one square. You must do it right away or the chance is lost.",
+        "s2": "Black just played d7-d5. Capture the pawn en passant."
+      },
+      "hanging": {
+        "title": "Free pieces",
+        "summary": "Look for pieces nobody defends.",
+        "s1": "Before every move ask: what is attacked, and what is undefended? A piece that is attacked and not defended is free to take.",
+        "s2": "Black left the queen undefended. Take it."
+      },
+      "pins": {
+        "title": "Pins",
+        "summary": "A piece that cannot move.",
+        "s1": "A pin attacks a piece that has something more valuable behind it. If the piece behind is the king, the pinned piece cannot legally move at all.",
+        "s2": "Pin the knight to the black king with your bishop."
+      },
+      "discovered": {
+        "title": "Discovered attacks",
+        "summary": "Move one piece, attack with another.",
+        "s1": "A discovered attack happens when you move a piece out of the way and reveal an attack from the piece behind it. If the revealed attack is a check, the moving piece gets a free hand.",
+        "s2": "Capture the queen with the knight. The rook then gives check on the e-file."
+      },
+      "mate-in-one": {
+        "title": "Mate in one",
+        "summary": "Two rooks and the ladder.",
+        "s1": "Two rooks can drive a king to the edge. One rook cuts off a rank, the other delivers the check on the next one.",
+        "s2": "Find the checkmate in one move."
+      },
+      "stalemate": {
+        "title": "Stalemate",
+        "summary": "The draw you must avoid.",
+        "s1": "If the player to move has no legal move and is not in check, the game is a draw by stalemate. When you are winning, always make sure your opponent still has a move, unless you give checkmate.",
+        "s2": "Find the checkmate, and be careful: most queen moves here are stalemate."
+      },
+      "skewer": {
+        "title": "Skewer",
+        "summary": "Attack a valuable piece and win what hides behind it.",
+        "s1": "A skewer is a pin in reverse: you attack a valuable piece in a line, it has to move, and you capture the piece behind it. Rooks, bishops and queens skewer along lines.",
+        "s3": "Check the king along the file so the queen behind it falls."
+      },
+      "double-attack": {
+        "title": "Double attack",
+        "summary": "One move, two threats: the opponent can only answer one.",
+        "s1": "A double attack makes two threats at once. The queen is the classic piece for it because it attacks in every direction. Look for moves that check the king and attack another piece at the same time.",
+        "s2": "Check the king and attack the rook at the same time."
+      },
+      "back-rank": {
+        "title": "Back-rank mate",
+        "summary": "A king trapped behind its own pawns is easy prey for a rook.",
+        "s1": "If a king has no escape squares because its own pawns block the second rank, a rook or queen check on the first rank can be checkmate. Make a flight square (a luft) in your own games.",
+        "s2": "Deliver checkmate on the back rank.",
+        "s3": "Capture the rook with check. Is it checkmate?"
+      },
+      "smothered-mate": {
+        "title": "Smothered mate",
+        "summary": "A knight checkmates a king surrounded by its own pieces.",
+        "s1": "The knight is the only piece that jumps. When the king is boxed in by its own pieces, a knight check can be mate. This is called a smothered mate.",
+        "s2": "Find the smothered mate with the knight."
+      },
+      "ladder-mate": {
+        "title": "Two-rook mate",
+        "summary": "Two rooks push the king to the edge one rank at a time.",
+        "s1": "With two rooks you can checkmate by the ladder method: one rook cuts off a rank, the other gives check, and you climb up the board. Never put a rook where the king can take it.",
+        "s2": "Checkmate in one with the second rook.",
+        "s3": "Cut off the king by moving a rook to the next rank safely."
+      },
+      "queen-mate": {
+        "title": "King and queen mate",
+        "summary": "Win with a queen by shrinking the king's space.",
+        "s1": "With king and queen against a lone king, bring your own king close. A queen a knight's move away from the enemy king restricts it without risk of stalemate. Always check that the enemy has a legal move before you play.",
+        "s2": "Checkmate in one.",
+        "s3": "Do not stalemate. Which queen move restricts the king and keeps it moving?"
+      },
+      "opposition": {
+        "title": "Opposition",
+        "summary": "Kings face each other: the player who must move gives way.",
+        "s1": "Kings can never touch. When they face each other with one square between them, the player who has to move must step aside. This is the opposition, and it decides most king and pawn endings.",
+        "s2": "Bring the king beside the pawn so it can advance safely."
+      },
+      "square-rule": {
+        "title": "The rule of the square",
+        "summary": "Can the king catch the passed pawn? Draw a square.",
+        "s1": "To know whether a king can catch a passed pawn, imagine a square from the pawn to its promotion rank. If the king can step into that square, it catches the pawn. If not, the pawn promotes.",
+        "s2": "Black's king is outside the square. Push the pawn."
+      },
+      "pin-win": {
+        "title": "Winning a pinned piece",
+        "summary": "Attack a pinned piece again and again.",
+        "s1": "A pinned piece cannot move without exposing something more valuable. Add attackers to it and win it. The pawn is a great attacker because it is cheap.",
+        "s2": "The knight is pinned to its king. Attack it with a pawn."
+      },
+      "center-control": {
+        "title": "Control the center",
+        "summary": "Pawns and pieces in the center see more of the board.",
+        "s1": "The four central squares (d4, e4, d5, e5) give your pieces the most freedom. Begin with a central pawn move.",
+        "s2": "Play a good first move."
+      },
+      "develop": {
+        "title": "Develop your pieces",
+        "summary": "Bring pieces out before you attack.",
+        "s1": "Every move in the opening should add a piece to the game. Knights before bishops, and avoid moving the same piece twice or sending the queen out early.",
+        "s2": "Develop a piece."
+      },
+      "scholars-mate": {
+        "title": "Scholar's mate",
+        "summary": "The fastest trap, and how to avoid it.",
+        "s1": "The queen and bishop attack f7 (or f2) together. Against beginners it works. If you defend correctly it just loses time for the attacker. Defend f7 early.",
+        "s2": "Finish the Scholar's mate.",
+        "s3": "You are Black. Stop the threat on f7."
+      },
+      "fools-mate": {
+        "title": "Fool's mate",
+        "summary": "The shortest game in chess, and a lesson about the king's diagonal.",
+        "s1": "After 1.f3 e5 2.g4 the black queen finds checkmate on h4. Opening the diagonal to your own king is dangerous. Keep an eye on your king's diagonals.",
+        "s2": "Black to move: checkmate."
+      },
+      "safe-move": {
+        "title": "Check before you move",
+        "summary": "Checks, captures, threats: the habit that avoids blunders.",
+        "s1": "Before every move ask three things. What does my opponent threaten? Is my piece safe on the square I am moving to? Can I capture something for free? Most beginner losses are one unprotected piece.",
+        "s2": "The queen is unprotected. Capture it."
+      },
+      "piece-values": {
+        "title": "Piece values",
+        "summary": "Pawn 1, knight 3, bishop 3, rook 5, queen 9.",
+        "s1": "Use points to judge trades: pawn 1, knight 3, bishop 3, rook 5, queen 9. A rook for a knight and a pawn is a loss. Trade when you are ahead and avoid it when you are behind. Two bishops together are worth a bit more.",
+        "s2": "Capture the rook with your bishop. A bishop (3) for a rook (5) wins material."
+      },
+      "pawn-structure": {
+        "title": "Pawn structure",
+        "summary": "Doubled, isolated and passed pawns.",
+        "s1": "Pawns cannot move backwards, so their structure is a long-term fact. Doubled pawns (two on a file) and isolated pawns (no friendly pawn on adjacent files) are weak. A passed pawn (no enemy pawn in front or beside it) is a strength: push it.",
+        "s2": "The pawn is passed. Push it."
+      },
+      "draws": {
+        "title": "Ways a game can be drawn",
+        "summary": "Stalemate, repetition, fifty moves and dead positions.",
+        "s1": "A game is drawn by agreement, by stalemate (no legal move and not in check), by threefold repetition, by the fifty-move rule (fifty moves without a capture or pawn move), or when neither side can possibly win, like king against king. Learn to use these when you are worse.",
+        "s2": "This is stalemate: Black is not in check but has no legal move. It is a draw."
+      },
+      "discovered-check": {
+        "title": "Discovered check",
+        "summary": "Move one piece, and another one gives check.",
+        "s1": "In a discovered check you move a piece out of the way of a rook, bishop or queen behind it. The moving piece can attack something at the same time, so the opponent cannot answer both.",
+        "s2": "Move the knight with a discovered check that also wins the queen."
+      },
+      "mate-in-two": {
+        "title": "Mate in two",
+        "summary": "Plan two moves ahead: check, then finish.",
+        "s1": "A mate in two means you move, the opponent replies and then you checkmate, whatever they do. Look first at forcing moves: checks that leave few answers.",
+        "s2": "White mates in two. Find the first move, a check that leaves the king one escape."
+      }
+    },
+    "tab": {
+      "lessons": "Lessen",
+      "scenarios": "Scenario’s",
+      "campaigns": "Campagnes"
+    },
+    "yourMove": "Jij bent aan zet met {side}. Tik op een stuk en dan op het doelveld.",
+    "hint": "Toon een hint"
+  },
+  "themes": {
+    "subtitle": "Borden en stukken zijn onafhankelijk: combineer elk bord met elke stukkenset. Thema’s zijn gewone bestanden die je kunt importeren.",
+    "tab": {
+      "gallery": "Galerij",
+      "create": "Maken"
+    },
+    "import": "Thema importeren",
+    "dropHint": "of sleep een .cctheme-bestand ergens op deze pagina",
+    "installed": "Thema “{name}” geïnstalleerd",
+    "importFailed": "Dit thema kan niet worden geïnstalleerd",
+    "nowUsing": "Nu in gebruik",
+    "nowBoard": "Bord",
+    "nowPieces": "Stukken",
+    "demo": "Animatiedemo afspelen",
+    "demoHint": "Zetten, slagen en effecten volgen het gekozen thema.",
+    "hoverHint": "Beweeg over een kaart om de animaties te zien.",
+    "filter": {
+      "all": "Alle",
+      "complete": "Bord + stukken",
+      "boards": "Borden",
+      "pieces": "Stukken",
+      "imported": "Geïmporteerd"
+    },
+    "use": "Dit thema gebruiken",
+    "useBoard": "Als bord gebruiken",
+    "usePieces": "Als stukken gebruiken",
+    "inUse": "In gebruik",
+    "boardInUse": "Bord in gebruik",
+    "piecesInUse": "Stukken in gebruik",
+    "remove": "Verwijderen",
+    "removeTitle": "Thema verwijderen?",
+    "removeBody": "“{name}” wordt van dit apparaat verwijderd. Je partijen blijven ongemoeid.",
+    "removed": "Thema verwijderd",
+    "by": "door {author}",
+    "license": "Licentie: {license}",
+    "empty": "Geen enkel thema past bij dit filter.",
+    "badge": {
+      "board": "Bord",
+      "pieces": "Stukken",
+      "tilt": "3D-weergave",
+      "animated": "Geanimeerd",
+      "hd": "HD-texturen",
+      "imported": "Geïmporteerd"
+    },
+    "studio": {
+      "warnTitle": "Bewust een eenvoudig hulpmiddel",
+      "warnBody": "Deze studio bouwt bordthema’s van kleuren, verlopen, je eigen texturen en de ingebouwde effecten. Het is niet de beste manier om thema’s te maken en je kunt er geen 3D-stukmodellen, geanimeerde stukken of gerenderde stukken mee maken: daarvoor heb je een teksteditor voor theme.json en kunsttools zoals Blender nodig. Gebruik het om te beginnen en het formaat te leren kennen.",
+      "previewNote": "Het voorbeeld gebruikt je huidige stukken.",
+      "identity": "Identiteit",
+      "name": "Naam",
+      "id": "Thema-ID",
+      "author": "Auteur",
+      "license": "Licentie",
+      "description": "Beschrijving",
+      "squares": "Velden",
+      "light": "Lichte velden",
+      "dark": "Donkere velden",
+      "lightTex": "Lichte textuur",
+      "darkTex": "Donkere textuur",
+      "chooseImage": "Afbeelding kiezen",
+      "clearImage": "Afbeelding verwijderen",
+      "gloss": "Glans",
+      "bevel": "Afschuining",
+      "grid": "Gloeiende rasterlijnen",
+      "gridColor": "Rasterkleur",
+      "frame": "Rand",
+      "frameWidth": "Randbreedte",
+      "frameColor": "Randkleur",
+      "frameTex": "Randtextuur",
+      "glow": "Gloeiende rand",
+      "glowColor": "Gloedkleur",
+      "scene": "Scène",
+      "bg1": "Achtergrond midden",
+      "bg2": "Achtergrond rand",
+      "tilt": "3D-kanteling",
+      "highlights": "Markeringen",
+      "hlStyle": "Stijl",
+      "hlFill": "Vulling",
+      "hlRing": "Ring",
+      "hlGlow": "Gloed",
+      "hlLast": "Laatste zet",
+      "hlSel": "Geselecteerd veld",
+      "effects": "Effecten",
+      "particles": "Deeltjes",
+      "pNone": "Geen",
+      "pSnow": "Sneeuw",
+      "pEmbers": "Gloeiende as",
+      "pSparkles": "Vonken",
+      "sweep": "Lichtveeg",
+      "vignette": "Vignet",
+      "install": "Installeren en als bord gebruiken",
+      "download": ".cctheme downloaden",
+      "needName": "Geef je thema eerst een naam en een geldige id (kleine letters, cijfers, streepjes).",
+      "bigImage": "Deze afbeelding is groter dan 6 MB.",
+      "installedOk": "Geïnstalleerd en in gebruik.",
+      "guideTitle": "Hoe thema’s werken",
+      "guideFormat": "Een thema is een .cctheme-bestand: een ZIP-archief met een theme.json in de root plus afbeeldingen (png, webp, jpg, svg). Het is puur declaratief: geen code van welke aard dan ook. Alles wordt bij het importeren gevalideerd: onbekende velden, waarden buiten het bereik, onveilige paden, nepafbeeldingen en te grote bestanden worden met een nauwkeurige melding geweigerd.",
+      "guideFieldsTitle": "Belangrijkste velden van theme.json (formaat 1)",
+      "guideFields": "format (moet 1 zijn), id, name, version (1.0.0), author, license, description. Daarna board en/of pieces.\nboard.view.tilt: camerahelling in graden (0 = bovenaanzicht; boven 0 rendert de app een echte 3D-scène). board.lighting: belichting, omgeving (reflecties), kleuren van hoofd- en opvullicht. board.scene: achtergrond. board.frame: breedte in velden, verf, afschuining, gloed. board.squares.light / dark: kleur, verloop of textuur, plus glans, afschuining, raster. board.highlights: stijl fill / ring / glow en kleuren. board.ambient: veeg, deeltjes, vignet.\npieces.model: 3D-Staunton-stukken met witte en zwarte materialen. Of pieces.source: afbeeldingssprites met een padpatroon dat {piece} bevat (wK, bQ…) en eventueel {res} (1x, 2x, 4x), plus baseSize, scale, anchor, offsetY, frames. Beide soorten accepteren shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) en capture (fade / burst / shatter / dissolve).",
+      "guide3dTitle": "Zo maak je een 3D-thema (de studio kan het niet)",
+      "guide3d": "Echte 3D is ingebouwd: wanneer een thema pieces.model gebruikt, of het bord een kanteling boven 0 heeft, rendert de app een echte WebGL-scène met perspectiefcamera, lichten, schaduwen en reflecties.\n1. Procedurele stukken. Stel in theme.json pieces.model in als een object met stijl staunton, een wit en een zwart materiaal en een optionele schaal. Een materiaal accepteert color, metalness, roughness, clearcoat, transmission (glas), ior, emissive, emissiveIntensity en opacity. Gepolijst goud: metalness 1, roughness 0.2. Glas: transmission 0.9, roughness 0.05. Ivoor: roughness 0.3, clearcoat 0.6.\n2. Scène. board.view.tilt (0 tot 65 graden) bepaalt hoe ver de camera uit het bovenaanzicht kantelt. board.lighting bepaalt belichting, reflecties en de kleuren van hoofd- en opvullicht. De velden, de rand en de glans komen uit wat je aanlevert: schilder twee naadloze veldtexturen van 1024 px (lichte en donkere velden) en één voor de rand.\n3. Animatie: pieces.idle, pieces.motion (slide, arc of hop, met spoor en inslagringen), pieces.capture (fade, burst, shatter, dissolve), board.ambient (deeltjes, lichtveeg) en board.frame.glow.\n4. Je eigen gemodelleerde stukken (Blender of een ander 3D-programma): render de 12 stukken als transparante afbeeldingen vanuit één camera op 1024, 512 en 256 px naar pieces/4x, pieces/2x en pieces/1x, met de namen wP, wN, wB, wR, wQ, wK, bP … bK. Stel pieces.source in op pieces/{res}/{piece}.webp, resolutions op [\"1x\",\"2x\",\"4x\"], baseSize op 256 en anchor.y op de plek in de afbeelding waar de voet staat. Bak geen schaduw mee. Ze staan als billboards in de 3D-scène met een zachte schaduw. Render voor geanimeerde stukken één horizontale strook met frames per stuk en stel pieces.frames en pieces.idle.style in op frames.\n5. Zip de inhoud van de map (theme.json in de root van het archief, niet in een submap), hernoem het bestand naar .cctheme en importeer het. Als er iets mis is, vertelt de import je precies wat.\nLimieten: 64 MB per archief, afbeeldingen tot 8192 px en 36 megapixel, alleen png / webp / jpg / svg. Eigen 3D-meshes (glTF) en shaders maken geen deel uit van formaat 1: een meshloader heeft een eigen beveiligingsreview nodig, dus vandaag worden alleen het procedurele Staunton-model en sprites geaccepteerd."
+    }
+  },
+  "settings": {
+    "appearance": "Uiterlijk",
+    "colorMode": "Kleurmodus",
+    "modeSystem": "Systeem volgen",
+    "modeLight": "Licht",
+    "modeDark": "Donker",
+    "accent": "Accentkleur",
+    "reduceMotion": "Beweging en effecten beperken",
+    "qualityLabel": "Beeldkwaliteit",
+    "qualityAuto": "Automatisch",
+    "qualityHigh": "Hoog",
+    "qualityLow": "Laag (bespaart geheugen en batterij)",
+    "qualityHint": "Beperkt de pixeldichtheid van het bord.",
+    "language": "Taal",
+    "languageHint": "Huidig: {current}. Systeemtaal: {system}. Er zijn nog geen vertalingen geïnstalleerd; Engels wordt gebruikt.",
+    "game": "Partij",
+    "defaultTc": "Standaard bedenktijd",
+    "allowUndo": "Zetten terugnemen toestaan",
+    "about": "Over",
+    "aboutText": "CaissoraChess is gratis, heeft geen advertenties en bewaart je gegevens op dit apparaat.",
+    "viewMode": "Bordweergave",
+    "viewAuto": "Thema volgen (2D of 3D)",
+    "view2d": "Altijd plat 2D",
+    "viewHint": "Plat 2D is zuiniger voor de batterij en voor oude grafische kaarten. Stukken die alleen in 3D bestaan, worden vervangen door de klassieke set.",
+    "languageOnline": "Talen met de markering “downloaden” worden eenmalig opgehaald uit de projectrepository en werken daarna offline.",
+    "languageOffline": "Je bent offline: alleen geïnstalleerde talen worden getoond.",
+    "data": {
+      "title": "Jouw gegevens",
+      "local": "Alles wat je maakt blijft op dit apparaat: partijen, analyses, puzzelresultaten, instellingen en geïmporteerde thema's. Geen accounts, geen advertenties, geen tracking.",
+      "network": "De app gaat alleen online als jij erom vraagt: puzzels, openingen of talen downloaden. Er wordt niets over jou verstuurd.",
+      "backup": "Met een back-up bewaar je een kopie of verhuis je naar een ander apparaat."
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "Oplossen",
+      "browse": "Bladeren",
+      "library": "Bibliotheek",
+      "stats": "Statistieken"
+    },
+    "noneTitle": "Nog geen puzzels gedownload",
+    "noneText": "De puzzels komen uit de Lichess-database. Download er een paar in de bibliotheek en ze werken offline.",
+    "openLibrary": "Bibliotheek openen",
+    "ratingMin": "Min. rating",
+    "ratingMax": "Max. rating",
+    "addTheme": "Thema toevoegen…",
+    "removeFilter": "Dit filter verwijderen",
+    "openingTag": "Openingstag (bijv. Sicilian_Defense)",
+    "savedOnly": "Alleen opgeslagen",
+    "unsolvedOnly": "Nog niet opgelost",
+    "matches": "{n} passende puzzels",
+    "noMatch": "Geen enkele puzzel in de gedownloade partities past bij deze filters.",
+    "pick": "Druk op “Volgende puzzel” om te beginnen.",
+    "rating": "Rating {n}",
+    "opponentMoves": "De tegenstander speelt…",
+    "yourMoveWhite": "Jouw zet: Wit is aan zet.",
+    "yourMoveBlack": "Jouw zet: Zwart is aan zet.",
+    "correct": "Juist! Ga zo door.",
+    "wrong": "Niet de juiste zet. Probeer het nog eens.",
+    "illegal": "Die zet is niet toegestaan.",
+    "solved": "Opgelost! 🎉",
+    "gaveUp": "Hier is de oplossing.",
+    "next": "Volgende puzzel",
+    "hint": "Hint",
+    "giveUp": "Oplossing tonen",
+    "save": "Puzzel opslaan",
+    "unsave": "Puzzel niet meer bewaren",
+    "loadMore": "Meer laden",
+    "libraryTitle": "Puzzelbibliotheek",
+    "libraryText": "{total} puzzels op dit apparaat.",
+    "download": "Downloaden",
+    "imported": "{rows} puzzels toegevoegd.",
+    "stat": {
+      "attempts": "Pogingen",
+      "solved": "Opgelost",
+      "clean": "Foutloos opgelost",
+      "streak": "Huidige reeks",
+      "avgTime": "Gemiddelde tijd",
+      "recentRating": "Rating van recent opgelost",
+      "saved": "Opgeslagen puzzels",
+      "byTheme": "Per thema",
+      "empty": "Los een paar puzzels op om je statistieken te zien."
+    },
+    "theme": {
+      "advancedPawn": "Vergevorderde pion",
+      "advantage": "Voordeel",
+      "anastasiaMate": "Anastasia-mat",
+      "arabianMate": "Arabisch mat",
+      "attackingF2F7": "Aanval op f2/f7",
+      "attraction": "Aantrekking",
+      "backRankMate": "Achterrijmat",
+      "balestraMate": "Balestra-mat",
+      "bishopEndgame": "Loperseindspel",
+      "blindSwineMate": "Blinde-zwijnenmat",
+      "bodenMate": "Boden-mat",
+      "capturingDefender": "Verdediger slaan",
+      "castling": "Rokade",
+      "clearance": "Vrijmaking",
+      "collinearMove": "Collineaire zet",
+      "cornerMate": "Hoekmat",
+      "crushing": "Verpletterend",
+      "defensiveMove": "Verdedigende zet",
+      "deflection": "Afleiding",
+      "discoveredAttack": "Ontdekte aanval",
+      "discoveredCheck": "Ontdekt schaak",
+      "doubleBishopMate": "Dubbelloper-mat",
+      "doubleCheck": "Dubbelschaak",
+      "dovetailMate": "Zwaluwstaartmat",
+      "enPassant": "En passant",
+      "endgame": "Eindspel",
+      "epauletteMate": "Epaulettenmat",
+      "equality": "Gelijkspel",
+      "exposedKing": "Blootgestelde koning",
+      "fork": "Vork",
+      "hangingPiece": "Hangend stuk",
+      "hookMate": "Haakmat",
+      "interference": "Interferentie",
+      "intermezzo": "Tussenzet",
+      "killBoxMate": "Killbox-mat",
+      "kingsideAttack": "Aanval op de koningsvleugel",
+      "knightEndgame": "Paardeneindspel",
+      "long": "Lange puzzel",
+      "master": "Meesterpartij",
+      "masterVsMaster": "Meester tegen meester",
+      "mate": "Mat",
+      "mateIn1": "Mat in 1",
+      "mateIn2": "Mat in 2",
+      "mateIn3": "Mat in 3",
+      "mateIn4": "Mat in 4",
+      "mateIn5": "Mat in 5",
+      "middlegame": "Middenspel",
+      "morphysMate": "Morphy-mat",
+      "oneMove": "Eenzetspuzzel",
+      "opening": "Opening",
+      "operaMate": "Opera-mat",
+      "pawnEndgame": "Pioneneindspel",
+      "pillsburysMate": "Pillsbury-mat",
+      "pin": "Penning",
+      "promotion": "Promotie",
+      "queenEndgame": "Dameneindspel",
+      "queenRookEndgame": "Dame-en-torenseindspel",
+      "queensideAttack": "Aanval op de damevleugel",
+      "quietMove": "Rustige zet",
+      "rookEndgame": "Torens eindspel",
+      "sacrifice": "Offer",
+      "short": "Korte puzzel",
+      "skewer": "Spies",
+      "smotheredMate": "Verstikt mat",
+      "superGM": "Super-GM-partij",
+      "swallowstailMate": "Zwaluwstaartmat",
+      "trappedPiece": "Ingesloten stuk",
+      "triangleMate": "Driehoeksmat",
+      "underPromotion": "Onderpromotie",
+      "veryLong": "Zeer lange puzzel",
+      "vukovicMate": "Vuković-mat",
+      "xRayAttack": "Röntgenaanval",
+      "zugzwang": "Zugzwang"
+    },
+    "getTitle": "Downloaden voor offline spelen",
+    "getText": "Kies hoeveel. Elke set is een willekeurige mix van moeilijkheden en thema's.",
+    "amount": "{n} puzzels",
+    "browseTitle": "Of kies ze een voor een",
+    "browseText": "Bekijk echte puzzels vooraf en download alleen wat je leuk vindt.",
+    "browseLoad": "Puzzels tonen",
+    "browseOthers": "Andere tonen",
+    "keepAll": "Alles getoonde downloaden",
+    "have": "Op dit apparaat",
+    "loading": "Laden…",
+    "removeAll": "Alle gedownloade puzzels verwijderen",
+    "remove": "Verwijderen"
+  },
+  "study": {
+    "white": "Wit",
+    "black": "Zwart",
+    "thinking": "De engine denkt na…",
+    "yourMove": "Jouw zet.",
+    "mateWhite": "Schaakmat: Wit wint.",
+    "mateBlack": "Schaakmat: Zwart wint.",
+    "drawn": "De partij is remise.",
+    "playWhite": "Vanaf hier spelen als Wit",
+    "playBlack": "Vanaf hier spelen als Zwart",
+    "hint": "Verplaats een willekeurig stuk op het bord om een andere zet te proberen (“wat als”): de engine antwoordt en je kunt vergelijken met de echte partij.",
+    "variation": "Variant vanaf zet {move}",
+    "engineReplies": "Antwoorden van de engine",
+    "level": "Enginelevel",
+    "levelMax": "Maximaal",
+    "compare": "Vergelijk met de partij",
+    "backToGame": "Terug naar de partij",
+    "compareNone": "De variant heeft nog niet dezelfde stelling bereikt als de partij. Speel nog een paar zetten.",
+    "compareBetter": "Na zet {move}: jouw variant is beter dan de partij (partij {orig}, jij {mine}).",
+    "compareWorse": "Na zet {move}: jouw variant is slechter dan de partij (partij {orig}, jij {mine}).",
+    "compareEqual": "Na zet {move}: ongeveer gelijk aan de partij (partij {orig}, jij {mine}).",
+    "analyse": "Partij beoordelen",
+    "cancel": "Stoppen",
+    "analysing": "Elke stelling wordt geanalyseerd…",
+    "depth": "Analysesnelheid",
+    "fast": "Snel",
+    "normal": "Normaal",
+    "deep": "Diep",
+    "graph": "Evaluatiegrafiek (Wit boven de lijn)",
+    "decisive": "Beslissende momenten",
+    "noDecisive": "Geen beslissende fouten: beide kanten speelden zuiver.",
+    "showBest": "Beste zet tonen",
+    "tryIt": "Zoek het zelf",
+    "exercise": "Zoek de betere zet voor {side}.",
+    "exerciseOk": "Ja: dat is de keuze van de engine.",
+    "exerciseNo": "Die niet. Probeer het nog eens.",
+    "class": {
+      "brilliant": "Briljant",
+      "great": "Geweldige zet",
+      "best": "Beste",
+      "excellent": "Uitstekend",
+      "good": "Goed",
+      "inaccuracy": "Onnauwkeurigheid",
+      "miss": "Gemiste kans",
+      "mistake": "Fout",
+      "blunder": "Blunder"
+    },
+    "comment": {
+      "inaccuracy": "{side} speelde {san}: een kleine misstap van ongeveer {pawns} pionnen. De engine gaf de voorkeur aan {best}.",
+      "mistake": "{side} speelde {san}, een fout ter waarde van ongeveer {pawns} pionnen. De engine gaf de voorkeur aan {best}.",
+      "blunder": "{side} speelde {san}, een zware blunder ter waarde van ongeveer {pawns} pionnen. De engine gaf de voorkeur aan {best}.",
+      "good": "{san} is prima.",
+      "best": "{san} is de keuze van de engine.",
+      "mateAhead": "{side} speelde {san} en nu staat er een gedwongen mat in {mate} op het bord.",
+      "allowsMate": "{side} speelde {san}, wat een gedwongen mat in {mate} toestaat. De engine gaf de voorkeur aan {best}.",
+      "brilliant": "{san} is briljant: een offer dat de stelling sterk houdt.",
+      "great": "{san} is een geweldige zet: de enige die de stelling hield.",
+      "excellent": "{san} is een uitstekende zet, bijna net zo goed als de keuze van de engine.",
+      "miss": "{san} mist een kans: de tegenstander had net een fout gemaakt en {best} was sterker."
+    },
+    "summary": "Partijoverzicht",
+    "accuracyOf": "Nauwkeurigheid {side}",
+    "accuracyHelp": "Nauwkeurigheid vergelijkt elke zet met de beste zet van de engine: 100 betekent dat je die altijd vond. De labels tonen hoeveel winkans een zet kostte.",
+    "why": {
+      "hangsMoved": "Waarom: het stuk ({piece}) op {square} kan zomaar geslagen worden.",
+      "leavesEnPrise": "Waarom: je laat het stuk ({piece}) op {square} onbeschermd staan.",
+      "missedMateNow": "Waarom: er was mat in één zet.",
+      "missedCapture": "Waarom: je kon het stuk ({piece}) op {square} gratis slaan.",
+      "missedFork": "Waarom: de zet van het stuk ({piece}) naar {square} valt twee stukken tegelijk aan.",
+      "missedPromotion": "Waarom: je kon promoveren op {square}.",
+      "none": "Geen enkele tactiek verklaart het: de stelling werd gewoon slechter (zie de beste zet)."
+    }
+  },
+  "memory": {
+    "title": "Je openingsgeheugen",
+    "intro": "Bouw een repertoire op en Caissora brengt elke variant terug vlak voordat je hem zou vergeten.",
+    "stat": {
+      "total": "Varianten in repertoire",
+      "due": "Nu aan de beurt",
+      "learned": "Goed geleerd",
+      "recognition": "Herkenningsnauwkeurigheid"
+    },
+    "startReview": "Varianten herhalen ({n})",
+    "emptyHint": "Je repertoire is leeg. Zoek hieronder een opening en voeg die toe als Wit of Zwart.",
+    "nothingDue": "Er is niets te herhalen. Kom later terug, of oefen herkenning.",
+    "white": "Wit",
+    "black": "Zwart",
+    "lapses": "{n}× vergeten in {a} herhalingen",
+    "dueNow": "nu aan de beurt",
+    "dueIn": "over {d} d aan de beurt",
+    "remove": "Uit repertoire verwijderen",
+    "added": "“{name}” is aan je repertoire toegevoegd.",
+    "weak": {
+      "title": "Minst bekende varianten",
+      "hint": "De varianten die je het vaakst vergeet of het langst hebt laten liggen.",
+      "none": "Nog geen zwakke varianten, herhaal eerst een paar varianten."
+    },
+    "repertoire": {
+      "title": "Repertoire",
+      "none": "Nog geen varianten."
+    },
+    "add": {
+      "title": "Aan repertoire toevoegen",
+      "hint": "Kies de kleur waarmee je deze variant gaat spelen."
+    },
+    "addWhite": "Als Wit",
+    "addBlack": "Als Zwart",
+    "review": {
+      "go": "Speel de variant uit het hoofd.",
+      "as": "Jij speelt {colour}.",
+      "progress": "{n} van {total}",
+      "next": "Volgende",
+      "stop": "Terug",
+      "done": "Herhaling voltooid."
+    },
+    "doneTitle": {
+      "clean": "Opening voltooid, perfect!",
+      "hinted": "Opening voltooid, met hints",
+      "failed": "Verkeerde zet: deze opening komt morgen terug"
+    },
+    "result": {
+      "clean": "Onthouden. Volgende herhaling over {d} d.",
+      "hinted": "Onthouden met hulp. Volgende herhaling over {d} d.",
+      "failed": "Vergeten: komt morgen terug."
+    },
+    "recognition": {
+      "start": "Herken de opening",
+      "title": "Welke opening is dit?",
+      "hint": "Noem de opening aan de hand van de gespeelde zetten.",
+      "right": "Juist!",
+      "wrong": "Het was {name} ({eco})."
+    },
+    "stress": {
+      "title": "Stresstest van het repertoire",
+      "intro": "Stockfish speelt de tegenstander: op elk punt waar die kan afwijken, vindt het verstandige antwoorden die je repertoire niet dekt.",
+      "run": "Stresstest uitvoeren",
+      "running": "Stockfish test je repertoire…",
+      "needRepertoire": "Voeg eerst een paar varianten aan je repertoire toe.",
+      "none": "Geen onbehandelde antwoorden gevonden, je repertoire doorstaat deze controle.",
+      "summary": "{n} onbehandelde antwoorden gevonden, waarvan {danger} gevaarlijk voor jou.",
+      "danger": "Gevaarlijk",
+      "playable": "Speelbaar",
+      "detail": "Evaluatie van de engine voor jou: {eval}. Tegenstanderstijlen die dit zouden kiezen: {styles}.",
+      "noStyle": "geen in het bijzonder",
+      "train": "Deze variant trainen",
+      "more": "Nog {n} niet getoond.",
+      "trainAs": "Gerichte training, jij speelt {colour}: vind de beste zetten van de engine.",
+      "result": {
+        "clean": "Je vond de beste variant.",
+        "hinted": "Klaar, met hints.",
+        "failed": "Niet de keuze van de engine, probeer het opnieuw vanuit de lijst."
+      }
+    },
+    "notReviewed": "nog niet herhaald"
+  },
+  "dna": {
+    "title": "Jouw schaak-DNA",
+    "empty": "Speel en bewaar eerst een paar partijen, je stijlprofiel wordt daaruit opgebouwd.",
+    "noData": "te weinig gegevens",
+    "needMore": "heeft meer partijen nodig (tot nu toe {n})",
+    "dim": {
+      "aggression": "Agressie",
+      "tactics": "Tactiek",
+      "defence": "Verdediging",
+      "strategy": "Strategie",
+      "endgames": "Eindspelen"
+    },
+    "label": {
+      "attacker": "Je speelt als een aanvaller: slagen en schaakzetten komen vroeg en vaak.",
+      "positional": "Je speelt als een positiespeler: geduldig manoeuvreren boven snelle uitvallen.",
+      "resilient": "Je bent veerkrachtig: je scoort goed, zelfs nadat je materiaal achterstaat.",
+      "endgame": "Je bent een eindspelspecialist: je zet door zodra het bord leegloopt.",
+      "balanced": "Je stijl is gebalanceerd tussen aanval en manoeuvreren.",
+      "unknown": "Nog niet genoeg partijen om je stijl te beschrijven."
+    },
+    "record": "{w} winstpartijen, {d} remises, {l} verliespartijen in {n} partijen; gemiddelde lengte {plies} zetten.",
+    "evolution": {
+      "title": "Ontwikkeling",
+      "need": "Speel minstens twee blokken partijen om te zien hoe je stijl verandert.",
+      "hint": "Elk punt is een blok van ongeveer {n} partijen."
+    },
+    "habits": {
+      "title": "Gewoontes",
+      "first": "Als Wit open je met {mv} in {n} van {of} partijen.",
+      "e4": "Als Zwart tegen 1.e4 antwoord je {mv} in {n} van {of} partijen.",
+      "early": "Partijen verloren in minder dan 15 zetten: {n}."
+    },
+    "method": "De scores zijn eenvoudige heuristieken die op dit apparaat worden berekend uit je opgeslagen partijen en puzzelresultaten, geen engine, geen giswerk: een dimensie blijft leeg tot er genoeg partijen achter zitten.",
+    "privacy": "Je schaak-DNA wordt op dit apparaat berekend uit de partijen die je opslaat en je puzzelresultaten. Het wordt nooit geüpload of met iemand vergeleken."
+  },
+  "language": {
+    "choose": "Kies je taal",
+    "chooseHint": "Talen worden eenmalig gedownload en werken daarna offline.",
+    "offlineHint": "Je bent offline: alleen Engels en al geïnstalleerde talen worden getoond.",
+    "download": "downloaden",
+    "downloading": "Downloaden…",
+    "failed": "De taal kon niet worden geïnstalleerd: {error}"
+  },
+  "backup": {
+    "title": "Back-up en herstel",
+    "intro": "Een .caissora-bestand bevat je partijen, instellingen, repertoire, puzzelvoortgang en geïnstalleerde thema’s. Gedownloade datasets zijn niet inbegrepen.",
+    "create": "Back-up maken",
+    "fromFile": "Herstellen vanuit bestand…",
+    "restore": "Herstellen",
+    "confirm": "Mijn gegevens vervangen?",
+    "none": "Nog geen back-ups.",
+    "where": "Opgeslagen in: {path}",
+    "created": "Back-up opgeslagen: {name} ({size}).",
+    "restored": "{n} items en {themes} thema’s hersteld. Opnieuw laden…",
+    "tooLarge": "Dat bestand is te groot om een back-up te zijn."
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "Opening: {name} ({eco})",
+    "tone": {
+      "label": "Metgezel",
+      "coach": "Coach: legt uit",
+      "friend": "Vriend: ontspannen",
+      "brief": "Kort: weinig woorden",
+      "off": "Uit"
+    },
+    "hint": "Opmerkingen komen van regels en de evaluatie van Stockfish, op dit apparaat. Er is geen online AI bij betrokken.",
+    "coach": {
+      "best": {
+        "0": "Uitstekend: dat is ook het soort zet dat de engine mooi vindt.",
+        "1": "Nauwkeurig. Je hield de balans van de stelling in jouw voordeel.",
+        "2": "Goed gespeeld: precies en doelgericht."
+      },
+      "good": {
+        "0": "Mooie zet. Er was iets meer mogelijk, maar niets om je zorgen over te maken.",
+        "1": "Solide keuze. Je houdt de stelling onder controle.",
+        "2": "Redelijk. Er was een kleine verbetering mogelijk, maar het plan houdt stand."
+      },
+      "inaccuracy": {
+        "0": "Een kleine onnauwkeurigheid: kijk of er een actievere mogelijkheid was.",
+        "1": "Niet de meest precieze. Vraag je vóór je zet af wat je tegenstander dreigt.",
+        "2": "Iets onnauwkeurig, de stelling is een beetje moeilijker geworden."
+      },
+      "mistake": {
+        "0": "Dat was een fout. Som vóór elke zet schaakzetten, slagen en dreigingen op.",
+        "1": "Een echte misstap: de evaluatie verschoof merkbaar. Bekijk deze stelling achteraf nog eens.",
+        "2": "Pas op: met deze zet kreeg je tegenstander echte kansen."
+      },
+      "blunder": {
+        "0": "Dat is een zware blunder. Haal diep adem en zoek nu de beste verdediging.",
+        "1": "Een grote fout: maar een partij is pas afgelopen als hij afgelopen is. Zoek de taaiste zet.",
+        "2": "Au. Bewaar deze stelling voor je Zetautopsie straks."
+      },
+      "status": {
+        "winning": "Je staat nu duidelijk beter. Zet het zorgvuldig om: ruil stukken en voorkom tegenspel.",
+        "losing": "Je staat in de problemen. Zoek naar listen, houd stukken op het bord en maak het je tegenstander moeilijk.",
+        "equal": "De stelling is weer in evenwicht.",
+        "mating": "Er is een gedwongen mat in {n}. Reken het helemaal uit!",
+        "mated": "Let op: je tegenstander heeft een gedwongen mat in {n}."
+      },
+      "start": "Welkom. Speel met een plan: ontwikkel, beheers het centrum, rokeer.",
+      "won": "Gefeliciteerd! Bekijk de partij om te zien waar de winst werd beslist.",
+      "lost": "Elk verlies is een les. Het Archief kan deze partij voor je analyseren.",
+      "draw": "Remise: een eerlijke verdeling van de punten."
+    },
+    "friend": {
+      "best": {
+        "0": "Mooi zo! Kus van de chef.",
+        "1": "Ja! Precies dat.",
+        "2": "Oeh, goede zet. Je bent op dreef."
+      },
+      "good": {
+        "0": "Goed bezig.",
+        "1": "Niet slecht hoor!",
+        "2": "Prima wat mij betreft."
+      },
+      "inaccuracy": {
+        "0": "Hmm, een klein wankelmoment.",
+        "1": "Ach, waarschijnlijk niet de beste, geen ramp.",
+        "2": "Ik had iets scherpers gezocht."
+      },
+      "mistake": {
+        "0": "Oeps: die deed een beetje pijn.",
+        "1": "Oei. Dat gaf ze een kans.",
+        "2": "Ah, dat was een misstap. Schud het van je af!"
+      },
+      "blunder": {
+        "0": "Jeetje!! Rustig ademhalen. Zoek de beste verdediging.",
+        "1": "Oh nee. Nou ja: het overkomt iedereen. Vecht door!",
+        "2": "Dat was zwaar. Maar ga door, alles kan nog gebeuren."
+      },
+      "status": {
+        "winning": "Je staat nu helemaal gewonnen! Haast je niet.",
+        "losing": "Het ziet er lastig uit… maar laat ze er hard voor werken.",
+        "equal": "Weer gelijk. Op naar de volgende ronde!",
+        "mating": "Mat in {n}! Zie je het?",
+        "mated": "Pas op: er dreigt een mat in {n} tegen jou!"
+      },
+      "start": "Daar gaan we! Veel plezier en speel je eigen spel.",
+      "won": "Gelukt! Mooie partij!",
+      "lost": "Goed gevochten. Zullen we kijken wat er misging?",
+      "draw": "Remise. Schud elkaar de hand!"
+    },
+    "brief": {
+      "best": {
+        "0": "Beste.",
+        "1": "Precies.",
+        "2": "Sterk."
+      },
+      "good": {
+        "0": "Goed.",
+        "1": "Prima.",
+        "2": "OK."
+      },
+      "inaccuracy": {
+        "0": "Onnauwkeurig.",
+        "1": "Onprecies.",
+        "2": "Kleine misstap."
+      },
+      "mistake": {
+        "0": "Fout.",
+        "1": "Vergissing.",
+        "2": "Dat doet pijn."
+      },
+      "blunder": {
+        "0": "Blunder.",
+        "1": "Zware fout.",
+        "2": "Grote fout."
+      },
+      "status": {
+        "winning": "Winnend.",
+        "losing": "Verliezend.",
+        "equal": "Gelijk.",
+        "mating": "Mat in {n}.",
+        "mated": "Mat in {n} tegen."
+      },
+      "start": "Veel succes.",
+      "won": "Gewonnen.",
+      "lost": "Verloren.",
+      "draw": "Remise."
+    }
+  },
+  "scenario": {
+    "title": "Scenario’s",
+    "intro": "Zet een willekeurige stelling klaar, kies je kleur, de tegenstander, een klok en een doel, speel het dan, sla het op of deel het als code.",
+    "new": "Nieuw scenario",
+    "none": "Nog geen opgeslagen scenario’s.",
+    "import": "Code importeren",
+    "imported": "“{name}” geïmporteerd.",
+    "play": "Spelen",
+    "edit": "Bewerken",
+    "delete": "Scenario verwijderen",
+    "back": "Terug",
+    "retry": "Opnieuw proberen",
+    "full": "volle sterkte",
+    "name": "Naam",
+    "yourColor": "Jij speelt",
+    "opponent": "Tegenstander",
+    "goalLabel": "Doel",
+    "noteLabel": "Notitie",
+    "saved": "Scenario opgeslagen.",
+    "code": "Scenariocode",
+    "copied": "Code naar het klembord gekopieerd.",
+    "copyManually": "Selecteer de code en kopieer hem.",
+    "go": "Maak je klaar…",
+    "thinking": "Tegenstander denkt na…",
+    "yourTurn": "Jouw zet.",
+    "moves": "Jouw zetten: {n}",
+    "success": "Doel bereikt!",
+    "engineError": "De engine is niet beschikbaar: {error}",
+    "fail": {
+      "lost": "Deze verloor je. Probeer het opnieuw!",
+      "drawn": "Het werd remise, het doel vereiste winst.",
+      "too_slow": "Te langzaam: het doel had een zettenlimiet.",
+      "timeout": "Je tijd is op."
+    },
+    "goal": {
+      "win": "Zet je tegenstander schaakmat.",
+      "winWithin": "Zet mat binnen {n} zet(ten).",
+      "survive": "Verlies niet gedurende {n} zet(ten).",
+      "kindWin": "Winnen",
+      "kindWinWithin": "Winnen binnen N zetten",
+      "kindSurvive": "N zetten overleven"
+    },
+    "editor": {
+      "title": "Scenario",
+      "board": "Stellingeditor",
+      "palette": "Stukken",
+      "erase": "Wissen",
+      "valid": "De stelling is geldig.",
+      "badFen": "Die FEN kon niet worden gelezen.",
+      "toMove": "Aan zet",
+      "whiteToMove": "Wit is aan zet",
+      "blackToMove": "Zwart is aan zet",
+      "fullStrength": "Volle sterkte",
+      "clock": "Jouw klok",
+      "noClock": "Geen klok",
+      "minutes": "{n} min",
+      "test": "Testspel",
+      "save": "Opslaan",
+      "share": "Code delen",
+      "start": "Beginstelling",
+      "kingsOnly": "Alleen koningen"
+    }
+  },
+  "campaign": {
+    "title": "Campagnes",
+    "intro": "Korte reeksen hoofdstukken. Rond er één af om het volgende te ontgrendelen.",
+    "chapterCount": "{done} van {total} hoofdstukken",
+    "locked": "Vergrendeld: rond eerst het vorige hoofdstuk af.",
+    "start": "Hoofdstuk starten",
+    "next": "Volgend hoofdstuk",
+    "back": "Alle campagnes",
+    "chapter": "Hoofdstuk {n}",
+    "goalHeader": "Jouw opdracht",
+    "lesson": "Wat je moet onthouden",
+    "allDone": "Campagne voltooid!",
+    "attempts": "{n} pogingen"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "Eindspelessentials",
+      "summary": "Leer de techniek die een gewonnen eindspel in een echte overwinning omzet.",
+      "chapters": {
+        "queen": {
+          "title": "Koning en dame",
+          "task": "Mat met de dame",
+          "intro": "Gebruik de dame om de koning af te snijden en breng dan je eigen koning dichterbij. Pas op voor pat: laat de vijandelijke koning nooit zonder zet achter, tenzij het mat is.",
+          "done": "Mat met dame en koning: beperk, kom dichterbij, geef mat, en controleer altijd eerst op pat."
+        },
+        "rook": {
+          "title": "Koning en toren",
+          "task": "Mat met de toren",
+          "intro": "Snijd de vijandelijke koning af langs een rij en dwing hem met je koning stap voor stap terug. De toren geeft het laatste schaak langs de rand.",
+          "done": "Mat met toren en koning: verklein de doos stap voor stap; de toren staat nooit waar de koning hem kan aanvallen."
+        },
+        "bishops": {
+          "title": "Twee lopers",
+          "task": "Mat met twee lopers",
+          "intro": "Twee lopers beheersen naast elkaar liggende diagonalen en vegen de koning naar een hoek. Houd ze naast elkaar en breng je koning ter hulp.",
+          "done": "Twee lopers kunnen mat forceren, maar alleen in de juiste hoek, wees geduldig."
+        },
+        "lucena": {
+          "title": "De Lucena-stelling",
+          "task": "Bouw de brug",
+          "intro": "De pion staat op de zevende rij en je koning staat ervoor. Maak de weg van de pion vrij voor je koning door met de toren op de vierde rij een brug te bouwen.",
+          "done": "Lucena: toren naar de vierde rij en beschut dan je koning tegen de schaakjes."
+        },
+        "pawn": {
+          "title": "Dame tegen pion",
+          "task": "Stop de pion",
+          "intro": "Een pion die op het punt staat te promoveren is gevaarlijk, maar je dame kan met schaakzetten de vijandelijke koning voor zijn eigen pion slepen. Dan komt je koning erbij.",
+          "done": "Schaakzetten die de koning naar een lastig veld dwingen, winnen tempo’s."
+        }
+      }
+    },
+    "tactics": {
+      "title": "Tactische patronen",
+      "summary": "Herken de klassieke matpatronen en beslis de partij.",
+      "chapters": {
+        "backrank": {
+          "title": "Achterrijmat",
+          "task": "Vind het mat",
+          "intro": "Een koning die door zijn eigen pionnen is ingesloten, heeft geen vluchtveld. Een toren of dame die op de achterste rij landt, geeft mat.",
+          "done": "Achterrijmat: zoek ernaar zodra de vijandelijke koning geen luchtgat heeft."
+        },
+        "scholar": {
+          "title": "Het zwakke veld f7",
+          "task": "Sla toe op f7",
+          "intro": "Aan het begin van de partij wordt f7 alleen door de koning gedekt. Dame en loper die erop mikken, kunnen de partij snel beëindigen.",
+          "done": "Laat f7 (of f2) nooit alleen door de koning verdedigd worden."
+        },
+        "smothered": {
+          "title": "Verstikt mat",
+          "task": "Offer om te verstikken",
+          "intro": "De koning is omringd door zijn eigen stukken. Een paardschaak is genoeg, maar eerst moet de dame worden opgeofferd om de toren naar g8 te lokken.",
+          "done": "Verstikt mat: de eigen stukken van de koning bouwen de val."
+        },
+        "sacrifice": {
+          "title": "Aanval op de koning",
+          "task": "Breek door",
+          "intro": "Als je stukken op de koning mikken, wint een offer dat de stelling opent vaak met geweld. Tel de aanvallers en de verdedigers.",
+          "done": "Stukken bij de koning verslaan materiaal elders, bereken eerst de forcerende zetten."
+        }
+      }
+    },
+    "defence": {
+      "title": "Verdediging en omzetting",
+      "summary": "Houd stand waar het moeilijk is en zet om wat makkelijk is.",
+      "chapters": {
+        "pawns": {
+          "title": "Houd het fort",
+          "task": "Houd je pionnen veilig",
+          "intro": "Dit pioneneindspel is in evenwicht. Houd je koning actief, vermijd het scheppen van zwakke plekken en haast je niet.",
+          "done": "In een evenwichtig eindspel is het veiligste plan meestal je koning actief te houden."
+        },
+        "opposition": {
+          "title": "Strijd om de oppositie",
+          "task": "Maak remise via oppositie",
+          "intro": "Jij bent de verdediger met de koning voor de pion. Houd de oppositie en blijf voor de pion staan: de aanvaller kan geen vooruitgang boeken.",
+          "done": "Oppositie beslist pioneneindspelen: de partij die NIET aan zet is, wint."
+        },
+        "philidor": {
+          "title": "De Philidor-verdediging",
+          "task": "Houd het torens eindspel",
+          "intro": "Houd je toren op de zesde rij tot de pion opschuift en schakel dan over op schaakjes van achteren.",
+          "done": "Philidor: toren op de zesde rij en daarna schaakjes van achteren zodra de pion beweegt."
+        },
+        "convert": {
+          "title": "Zet het voordeel om",
+          "task": "Gebruik je extra dame",
+          "intro": "Je staat een hele dame voor. Ontwikkel, rokeer en ruil stukken; trap niet in goedkope trucjes.",
+          "done": "Als je voorstaat, vereenvoudig dan en houd alles gedekt."
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "Lokaal toernooi",
+    "intro": "Een reeks tegen computertegenstanders van stijgende sterkte en met verschillende stijlen. Eén partij per tegenstander, de kleuren wisselen, offline. Resultaten worden bewaard zodat je later kunt hervatten.",
+    "defaultName": "Mijn toernooi",
+    "opponents": "Aantal tegenstanders",
+    "eloStart": "Elo van de eerste tegenstander",
+    "eloStep": "Elo-stijging per tegenstander",
+    "firstColor": "Jouw kleur in ronde 1",
+    "engineRange": "Deze engine speelt tussen Elo {lo} en {hi}; waarden daarbuiten worden aangepast.",
+    "create": "Toernooi maken",
+    "none": "Nog geen toernooien.",
+    "progress": "{done} van {total} partijen",
+    "finished": "afgelopen",
+    "resume": "Hervatten",
+    "view": "Bekijken",
+    "delete": "Toernooi verwijderen",
+    "all": "Alle toernooien",
+    "record": "{w} winst · {d} remise · {l} verlies",
+    "performance": "Performancerating: {elo}",
+    "complete": "Toernooi voltooid!",
+    "playRound": "Ronde {n} spelen",
+    "starting": "Engine wordt gestart…",
+    "resign": "Opgeven",
+    "leave": "Verlaten (partij telt niet mee)",
+    "continue": "Doorgaan",
+    "roundTitle": "Ronde {n} van {total}",
+    "youWhite": "Jij speelt met Wit.",
+    "youBlack": "Jij speelt met Zwart.",
+    "eloClamped": "Tegenstander aangepast naar Elo {elo} (de limiet van de engine).",
+    "result": {
+      "win": "Je hebt gewonnen!",
+      "draw": "Remise.",
+      "loss": "Je hebt verloren."
+    },
+    "why": {
+      "checkmate": "schaakmat",
+      "stalemate": "pat",
+      "insufficient_material": "onvoldoende materiaal",
+      "threefold_repetition": "driemaal dezelfde stelling",
+      "fifty_move_rule": "vijftigzettenregel"
+    },
+    "col": {
+      "opponent": "Tegenstander",
+      "style": "Stijl",
+      "color": "Kleur",
+      "result": "Uitslag"
+    }
+  },
+  "spectate": {
+    "title": "Engine tegen engine",
+    "watch": "Kijk naar spelende engines",
+    "speed": "Snelheid",
+    "slow": "Langzaam",
+    "normal": "Normaal",
+    "fast": "Snel",
+    "pause": "Pauze",
+    "resume": "Hervatten",
+    "restart": "Opnieuw",
+    "result": {
+      "white": "Schaakmat: wit wint.",
+      "black": "Schaakmat: zwart wint.",
+      "draw": "Remise."
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "Nieuwste thema",
+      "bots": "Nieuwste botpakket",
+      "botsText": "Botpakketten komen binnenkort.",
+      "themeText": "Botpakketten komen binnenkort.",
+      "open": "Bekijk op Ko-fi"
+    }
+  },
+  "bots": {
+    "subtitle": "Tegenstanders uit botpakketten (.ccbot): elk met eigen gezicht, niveau en stijl.",
+    "empty": "Nog geen botpakketten. Importeer een .ccbot-bestand.",
+    "import": "Botpakket importeren",
+    "copyAi": "Formaat voor een AI kopiëren",
+    "copied": "Formaat gekopieerd. Geef het aan een AI om je bot te configureren.",
+    "aiHint": "Eigen bot? Kopieer het formaat, geef het aan een AI, beschrijf de speler en bewaar het resultaat als .ccbot-pakket.",
+    "remove": "Verwijderen",
+    "removeConfirm": "“{name}” verwijderen?",
+    "imported": "{name} geïmporteerd: {n} bots.",
+    "importFailed": "Botpakket importeren mislukt"
+  }
+}

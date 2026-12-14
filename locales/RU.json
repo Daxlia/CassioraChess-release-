@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "Русский"
+  },
+  "app": {
+    "startFailed": "Не удалось запустить CaissoraChess: {error}",
+    "viewFailed": "Не удалось загрузить этот раздел: {error}",
+    "dbRecovered": "Файл с вашими данными был повреждён. Он сохранён отдельно как {name}, создан новый.",
+    "dbTemporary": "Caissora не может записывать в {name}. В этом сеансе изменения не сохранятся.",
+    "dataNoticeTitle": "Ваши данные",
+    "gotIt": "Понятно"
+  },
+  "nav": {
+    "label": "Главная навигация",
+    "play": "Игра",
+    "training": "Тренировка",
+    "academy": "Академия",
+    "themes": "Темы",
+    "settings": "Настройки",
+    "archive": "Архив",
+    "bots": "Боты"
+  },
+  "common": {
+    "retry": "Повторить",
+    "cancel": "Отмена"
+  },
+  "board": {
+    "flip": "Перевернуть доску",
+    "view": {
+      "label": "Камера",
+      "reset": "Сбросить",
+      "top": "Сверху",
+      "low": "Низко",
+      "hint": "Тяните рамку или фон, чтобы вращать и наклонять · колесо или щипок для масштаба · двойной щелчок по фону сбрасывает вид",
+      "expand": "Развернуть",
+      "collapse": "Закрыть"
+    }
+  },
+  "piece": {
+    "queen": "Ферзь",
+    "rook": "Ладья",
+    "bishop": "Слон",
+    "knight": "Конь",
+    "pawn": "Пешка"
+  },
+  "replay": {
+    "start": "Начало",
+    "first": "Первый ход",
+    "prev": "Предыдущий ход",
+    "next": "Следующий ход",
+    "last": "Последний ход"
+  },
+  "play": {
+    "tab": {
+      "game": "Партия",
+      "archive": "Мои партии",
+      "tournaments": "Турниры"
+    },
+    "moves": "Ходы",
+    "vsEngine": "Игра против Stockfish",
+    "engine": "Движок",
+    "you": "Вы",
+    "newGame": "Новая партия",
+    "start": "Начать партию",
+    "resign": "Сдаться",
+    "offerDraw": "Предложить ничью",
+    "undo": "Взять ход назад",
+    "engineStarting": "Запуск движка…",
+    "pressNew": "Нажмите «Новая партия», чтобы начать.",
+    "strength": "Сила движка",
+    "strengthElo": "Ограничение: Elo {elo}",
+    "fullStrength": "Полная сила",
+    "eloNote": "Диапазон, заявленный движком: {min}–{max}. Это настройка движка, а не официальный рейтинг.",
+    "noEloSupport": "Эта сборка движка не поддерживает ограничение силы.",
+    "color": "Ваш цвет",
+    "white": "Белые",
+    "black": "Чёрные",
+    "random": "Случайно",
+    "timeControl": "Контроль времени",
+    "minutes": "Минуты",
+    "increment": "Добавление (с)",
+    "tc": {
+      "bullet": "Пуля",
+      "blitz": "Блиц",
+      "rapid": "Рапид",
+      "classical": "Классика",
+      "unlimited": "Без часов",
+      "custom": "Свой"
+    },
+    "promoteTitle": "Превратить в",
+    "draw": "Ничья",
+    "youWon": "Вы выиграли",
+    "youLost": "Вы проиграли",
+    "result": {
+      "checkmate": "мат",
+      "stalemate": "пат",
+      "insufficient": "недостаточный материал",
+      "fifty": "правило пятидесяти ходов",
+      "threefold": "троекратное повторение",
+      "resigned": "сдача",
+      "timeout": "просрочка времени",
+      "agreed": "ничья по соглашению"
+    },
+    "drawDeclined": "Движок отклонил ничью.",
+    "saveFailed": "Не удалось сохранить партию: {error}",
+    "adaptive": "Подстраивать силу под мои результаты",
+    "adaptiveNote": "Рекомендация по вашим последним партиям: Elo {elo}",
+    "personality": {
+      "label": "Характер соперника",
+      "hint": "Движок выбирает только среди ходов, которые мало стоят; характер определяет, какой из них подходит его стилю.",
+      "neutral": "Нейтральный (лучший ход)",
+      "random": "Случайный в каждой партии",
+      "aggressive": "Агрессивный",
+      "defensive": "Оборонительный",
+      "positional": "Позиционный",
+      "tactical": "Тактический",
+      "unpredictable": "Непредсказуемый"
+    },
+    "reviewGame": "Разобрать партию",
+    "weakNote": "Ниже 1320 движок намеренно играет как новичок (случайные ошибки). Эти уровни приблизительны и не являются измеренным рейтингом.",
+    "bot": {
+      "label": "Бот-соперник",
+      "none": "Стандартный движок"
+    },
+    "level": {
+      "title": "Насколько вы сильны?",
+      "intro": "Выберите начальный уровень. Его можно изменить в любой момент в настройках партии. Если у вас уже есть рейтинг Эло, введите его ниже.",
+      "beginner": "Новичок",
+      "casual": "Играю изредка",
+      "club": "Клубный игрок",
+      "strong": "Сильный игрок",
+      "custom": "У меня уже есть рейтинг Эло",
+      "customHint": "От {min} до {max}",
+      "skip": "Пропустить",
+      "useCustom": "Использовать мой Эло"
+    }
+  },
+  "archive": {
+    "mine": "Мои партии",
+    "empty": "Сохранённых партий пока нет, завершите партию в разделе «Игра», и она появится здесь.",
+    "pick": "Выберите партию, чтобы воспроизвести её.",
+    "win": "Победа",
+    "loss": "Поражение",
+    "unfinished": "Не завершена",
+    "subtitle": "Знаменитые партии и трансляции турниров с воспроизведением, анализом движка и режимом «что если».",
+    "tab": {
+      "historical": "Исторические партии",
+      "mine": "Мои партии",
+      "dna": "Шахматная ДНК"
+    },
+    "back": "К списку",
+    "matches": "Партий: {n}",
+    "noMatch": "Нет партий, подходящих под эти фильтры.",
+    "searchPlaceholder": "Игрок или турнир",
+    "yearMin": "С года",
+    "yearMax": "По год",
+    "minElo": "Минимальный Elo (любого из игроков)",
+    "result": "Результат",
+    "anyResult": "Любой результат",
+    "source": "Источник",
+    "allSources": "Все источники",
+    "licence": "Лицензия",
+    "round": "Тур",
+    "original": "Оригинал партии на Lichess",
+    "sources": "Коллекции партий",
+    "aboutTitle": "Что это?",
+    "about": "Настоящие партии мастеров и сильнейших турниров. Нажмите на партию, чтобы разобрать её по ходам, дать движку проанализировать её или попробовать «что если» из любой позиции.",
+    "aboutMore": "Включено лишь несколько знаменитых партий. Чтобы добавить тысячи других, нажмите «Добавить партии» слева (загружается один месяц турнирных партий за раз).",
+    "whiteWins": "Выиграли белые",
+    "blackWins": "Выиграли чёрные",
+    "drawn": "Ничья",
+    "unknownResult": "Не завершена",
+    "moves": "ходов",
+    "broadcasts": "Трансляции турниров Lichess",
+    "gamesCount": "Партий: {n}",
+    "manage": "Показать установленные файлы ({n})",
+    "addMore": "Добавить партии",
+    "broadcastText": "Турнирные партии из Lichess Broadcasts (CC BY-SA 4.0): один файл на месяц, 1–30 МБ. Партии проверяются ход за ходом, а исходный файл остаётся нетронутым.",
+    "month": "Месяц",
+    "download": "Скачать",
+    "imported": "{month}: импортировано партий, {games} (пропущено из-за ошибок или нестандартных шахмат, {skipped})."
+  },
+  "training": {
+    "subtitle": "Разучивайте дебюты и решайте задачи, всё работает на этом устройстве.",
+    "openings": "Обозреватель дебютов",
+    "puzzles": "Задачи",
+    "memory": "Память дебютов",
+    "help": {
+      "openings": "Тысячи дебютов с названиями: смотрите ходы на доске и отрабатывайте их сами.",
+      "memory": "Интервальное повторение сохранённых дебютов: приложение спросит снова незадолго до того, как вы забудете.",
+      "puzzles": "Тактические задачи из реальных партий с фильтрами по теме и сложности."
+    }
+  },
+  "openings": {
+    "preparing": "Подготовка базы дебютов…",
+    "downloading": "Загрузка дебютов… {kb} КБ",
+    "failed": "Не удалось подготовить базу дебютов: {error}",
+    "searchPlaceholder": "Поиск по названию или коду ECO",
+    "savedOnly": "Только сохранённые",
+    "noResults": "Нет дебютов, подходящих под ваш запрос.",
+    "noSaved": "У вас нет сохранённых дебютов.",
+    "pick": "Выберите дебют, чтобы увидеть его линию.",
+    "save": "Сохранить в библиотеку",
+    "remove": "Удалить из библиотеки",
+    "practice": {
+      "title": "Отработать этот дебют",
+      "guided": "С подсказками",
+      "recall": "По памяти",
+      "go": "Ваш ход.",
+      "hint": "Показать подсказку",
+      "correct": "Верно: это теоретический ход.",
+      "illegal": "Этот ход невозможен.",
+      "deviation": "Ход возможен, но он не входит в эту линию. Линия продолжается ходом {move}.",
+      "complete": "Линия завершена.",
+      "doneTitle": "Дебют пройден!",
+      "doneText": "Вы сыграли всю линию «{name}» без ошибок.",
+      "again": "Повторить",
+      "notBook": "Не теоретический ход"
+    }
+  },
+  "academy": {
+    "subtitle": "Пройдено уроков: {done} из {total}.",
+    "completed": "Пройдено",
+    "steps": "Шагов: {n}",
+    "back": "Уроки",
+    "next": "Далее",
+    "finish": "Завершить урок",
+    "correct": "Верно!",
+    "tryAgain": "Не совсем: попробуйте ещё раз.",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "Основы мата",
+        "summary": "Поставьте мат ладьёй и ферзём.",
+        "s1": "Мат завершает партию: король под шахом и не может ни уйти, ни закрыться, ни побить атакующую фигуру.",
+        "s2": "Это мат по последней горизонтали. Ладья даёт шах по первой горизонтали, а чёрный король заперт за собственными пешками.",
+        "s3": "Ваш ход: чёрный король зажат своими пешками. Найдите мат в один ход.",
+        "s4": "Король и ферзь действуют вместе. Найдите ход, которым вы объявляете шах королю так, чтобы он не мог побить ферзя."
+      },
+      "forks": {
+        "title": "Вилки",
+        "summary": "Атакуйте две фигуры сразу конём.",
+        "s1": "Вилка: это ход, которым атакуются две или более фигур противника. Кони особенно хороши в этом, потому что они прыгают.",
+        "s2": "Конь на f7 объявляет шах королю и одновременно атакует ферзя. Чёрные должны спасать короля, после чего белые берут ферзя.",
+        "s3": "Найдите ход конём, который атакует и короля, и ферзя."
+      },
+      "opening-principles": {
+        "title": "Принципы дебюта",
+        "summary": "Боритесь за центр и развивайте фигуры.",
+        "s1": "В дебюте боритесь за центр, развивайте коней и слонов и уводите короля в безопасное место.",
+        "s2": "Сделайте хороший первый ход, который борется за центр или развивает фигуру.",
+        "s3": "Чёрные захватили пространство в центре. Развейте коня к центру.",
+        "s4": "Отлично. Запомните: центр, развитие, безопасность короля."
+      },
+      "pawns": {
+        "title": "Pawns",
+        "summary": "How pawns move, capture and promote.",
+        "s1": "Pawns move straight ahead one square, or two from their starting square. They capture one square diagonally forward. A pawn that reaches the last rank becomes a queen (or another piece).",
+        "s2": "Capture the black pawn with your pawn. Pawns capture diagonally.",
+        "s3": "Push the pawn to the last rank to promote it to a queen."
+      },
+      "rook-bishop": {
+        "title": "Rook and bishop",
+        "summary": "Straight lines and diagonals.",
+        "s1": "The rook moves in straight lines along ranks and files. The bishop moves along diagonals and always stays on the same colour of square. Neither can jump over pieces.",
+        "s2": "The black pawn is undefended. Capture it with the rook.",
+        "s3": "Capture the knight with your bishop along the diagonal."
+      },
+      "knight": {
+        "title": "The knight",
+        "summary": "The only piece that jumps.",
+        "s1": "The knight moves in an L shape: two squares in one direction and one to the side. It is the only piece that can jump over others.",
+        "s2": "Capture the pawn with your knight, and notice that it also gives check."
+      },
+      "queen": {
+        "title": "The queen",
+        "summary": "Rook and bishop in one.",
+        "s1": "The queen is the strongest piece. She moves like a rook and a bishop together: any number of squares in a straight line or along a diagonal.",
+        "s2": "Take the pawn on c3 with your queen, moving along the diagonal."
+      },
+      "castling": {
+        "title": "Castling",
+        "summary": "Safety for the king, activity for the rook.",
+        "s1": "Castling moves the king two squares toward a rook, and the rook jumps to the other side of the king. You can only castle if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "s2": "Castle kingside: move the king two squares toward the h1 rook."
+      },
+      "en-passant": {
+        "title": "En passant",
+        "summary": "The special pawn capture.",
+        "s1": "If a pawn moves two squares and lands next to an enemy pawn, that pawn may capture it as if it had moved only one square. You must do it right away or the chance is lost.",
+        "s2": "Black just played d7-d5. Capture the pawn en passant."
+      },
+      "hanging": {
+        "title": "Free pieces",
+        "summary": "Look for pieces nobody defends.",
+        "s1": "Before every move ask: what is attacked, and what is undefended? A piece that is attacked and not defended is free to take.",
+        "s2": "Black left the queen undefended. Take it."
+      },
+      "pins": {
+        "title": "Pins",
+        "summary": "A piece that cannot move.",
+        "s1": "A pin attacks a piece that has something more valuable behind it. If the piece behind is the king, the pinned piece cannot legally move at all.",
+        "s2": "Pin the knight to the black king with your bishop."
+      },
+      "discovered": {
+        "title": "Discovered attacks",
+        "summary": "Move one piece, attack with another.",
+        "s1": "A discovered attack happens when you move a piece out of the way and reveal an attack from the piece behind it. If the revealed attack is a check, the moving piece gets a free hand.",
+        "s2": "Capture the queen with the knight. The rook then gives check on the e-file."
+      },
+      "mate-in-one": {
+        "title": "Mate in one",
+        "summary": "Two rooks and the ladder.",
+        "s1": "Two rooks can drive a king to the edge. One rook cuts off a rank, the other delivers the check on the next one.",
+        "s2": "Find the checkmate in one move."
+      },
+      "stalemate": {
+        "title": "Stalemate",
+        "summary": "The draw you must avoid.",
+        "s1": "If the player to move has no legal move and is not in check, the game is a draw by stalemate. When you are winning, always make sure your opponent still has a move, unless you give checkmate.",
+        "s2": "Find the checkmate, and be careful: most queen moves here are stalemate."
+      },
+      "skewer": {
+        "title": "Skewer",
+        "summary": "Attack a valuable piece and win what hides behind it.",
+        "s1": "A skewer is a pin in reverse: you attack a valuable piece in a line, it has to move, and you capture the piece behind it. Rooks, bishops and queens skewer along lines.",
+        "s3": "Check the king along the file so the queen behind it falls."
+      },
+      "double-attack": {
+        "title": "Double attack",
+        "summary": "One move, two threats: the opponent can only answer one.",
+        "s1": "A double attack makes two threats at once. The queen is the classic piece for it because it attacks in every direction. Look for moves that check the king and attack another piece at the same time.",
+        "s2": "Check the king and attack the rook at the same time."
+      },
+      "back-rank": {
+        "title": "Back-rank mate",
+        "summary": "A king trapped behind its own pawns is easy prey for a rook.",
+        "s1": "If a king has no escape squares because its own pawns block the second rank, a rook or queen check on the first rank can be checkmate. Make a flight square (a luft) in your own games.",
+        "s2": "Deliver checkmate on the back rank.",
+        "s3": "Capture the rook with check. Is it checkmate?"
+      },
+      "smothered-mate": {
+        "title": "Smothered mate",
+        "summary": "A knight checkmates a king surrounded by its own pieces.",
+        "s1": "The knight is the only piece that jumps. When the king is boxed in by its own pieces, a knight check can be mate. This is called a smothered mate.",
+        "s2": "Find the smothered mate with the knight."
+      },
+      "ladder-mate": {
+        "title": "Two-rook mate",
+        "summary": "Two rooks push the king to the edge one rank at a time.",
+        "s1": "With two rooks you can checkmate by the ladder method: one rook cuts off a rank, the other gives check, and you climb up the board. Never put a rook where the king can take it.",
+        "s2": "Checkmate in one with the second rook.",
+        "s3": "Cut off the king by moving a rook to the next rank safely."
+      },
+      "queen-mate": {
+        "title": "King and queen mate",
+        "summary": "Win with a queen by shrinking the king's space.",
+        "s1": "With king and queen against a lone king, bring your own king close. A queen a knight's move away from the enemy king restricts it without risk of stalemate. Always check that the enemy has a legal move before you play.",
+        "s2": "Checkmate in one.",
+        "s3": "Do not stalemate. Which queen move restricts the king and keeps it moving?"
+      },
+      "opposition": {
+        "title": "Opposition",
+        "summary": "Kings face each other: the player who must move gives way.",
+        "s1": "Kings can never touch. When they face each other with one square between them, the player who has to move must step aside. This is the opposition, and it decides most king and pawn endings.",
+        "s2": "Bring the king beside the pawn so it can advance safely."
+      },
+      "square-rule": {
+        "title": "The rule of the square",
+        "summary": "Can the king catch the passed pawn? Draw a square.",
+        "s1": "To know whether a king can catch a passed pawn, imagine a square from the pawn to its promotion rank. If the king can step into that square, it catches the pawn. If not, the pawn promotes.",
+        "s2": "Black's king is outside the square. Push the pawn."
+      },
+      "pin-win": {
+        "title": "Winning a pinned piece",
+        "summary": "Attack a pinned piece again and again.",
+        "s1": "A pinned piece cannot move without exposing something more valuable. Add attackers to it and win it. The pawn is a great attacker because it is cheap.",
+        "s2": "The knight is pinned to its king. Attack it with a pawn."
+      },
+      "center-control": {
+        "title": "Control the center",
+        "summary": "Pawns and pieces in the center see more of the board.",
+        "s1": "The four central squares (d4, e4, d5, e5) give your pieces the most freedom. Begin with a central pawn move.",
+        "s2": "Play a good first move."
+      },
+      "develop": {
+        "title": "Develop your pieces",
+        "summary": "Bring pieces out before you attack.",
+        "s1": "Every move in the opening should add a piece to the game. Knights before bishops, and avoid moving the same piece twice or sending the queen out early.",
+        "s2": "Develop a piece."
+      },
+      "scholars-mate": {
+        "title": "Scholar's mate",
+        "summary": "The fastest trap, and how to avoid it.",
+        "s1": "The queen and bishop attack f7 (or f2) together. Against beginners it works. If you defend correctly it just loses time for the attacker. Defend f7 early.",
+        "s2": "Finish the Scholar's mate.",
+        "s3": "You are Black. Stop the threat on f7."
+      },
+      "fools-mate": {
+        "title": "Fool's mate",
+        "summary": "The shortest game in chess, and a lesson about the king's diagonal.",
+        "s1": "After 1.f3 e5 2.g4 the black queen finds checkmate on h4. Opening the diagonal to your own king is dangerous. Keep an eye on your king's diagonals.",
+        "s2": "Black to move: checkmate."
+      },
+      "safe-move": {
+        "title": "Check before you move",
+        "summary": "Checks, captures, threats: the habit that avoids blunders.",
+        "s1": "Before every move ask three things. What does my opponent threaten? Is my piece safe on the square I am moving to? Can I capture something for free? Most beginner losses are one unprotected piece.",
+        "s2": "The queen is unprotected. Capture it."
+      },
+      "piece-values": {
+        "title": "Piece values",
+        "summary": "Pawn 1, knight 3, bishop 3, rook 5, queen 9.",
+        "s1": "Use points to judge trades: pawn 1, knight 3, bishop 3, rook 5, queen 9. A rook for a knight and a pawn is a loss. Trade when you are ahead and avoid it when you are behind. Two bishops together are worth a bit more.",
+        "s2": "Capture the rook with your bishop. A bishop (3) for a rook (5) wins material."
+      },
+      "pawn-structure": {
+        "title": "Pawn structure",
+        "summary": "Doubled, isolated and passed pawns.",
+        "s1": "Pawns cannot move backwards, so their structure is a long-term fact. Doubled pawns (two on a file) and isolated pawns (no friendly pawn on adjacent files) are weak. A passed pawn (no enemy pawn in front or beside it) is a strength: push it.",
+        "s2": "The pawn is passed. Push it."
+      },
+      "draws": {
+        "title": "Ways a game can be drawn",
+        "summary": "Stalemate, repetition, fifty moves and dead positions.",
+        "s1": "A game is drawn by agreement, by stalemate (no legal move and not in check), by threefold repetition, by the fifty-move rule (fifty moves without a capture or pawn move), or when neither side can possibly win, like king against king. Learn to use these when you are worse.",
+        "s2": "This is stalemate: Black is not in check but has no legal move. It is a draw."
+      },
+      "discovered-check": {
+        "title": "Discovered check",
+        "summary": "Move one piece, and another one gives check.",
+        "s1": "In a discovered check you move a piece out of the way of a rook, bishop or queen behind it. The moving piece can attack something at the same time, so the opponent cannot answer both.",
+        "s2": "Move the knight with a discovered check that also wins the queen."
+      },
+      "mate-in-two": {
+        "title": "Mate in two",
+        "summary": "Plan two moves ahead: check, then finish.",
+        "s1": "A mate in two means you move, the opponent replies and then you checkmate, whatever they do. Look first at forcing moves: checks that leave few answers.",
+        "s2": "White mates in two. Find the first move, a check that leaves the king one escape."
+      }
+    },
+    "tab": {
+      "lessons": "Уроки",
+      "scenarios": "Сценарии",
+      "campaigns": "Кампании"
+    },
+    "yourMove": "Ваш ход, вы играете {side}. Коснитесь фигуры, затем поля назначения.",
+    "hint": "Показать подсказку"
+  },
+  "themes": {
+    "subtitle": "Доски и фигуры независимы: сочетайте любую доску с любым набором фигур. Темы: это обычные файлы, которые можно импортировать.",
+    "tab": {
+      "gallery": "Галерея",
+      "create": "Создать"
+    },
+    "import": "Импортировать тему",
+    "dropHint": "или перетащите файл .cctheme в любое место этой страницы",
+    "installed": "Тема «{name}» установлена",
+    "importFailed": "Не удалось установить эту тему",
+    "nowUsing": "Сейчас используется",
+    "nowBoard": "Доска",
+    "nowPieces": "Фигуры",
+    "demo": "Запустить демонстрацию анимации",
+    "demoHint": "Ходы, взятия и эффекты соответствуют выбранной теме.",
+    "hoverHint": "Наведите курсор на карточку, чтобы увидеть анимацию.",
+    "filter": {
+      "all": "Все",
+      "complete": "Доска + фигуры",
+      "boards": "Доски",
+      "pieces": "Фигуры",
+      "imported": "Импортированные"
+    },
+    "use": "Использовать тему",
+    "useBoard": "Использовать как доску",
+    "usePieces": "Использовать как фигуры",
+    "inUse": "Используется",
+    "boardInUse": "Доска используется",
+    "piecesInUse": "Фигуры используются",
+    "remove": "Удалить",
+    "removeTitle": "Удалить тему?",
+    "removeBody": "Тема «{name}» будет удалена с этого устройства. Ваши партии не пострадают.",
+    "removed": "Тема удалена",
+    "by": "автор: {author}",
+    "license": "Лицензия: {license}",
+    "empty": "Нет тем, подходящих под этот фильтр.",
+    "badge": {
+      "board": "Доска",
+      "pieces": "Фигуры",
+      "tilt": "3D-вид",
+      "animated": "Анимация",
+      "hd": "HD-текстуры",
+      "imported": "Импорт"
+    },
+    "studio": {
+      "warnTitle": "Намеренно простой инструмент",
+      "warnBody": "Эта студия создаёт темы досок из цветов, градиентов, ваших текстур и встроенных эффектов. Это не лучший способ делать темы, и в ней нельзя создать трёхмерные модели фигур, анимированные или отрендеренные фигуры: для этого нужны текстовый редактор для theme.json и графические программы вроде Blender. Используйте её, чтобы начать и изучить формат.",
+      "previewNote": "В предпросмотре используются ваши текущие фигуры.",
+      "identity": "Основное",
+      "name": "Название",
+      "id": "ID темы",
+      "author": "Автор",
+      "license": "Лицензия",
+      "description": "Описание",
+      "squares": "Клетки",
+      "light": "Светлые клетки",
+      "dark": "Тёмные клетки",
+      "lightTex": "Текстура светлых клеток",
+      "darkTex": "Текстура тёмных клеток",
+      "chooseImage": "Выбрать изображение",
+      "clearImage": "Убрать изображение",
+      "gloss": "Глянец",
+      "bevel": "Фаска",
+      "grid": "Светящиеся линии сетки",
+      "gridColor": "Цвет сетки",
+      "frame": "Рамка",
+      "frameWidth": "Ширина рамки",
+      "frameColor": "Цвет рамки",
+      "frameTex": "Текстура рамки",
+      "glow": "Светящаяся рамка",
+      "glowColor": "Цвет свечения",
+      "scene": "Сцена",
+      "bg1": "Фон в центре",
+      "bg2": "Фон по краям",
+      "tilt": "3D-наклон",
+      "highlights": "Подсветка",
+      "hlStyle": "Стиль",
+      "hlFill": "Заливка",
+      "hlRing": "Кольцо",
+      "hlGlow": "Свечение",
+      "hlLast": "Последний ход",
+      "hlSel": "Выбранная клетка",
+      "effects": "Эффекты",
+      "particles": "Частицы",
+      "pNone": "Нет",
+      "pSnow": "Снег",
+      "pEmbers": "Угли",
+      "pSparkles": "Искры",
+      "sweep": "Скользящий свет",
+      "vignette": "Виньетка",
+      "install": "Установить и использовать как доску",
+      "download": "Скачать .cctheme",
+      "needName": "Сначала задайте теме название и корректный ID (строчные буквы, цифры, дефисы).",
+      "bigImage": "Это изображение больше 6 МБ.",
+      "installedOk": "Установлено и используется.",
+      "guideTitle": "Как устроены темы",
+      "guideFormat": "Тема: это файл .cctheme: ZIP-архив с файлом theme.json в корне и изображениями (png, webp, jpg, svg). Она чисто декларативна: никакого кода. Всё проверяется при импорте: неизвестные поля, значения вне диапазона, небезопасные пути, поддельные изображения и слишком большие файлы отклоняются с точным сообщением.",
+      "guideFieldsTitle": "Основные поля theme.json (формат 1)",
+      "guideFields": "format (должно быть 1), id, name, version (1.0.0), author, license, description. Затем board и/или pieces.\nboard.view.tilt: наклон камеры в градусах (0 = вид сверху; при значении больше 0 приложение рисует настоящую 3D-сцену). board.lighting: экспозиция, окружение (отражения), цвета основного и заполняющего света. board.scene: фон. board.frame: ширина в клетках, окраска, фаска, свечение. board.squares.light / dark: цвет, градиент или текстура, а также глянец, фаска, сетка. board.highlights: стиль fill / ring / glow и цвета. board.ambient: sweep, particles, vignette.\npieces.model: 3D-фигуры Стаунтона с белым и чёрным материалами. Или pieces.source: спрайты-изображения с шаблоном пути, содержащим {piece} (wK, bQ…) и, при желании, {res} (1x, 2x, 4x), а также baseSize, scale, anchor, offsetY, frames. Оба варианта принимают shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) и capture (fade / burst / shatter / dissolve).",
+      "guide3dTitle": "Как сделать 3D-тему (студия этого не умеет)",
+      "guide3d": "Настоящее 3D встроено: когда тема использует pieces.model или у доски наклон больше 0, приложение рисует настоящую WebGL-сцену с перспективной камерой, светом, тенями и отражениями.\n1. Процедурные фигуры. В theme.json задайте для pieces.model объект со стилем staunton, белым и чёрным материалами и необязательным scale. Материал принимает color, metalness, roughness, clearcoat, transmission (стекло), ior, emissive, emissiveIntensity и opacity. Полированное золото: metalness 1, roughness 0.2. Стекло: transmission 0.9, roughness 0.05. Слоновая кость: roughness 0.3, clearcoat 0.6.\n2. Сцена. board.view.tilt (от 0 до 65 градусов) задаёт, насколько камера отклоняется от вида сверху. board.lighting задаёт экспозицию, отражения и цвета основного и заполняющего света. Клетки, рамка и глянец берутся из того, что вы предоставите: нарисуйте две бесшовные текстуры клеток 1024 px (светлых и тёмных) и одну для рамки.\n3. Анимация: pieces.idle, pieces.motion (slide, arc или hop, со следом и кольцами удара), pieces.capture (fade, burst, shatter, dissolve), board.ambient (частицы, скользящий свет) и board.frame.glow.\n4. Собственные модели фигур (Blender или любой 3D-редактор): отрендерите 12 фигур как прозрачные изображения с одной камеры размерами 1024, 512 и 256 px в папки pieces/4x, pieces/2x и pieces/1x, с именами wP, wN, wB, wR, wQ, wK, bP … bK. Задайте pieces.source как pieces/{res}/{piece}.webp, resolutions как [\"1x\",\"2x\",\"4x\"], baseSize как 256, а anchor.y, там, где в изображении находится основание фигуры. Не запекайте тень. В 3D-сцене они стоят как билборды с мягкой тенью. Для анимированных фигур отрендерите одну горизонтальную ленту кадров на фигуру и задайте pieces.frames, а pieces.idle.style, frames.\n5. Заархивируйте содержимое папки в ZIP (theme.json в корне архива, а не во вложенной папке), переименуйте файл в .cctheme и импортируйте его. Если что-то не так, импорт точно скажет, что именно.\nОграничения: 64 МБ на архив, изображения до 8192 px и 36 мегапикселей, только png / webp / jpg / svg. Собственные 3D-сетки (glTF) и шейдеры в формат 1 не входят: загрузчику сеток нужна отдельная проверка безопасности, поэтому сегодня принимаются только процедурная модель Стаунтона и спрайты."
+    }
+  },
+  "settings": {
+    "appearance": "Внешний вид",
+    "colorMode": "Цветовой режим",
+    "modeSystem": "Как в системе",
+    "modeLight": "Светлый",
+    "modeDark": "Тёмный",
+    "accent": "Акцентный цвет",
+    "reduceMotion": "Уменьшить анимацию и эффекты",
+    "qualityLabel": "Качество графики",
+    "qualityAuto": "Автоматически",
+    "qualityHigh": "Высокое",
+    "qualityLow": "Низкое (экономит память и батарею)",
+    "qualityHint": "Ограничивает плотность пикселей доски.",
+    "language": "Язык",
+    "languageHint": "Текущий: {current}. Язык системы: {system}. Переводы пока не установлены; используется английский.",
+    "game": "Игра",
+    "defaultTc": "Контроль времени по умолчанию",
+    "allowUndo": "Разрешить брать ходы назад",
+    "about": "О приложении",
+    "aboutText": "CaissoraChess бесплатна, без рекламы и хранит ваши данные на этом устройстве.",
+    "viewMode": "Вид доски",
+    "viewAuto": "Как в теме (2D или 3D)",
+    "view2d": "Всегда плоский 2D",
+    "viewHint": "Плоский 2D меньше нагружает батарею и старые видеокарты. Фигуры только для 3D заменяются классическим набором.",
+    "languageOnline": "Языки с пометкой «скачать» загружаются один раз из репозитория проекта и затем работают офлайн.",
+    "languageOffline": "Вы не в сети: показаны только установленные языки.",
+    "data": {
+      "title": "Ваши данные",
+      "local": "Всё, что вы создаёте, остаётся на этом устройстве: партии, анализ, результаты задач, настройки и импортированные темы. Без аккаунтов, рекламы и слежки.",
+      "network": "Приложение выходит в интернет только по вашему запросу: загрузка задач, дебютов или языков. Никакие данные о вас не отправляются.",
+      "backup": "Резервная копия позволяет сохранить данные или перенести их на другое устройство."
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "Решать",
+      "browse": "Обзор",
+      "library": "Библиотека",
+      "stats": "Статистика"
+    },
+    "noneTitle": "Задачи ещё не загружены",
+    "noneText": "Задачи берутся из базы Lichess. Скачайте несколько в библиотеке, и они будут работать офлайн.",
+    "openLibrary": "Открыть Библиотеку",
+    "ratingMin": "Мин. рейтинг",
+    "ratingMax": "Макс. рейтинг",
+    "addTheme": "Добавить тему…",
+    "removeFilter": "Убрать этот фильтр",
+    "openingTag": "Тег дебюта (напр. Sicilian_Defense)",
+    "savedOnly": "Только сохранённые",
+    "unsolvedOnly": "Ещё не решённые",
+    "matches": "Подходящих задач: {n}",
+    "noMatch": "В загруженных разделах нет задач, подходящих под эти фильтры.",
+    "pick": "Нажмите «Следующая задача», чтобы начать.",
+    "rating": "Рейтинг {n}",
+    "opponentMoves": "Соперник играет…",
+    "yourMoveWhite": "Ваш ход: ход белых.",
+    "yourMoveBlack": "Ваш ход: ход чёрных.",
+    "correct": "Верно! Продолжайте.",
+    "wrong": "Не тот ход. Попробуйте ещё раз.",
+    "illegal": "Этот ход невозможен.",
+    "solved": "Решено! 🎉",
+    "gaveUp": "Вот решение.",
+    "next": "Следующая задача",
+    "hint": "Подсказка",
+    "giveUp": "Показать решение",
+    "save": "Сохранить задачу",
+    "unsave": "Убрать задачу из сохранённых",
+    "loadMore": "Загрузить ещё",
+    "libraryTitle": "Библиотека задач",
+    "libraryText": "{total} задач на этом устройстве.",
+    "download": "Скачать",
+    "imported": "Добавлено задач: {rows}.",
+    "stat": {
+      "attempts": "Попытки",
+      "solved": "Решено",
+      "clean": "Решено без ошибок",
+      "streak": "Текущая серия",
+      "avgTime": "Среднее время",
+      "recentRating": "Рейтинг недавно решённых",
+      "saved": "Сохранённые задачи",
+      "byTheme": "По темам",
+      "empty": "Решите несколько задач, чтобы увидеть статистику."
+    },
+    "theme": {
+      "advancedPawn": "Выдвинутая пешка",
+      "advantage": "Преимущество",
+      "anastasiaMate": "Мат Анастасии",
+      "arabianMate": "Арабский мат",
+      "attackingF2F7": "Атака на f2/f7",
+      "attraction": "Завлечение",
+      "backRankMate": "Мат по последней горизонтали",
+      "balestraMate": "Мат Балестра",
+      "bishopEndgame": "Слоновый эндшпиль",
+      "blindSwineMate": "Мат «слепых свиней»",
+      "bodenMate": "Мат Бодена",
+      "capturingDefender": "Уничтожение защитника",
+      "castling": "Рокировка",
+      "clearance": "Освобождение поля",
+      "collinearMove": "Ход по одной линии",
+      "cornerMate": "Угловой мат",
+      "crushing": "Сокрушительное преимущество",
+      "defensiveMove": "Оборонительный ход",
+      "deflection": "Отвлечение",
+      "discoveredAttack": "Вскрытое нападение",
+      "discoveredCheck": "Вскрытый шах",
+      "doubleBishopMate": "Мат двумя слонами",
+      "doubleCheck": "Двойной шах",
+      "dovetailMate": "Мат «ласточкин хвост»",
+      "enPassant": "Взятие на проходе",
+      "endgame": "Эндшпиль",
+      "epauletteMate": "Мат «эполеты»",
+      "equality": "Равенство",
+      "exposedKing": "Открытый король",
+      "fork": "Вилка",
+      "hangingPiece": "Незащищённая фигура",
+      "hookMate": "Мат «крюк»",
+      "interference": "Перекрытие",
+      "intermezzo": "Промежуточный ход",
+      "killBoxMate": "Мат «убийственная коробка»",
+      "kingsideAttack": "Атака на королевском фланге",
+      "knightEndgame": "Коневой эндшпиль",
+      "long": "Длинная задача",
+      "master": "Партия мастеров",
+      "masterVsMaster": "Мастер против мастера",
+      "mate": "Мат",
+      "mateIn1": "Мат в 1 ход",
+      "mateIn2": "Мат в 2 хода",
+      "mateIn3": "Мат в 3 хода",
+      "mateIn4": "Мат в 4 хода",
+      "mateIn5": "Мат в 5 ходов",
+      "middlegame": "Миттельшпиль",
+      "morphysMate": "Мат Морфи",
+      "oneMove": "Задача в один ход",
+      "opening": "Дебют",
+      "operaMate": "Оперный мат",
+      "pawnEndgame": "Пешечный эндшпиль",
+      "pillsburysMate": "Мат Пилсбери",
+      "pin": "Связка",
+      "promotion": "Превращение",
+      "queenEndgame": "Ферзевый эндшпиль",
+      "queenRookEndgame": "Ферзь и ладья в эндшпиле",
+      "queensideAttack": "Атака на ферзевом фланге",
+      "quietMove": "Тихий ход",
+      "rookEndgame": "Ладейный эндшпиль",
+      "sacrifice": "Жертва",
+      "short": "Короткая задача",
+      "skewer": "Линейный удар",
+      "smotheredMate": "Мат в «табакерке»",
+      "superGM": "Партия супергроссмейстеров",
+      "swallowstailMate": "Мат «ласточкин хвост»",
+      "trappedPiece": "Пойманная фигура",
+      "triangleMate": "Мат треугольником",
+      "underPromotion": "Превращение в младшую фигуру",
+      "veryLong": "Очень длинная задача",
+      "vukovicMate": "Мат Вуковича",
+      "xRayAttack": "Рентген",
+      "zugzwang": "Цугцванг"
+    },
+    "getTitle": "Скачать для игры офлайн",
+    "getText": "Выберите количество. Каждый набор — случайная смесь сложностей и тем.",
+    "amount": "{n} задач",
+    "browseTitle": "Или выбирайте по одной",
+    "browseText": "Смотрите превью настоящих задач и скачивайте только понравившиеся.",
+    "browseLoad": "Показать задачи",
+    "browseOthers": "Показать другие",
+    "keepAll": "Скачать все показанные",
+    "have": "Уже на устройстве",
+    "loading": "Загрузка…",
+    "removeAll": "Удалить все скачанные задачи",
+    "remove": "Удалить"
+  },
+  "study": {
+    "white": "Белые",
+    "black": "Чёрные",
+    "thinking": "Движок думает…",
+    "yourMove": "Ваш ход.",
+    "mateWhite": "Мат: выиграли белые.",
+    "mateBlack": "Мат: выиграли чёрные.",
+    "drawn": "Партия закончилась вничью.",
+    "playWhite": "Играть отсюда за белых",
+    "playBlack": "Играть отсюда за чёрных",
+    "hint": "Сделайте любой ход на доске, чтобы попробовать другое продолжение («что если»): движок ответит, и вы сможете сравнить с реальной партией.",
+    "variation": "Вариант с хода {move}",
+    "engineReplies": "Ответы движка",
+    "level": "Уровень движка",
+    "levelMax": "Максимум",
+    "compare": "Сравнить с партией",
+    "backToGame": "Вернуться к партии",
+    "compareNone": "Вариант ещё не пришёл к той же позиции, что и партия. Сыграйте ещё несколько ходов.",
+    "compareBetter": "После хода {move}: ваша линия лучше, чем в партии (партия {orig}, у вас {mine}).",
+    "compareWorse": "После хода {move}: ваша линия хуже, чем в партии (партия {orig}, у вас {mine}).",
+    "compareEqual": "После хода {move}: примерно так же, как в партии (партия {orig}, у вас {mine}).",
+    "analyse": "Разобрать партию",
+    "cancel": "Стоп",
+    "analysing": "Анализ каждой позиции…",
+    "depth": "Скорость анализа",
+    "fast": "Быстро",
+    "normal": "Обычно",
+    "deep": "Глубоко",
+    "graph": "График оценки (белые выше линии)",
+    "decisive": "Решающие моменты",
+    "noDecisive": "Решающих ошибок нет: обе стороны сыграли чисто.",
+    "showBest": "Показать лучший ход",
+    "tryIt": "Найти самому",
+    "exercise": "Найдите лучший ход ({side}).",
+    "exerciseOk": "Да: это выбор движка.",
+    "exerciseNo": "Не этот. Попробуйте ещё раз.",
+    "class": {
+      "brilliant": "Блестяще",
+      "great": "Отличный ход",
+      "best": "Лучший",
+      "excellent": "Превосходно",
+      "good": "Хороший",
+      "inaccuracy": "Неточность",
+      "miss": "Упущенный шанс",
+      "mistake": "Ошибка",
+      "blunder": "Зевок"
+    },
+    "comment": {
+      "inaccuracy": "{side} сыграли {san}, небольшая неточность примерно на {pawns} пешки. Движок предпочёл {best}.",
+      "mistake": "{side} сыграли {san}, ошибка примерно на {pawns} пешки. Движок предпочёл {best}.",
+      "blunder": "{side} сыграли {san}, серьёзный зевок примерно на {pawns} пешки. Движок предпочёл {best}.",
+      "good": "{san}: хороший ход.",
+      "best": "{san}: выбор движка.",
+      "mateAhead": "{side} сыграли {san}, и теперь на доске форсированный мат в {mate}.",
+      "allowsMate": "{side} сыграли {san}, это допускает форсированный мат в {mate}. Движок предпочёл {best}.",
+      "brilliant": "{san}: блестящий ход: жертва, сохраняющая сильную позицию.",
+      "great": "{san}: отличный ход: единственный, удерживавший позицию.",
+      "excellent": "{san}: превосходный ход, почти как выбор движка.",
+      "miss": "{san} упускает шанс: соперник только что ошибся, и {best} был сильнее."
+    },
+    "summary": "Разбор партии",
+    "accuracyOf": "Точность: {side}",
+    "accuracyHelp": "Точность сравнивает каждый ход с лучшим ходом движка: 100 значит, что вы всегда находили его. Метки показывают, сколько шансов на победу потеряно ходом.",
+    "why": {
+      "hangsMoved": "Почему: фигуру ({piece}) на {square} можно просто взять.",
+      "leavesEnPrise": "Почему: вы оставляете фигуру ({piece}) на {square} под боем.",
+      "missedMateNow": "Почему: был мат в один ход.",
+      "missedCapture": "Почему: можно было бесплатно взять фигуру ({piece}) на {square}.",
+      "missedFork": "Почему: ход фигуры ({piece}) на {square} атакует сразу две фигуры.",
+      "missedPromotion": "Почему: можно было превратить пешку на {square}.",
+      "none": "Ни одна тактика не объясняет это: позиция просто ухудшилась (см. лучший ход)."
+    }
+  },
+  "memory": {
+    "title": "Память ваших дебютов",
+    "intro": "Составьте репертуар, и Caissora будет возвращать каждую линию незадолго до того, как вы её забудете.",
+    "stat": {
+      "total": "Линий в репертуаре",
+      "due": "К повторению сейчас",
+      "learned": "Хорошо выучено",
+      "recognition": "Точность узнавания"
+    },
+    "startReview": "Повторить линии к сроку ({n})",
+    "emptyHint": "Ваш репертуар пуст. Найдите ниже дебют и добавьте его за белых или за чёрных.",
+    "nothingDue": "Повторять пока нечего. Возвращайтесь позже, или потренируйте узнавание.",
+    "white": "Белые",
+    "black": "Чёрные",
+    "lapses": "забыто {n}× · повторений: {a}",
+    "dueNow": "пора повторять",
+    "dueIn": "через {d} дн.",
+    "remove": "Удалить из репертуара",
+    "added": "«{name}» добавлен в ваш репертуар.",
+    "weak": {
+      "title": "Хуже всего известные линии",
+      "hint": "Варианты, которые вы забываете чаще всего или которые ждут повторения дольше всего.",
+      "none": "Слабых линий пока нет, сначала повторите несколько линий."
+    },
+    "repertoire": {
+      "title": "Репертуар",
+      "none": "Линий пока нет."
+    },
+    "add": {
+      "title": "Добавить в репертуар",
+      "hint": "Выберите цвет, которым вы будете играть эту линию."
+    },
+    "addWhite": "За белых",
+    "addBlack": "За чёрных",
+    "review": {
+      "go": "Сыграйте линию по памяти.",
+      "as": "Ваш цвет: {colour}.",
+      "progress": "{n} из {total}",
+      "next": "Далее",
+      "stop": "Назад",
+      "done": "Повторение завершено."
+    },
+    "doneTitle": {
+      "clean": "Дебют пройден: безупречно!",
+      "hinted": "Дебют пройден, с подсказками",
+      "failed": "Неверный ход: этот дебют вернётся завтра"
+    },
+    "result": {
+      "clean": "Запомнено. Следующее повторение через {d} дн.",
+      "hinted": "Запомнено с помощью подсказок. Следующее повторение через {d} дн.",
+      "failed": "Забыто: вернётся завтра."
+    },
+    "recognition": {
+      "start": "Узнать дебют",
+      "title": "Что это за дебют?",
+      "hint": "Назовите дебют по сыгранным ходам.",
+      "right": "Верно!",
+      "wrong": "Это был {name} ({eco})."
+    },
+    "stress": {
+      "title": "Стресс-тест репертуара",
+      "intro": "Stockfish играет за соперника: в каждом месте, где он может отклониться, он находит разумные ответы, не покрытые вашим репертуаром.",
+      "run": "Запустить стресс-тест",
+      "running": "Stockfish проверяет ваш репертуар…",
+      "needRepertoire": "Сначала добавьте несколько линий в репертуар.",
+      "none": "Непокрытых ответов не найдено, ваш репертуар выдерживает эту проверку.",
+      "summary": "Найдено непокрытых ответов: {n}, из них опасных для вас: {danger}.",
+      "danger": "Опасно",
+      "playable": "Играбельно",
+      "detail": "Оценка движка для вас: {eval}. Стили соперника, которые выбрали бы этот ход: {styles}.",
+      "noStyle": "никакие в особенности",
+      "train": "Потренировать этот вариант",
+      "more": "Ещё не показано: {n}.",
+      "trainAs": "Целевая тренировка, ваш цвет, {colour}: найдите лучшие ходы движка.",
+      "result": {
+        "clean": "Вы нашли лучшую линию.",
+        "hinted": "Готово, с подсказками.",
+        "failed": "Не выбор движка, попробуйте ещё раз из списка."
+      }
+    },
+    "notReviewed": "ещё не повторялось"
+  },
+  "dna": {
+    "title": "Ваша шахматная ДНК",
+    "empty": "Сначала сыграйте и сохраните несколько партий, ваш профиль стиля строится по ним.",
+    "noData": "недостаточно данных",
+    "needMore": "нужно больше партий (пока {n})",
+    "dim": {
+      "aggression": "Агрессия",
+      "tactics": "Тактика",
+      "defence": "Защита",
+      "strategy": "Стратегия",
+      "endgames": "Эндшпиль"
+    },
+    "label": {
+      "attacker": "Вы играете как атакующий игрок: взятия и шахи приходят рано и часто.",
+      "positional": "Вы играете как позиционный игрок: терпеливый манёвр вместо быстрых ударов.",
+      "resilient": "Вы стойкий игрок: вы хорошо набираете очки, даже отстав по материалу.",
+      "endgame": "Вы специалист по эндшпилю: вы хорошо реализуете преимущество, когда доска пустеет.",
+      "balanced": "Ваш стиль уравновешен между атакой и манёвром.",
+      "unknown": "Пока слишком мало партий, чтобы описать ваш стиль."
+    },
+    "record": "Побед: {w}, ничьих: {d}, поражений: {l} в {n} партиях; средняя длина, {plies} ходов.",
+    "evolution": {
+      "title": "Развитие",
+      "need": "Сыграйте хотя бы два блока партий, чтобы увидеть, как меняется ваш стиль.",
+      "hint": "Каждая точка: блок примерно из {n} партий."
+    },
+    "habits": {
+      "title": "Привычки",
+      "first": "За белых вы начинаете с {mv} в {n} из {of} партий.",
+      "e4": "За чёрных против 1.e4 вы отвечаете {mv} в {n} из {of} партий.",
+      "early": "Партий, проигранных быстрее чем за 15 ходов: {n}."
+    },
+    "method": "Оценки: это простые эвристики, вычисляемые на этом устройстве по вашим сохранённым партиям и результатам решения задач: без движка и без догадок. Показатель остаётся пустым, пока за ним не накопится достаточно партий.",
+    "privacy": "Ваша шахматная ДНК вычисляется на этом устройстве по сохранённым партиям и результатам задач. Она никуда не загружается и ни с кем не сравнивается."
+  },
+  "language": {
+    "choose": "Выберите язык",
+    "chooseHint": "Языки скачиваются один раз и затем работают офлайн.",
+    "offlineHint": "Вы не в сети: показаны только английский и уже установленные языки.",
+    "download": "скачать",
+    "downloading": "Загрузка…",
+    "failed": "Не удалось установить язык: {error}"
+  },
+  "backup": {
+    "title": "Резервная копия и восстановление",
+    "intro": "Файл .caissora содержит ваши партии, настройки, репертуар, прогресс по задачам и установленные темы. Скачанные наборы данных не включаются.",
+    "create": "Создать копию",
+    "fromFile": "Восстановить из файла…",
+    "restore": "Восстановить",
+    "confirm": "Заменить мои данные?",
+    "none": "Резервных копий пока нет.",
+    "where": "Сохранено в: {path}",
+    "created": "Копия сохранена: {name} ({size}).",
+    "restored": "Восстановлено элементов: {n}, тем: {themes}. Перезагрузка…",
+    "tooLarge": "Этот файл слишком велик для резервной копии."
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "Дебют: {name} ({eco})",
+    "tone": {
+      "label": "Спутник",
+      "coach": "Тренер: объясняет",
+      "friend": "Друг: неформально",
+      "brief": "Кратко: мало слов",
+      "off": "Выкл."
+    },
+    "hint": "Комментарии строятся по правилам и оценке Stockfish прямо на этом устройстве. Никакого онлайн-ИИ не используется.",
+    "coach": {
+      "best": {
+        "0": "Отлично: такой ход нравится и движку.",
+        "1": "Точно. Вы сохранили баланс позиции в свою пользу.",
+        "2": "Хорошо сыграно: точно и целеустремлённо."
+      },
+      "good": {
+        "0": "Хороший ход. Можно было чуть лучше, но беспокоиться не о чем.",
+        "1": "Надёжный выбор. Вы держите позицию под контролем.",
+        "2": "Разумно. Можно было немного улучшить, но план работает."
+      },
+      "inaccuracy": {
+        "0": "Небольшая неточность: проверьте, не было ли более активного варианта.",
+        "1": "Не самый точный ход. Прежде чем ходить, спросите себя, чем угрожает соперник.",
+        "2": "Немного неточно, позиция стала чуть сложнее."
+      },
+      "mistake": {
+        "0": "Это ошибка. Перед каждым ходом перечисляйте шахи, взятия и угрозы.",
+        "1": "Настоящая ошибка: оценка заметно изменилась. Разберите эту позицию после партии.",
+        "2": "Осторожнее: этим ходом вы дали сопернику реальные шансы."
+      },
+      "blunder": {
+        "0": "Это серьёзный зевок. Сделайте вдох и ищите лучшую защиту.",
+        "1": "Крупная ошибка, но партия не окончена, пока не окончена. Найдите самый стойкий ход.",
+        "2": "Ох. Сохраните эту позицию для разбора ошибок позже."
+      },
+      "status": {
+        "winning": "Теперь у вас явное преимущество. Реализуйте его аккуратно: разменивайте фигуры, не давайте контригры.",
+        "losing": "Вам трудно. Ищите ловушки, сохраняйте фигуры и усложняйте жизнь сопернику.",
+        "equal": "Позиция выровнялась.",
+        "mating": "Есть форсированный мат в {n}. Просчитайте его до конца!",
+        "mated": "Внимание: у соперника есть форсированный мат в {n}."
+      },
+      "start": "Добро пожаловать. Играйте по плану: развивайтесь, контролируйте центр, рокируйтесь.",
+      "won": "Поздравляю! Разберите партию, чтобы увидеть, где решилась победа.",
+      "lost": "Каждое поражение, урок. Архив может проанализировать эту партию для вас.",
+      "draw": "Ничья: справедливый дележ очков."
+    },
+    "friend": {
+      "best": {
+        "0": "Отлично! Просто класс.",
+        "1": "Да! Именно так.",
+        "2": "О, хороший ход. Ты в ударе."
+      },
+      "good": {
+        "0": "Хорошо.",
+        "1": "Неплохо!",
+        "2": "Меня устраивает."
+      },
+      "inaccuracy": {
+        "0": "Хм, небольшая шероховатость.",
+        "1": "Ну, наверное, не лучший, ничего страшного.",
+        "2": "Я бы поискал что-нибудь поострее."
+      },
+      "mistake": {
+        "0": "Ой: это было больновато.",
+        "1": "Ой-ой. Это дало им шанс.",
+        "2": "Ах, промах. Не расстраивайся!"
+      },
+      "blunder": {
+        "0": "Ого!! Глубокий вдох. Ищи лучшую защиту.",
+        "1": "О нет. Ладно: с каждым бывает. Борись дальше!",
+        "2": "Тяжёлый момент. Но продолжай, всё может случиться."
+      },
+      "status": {
+        "winning": "Теперь ты точно выигрываешь! Не спеши.",
+        "losing": "Дела идут туго… но заставь их потрудиться.",
+        "equal": "Снова поровну. Игра продолжается!",
+        "mating": "Мат в {n}! Видишь?",
+        "mated": "Осторожно: против тебя мат в {n}!"
+      },
+      "start": "Поехали! Получай удовольствие и играй по-своему.",
+      "won": "У тебя получилось! Отличная партия!",
+      "lost": "Хорошая борьба. Хочешь посмотреть, что пошло не так?",
+      "draw": "Ничья. Пожмём руки!"
+    },
+    "brief": {
+      "best": {
+        "0": "Лучший.",
+        "1": "Точно.",
+        "2": "Сильно."
+      },
+      "good": {
+        "0": "Хорошо.",
+        "1": "Неплохо.",
+        "2": "Нормально."
+      },
+      "inaccuracy": {
+        "0": "Неточность.",
+        "1": "Неточно.",
+        "2": "Небольшой промах."
+      },
+      "mistake": {
+        "0": "Ошибка.",
+        "1": "Промах.",
+        "2": "Больно."
+      },
+      "blunder": {
+        "0": "Зевок.",
+        "1": "Грубая ошибка.",
+        "2": "Крупный промах."
+      },
+      "status": {
+        "winning": "Выигрыш.",
+        "losing": "Проигрыш.",
+        "equal": "Равенство.",
+        "mating": "Мат в {n}.",
+        "mated": "Вам мат в {n}."
+      },
+      "start": "Удачи.",
+      "won": "Победа.",
+      "lost": "Поражение.",
+      "draw": "Ничья."
+    }
+  },
+  "scenario": {
+    "title": "Сценарии",
+    "intro": "Расставьте любую позицию, выберите цвет, соперника, часы и цель, затем сыграйте её, сохраните или поделитесь ею в виде кода.",
+    "new": "Новый сценарий",
+    "none": "Сохранённых сценариев пока нет.",
+    "import": "Импортировать код",
+    "imported": "Импортировано: «{name}».",
+    "play": "Играть",
+    "edit": "Изменить",
+    "delete": "Удалить сценарий",
+    "back": "Назад",
+    "retry": "Ещё раз",
+    "full": "полная сила",
+    "name": "Название",
+    "yourColor": "Вы играете за",
+    "opponent": "Соперник",
+    "goalLabel": "Цель",
+    "noteLabel": "Заметка",
+    "saved": "Сценарий сохранён.",
+    "code": "Код сценария",
+    "copied": "Код скопирован в буфер обмена.",
+    "copyManually": "Выделите код и скопируйте его.",
+    "go": "Приготовьтесь…",
+    "thinking": "Соперник думает…",
+    "yourTurn": "Ваш ход.",
+    "moves": "Ваши ходы: {n}",
+    "success": "Цель достигнута!",
+    "engineError": "Движок недоступен: {error}",
+    "fail": {
+      "lost": "Вы проиграли. Попробуйте ещё раз!",
+      "drawn": "Это была ничья: цель требовала победы.",
+      "too_slow": "Слишком медленно: у цели было ограничение по числу ходов.",
+      "timeout": "У вас закончилось время."
+    },
+    "goal": {
+      "win": "Поставьте мат сопернику.",
+      "winWithin": "Поставьте мат не более чем за ходов: {n}.",
+      "survive": "Не проиграйте в течение ходов: {n}.",
+      "kindWin": "Победить",
+      "kindWinWithin": "Победить за N ходов",
+      "kindSurvive": "Продержаться N ходов"
+    },
+    "editor": {
+      "title": "Сценарий",
+      "board": "Редактор позиции",
+      "palette": "Фигуры",
+      "erase": "Стереть",
+      "valid": "Позиция корректна.",
+      "badFen": "Не удалось прочитать этот FEN.",
+      "toMove": "Очередь хода",
+      "whiteToMove": "Ход белых",
+      "blackToMove": "Ход чёрных",
+      "fullStrength": "Полная сила",
+      "clock": "Ваши часы",
+      "noClock": "Без часов",
+      "minutes": "{n} мин",
+      "test": "Пробная игра",
+      "save": "Сохранить",
+      "share": "Поделиться кодом",
+      "start": "Начальная позиция",
+      "kingsOnly": "Только короли"
+    }
+  },
+  "campaign": {
+    "title": "Кампании",
+    "intro": "Короткие цепочки глав. Завершите одну, чтобы открыть следующую.",
+    "chapterCount": "Глав пройдено: {done} из {total}",
+    "locked": "Закрыто: сначала завершите предыдущую главу.",
+    "start": "Начать главу",
+    "next": "Следующая глава",
+    "back": "Все кампании",
+    "chapter": "Глава {n}",
+    "goalHeader": "Ваше задание",
+    "lesson": "Что запомнить",
+    "allDone": "Кампания пройдена!",
+    "attempts": "Попыток: {n}"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "Основы эндшпиля",
+      "summary": "Освойте технику, которая превращает выигранный эндшпиль в настоящую победу.",
+      "chapters": {
+        "queen": {
+          "title": "Король и ферзь",
+          "task": "Мат ферзём",
+          "intro": "Ферзём отрежьте короля, затем подведите свой король. Остерегайтесь пата: никогда не оставляйте вражеского короля без хода, если это не мат.",
+          "done": "Мат ферзём и королём: ограничить, приблизиться, поставить мат, и всегда сначала проверять на пат."
+        },
+        "rook": {
+          "title": "Король и ладья",
+          "task": "Мат ладьёй",
+          "intro": "Отрежьте вражеского короля по горизонтали, затем своим королём оттесняйте его шаг за шагом. Ладья ставит последний шах по краю доски.",
+          "done": "Мат ладьёй и королём: сужайте «коробку» шаг за шагом; ладья никогда не стоит там, где король может её атаковать."
+        },
+        "bishops": {
+          "title": "Два слона",
+          "task": "Мат двумя слонами",
+          "intro": "Два слона контролируют соседние диагонали и загоняют короля в угол. Держите их рядом и подключите своего короля.",
+          "done": "Два слона могут форсировать мат, но только в правильном углу, наберитесь терпения."
+        },
+        "lucena": {
+          "title": "Позиция Лусены",
+          "task": "Постройте мост",
+          "intro": "Пешка на седьмой горизонтали, а ваш король стоит перед ней. Освободите путь пешке, построив мост ладьёй на четвёртой горизонтали.",
+          "done": "Лусена: ладья на четвёртую горизонталь, затем укройте короля от шахов."
+        },
+        "pawn": {
+          "title": "Ферзь против пешки",
+          "task": "Остановите пешку",
+          "intro": "Пешка, готовая превратиться, опасна, но ваш ферзь может шахами заставить вражеского короля встать перед собственной пешкой. Затем подтянется ваш король.",
+          "done": "Шахи, загоняющие короля на неудобное поле, выигрывают темпы."
+        }
+      }
+    },
+    "tactics": {
+      "title": "Тактические приёмы",
+      "summary": "Замечайте классические матовые схемы и завершайте партию.",
+      "chapters": {
+        "backrank": {
+          "title": "Мат по последней горизонтали",
+          "task": "Найдите мат",
+          "intro": "У короля, зажатого собственными пешками, нет поля для отступления. Ладья или ферзь, вставшие на последнюю горизонталь, ставят мат.",
+          "done": "Мат по последней горизонтали: ищите его всякий раз, когда у вражеского короля нет форточки."
+        },
+        "scholar": {
+          "title": "Слабое поле f7",
+          "task": "Ударьте по f7",
+          "intro": "В начале партии f7 защищено только королём. Ферзь и слон, нацеленные на него, могут быстро закончить партию.",
+          "done": "Никогда не оставляйте f7 (или f2) защищённым только королём."
+        },
+        "smothered": {
+          "title": "Мат в «табакерке»",
+          "task": "Жертва ради мата",
+          "intro": "Король окружён собственными фигурами. Достаточно шаха конём, но сначала нужно отдать ферзя, чтобы заманить ладью на g8.",
+          "done": "Мат в «табакерке»: ловушку строят собственные фигуры короля."
+        },
+        "sacrifice": {
+          "title": "Атака на короля",
+          "task": "Прорвитесь",
+          "intro": "Когда ваши фигуры нацелены на короля, жертва, вскрывающая позицию, часто выигрывает форсированно. Сосчитайте атакующих и защитников.",
+          "done": "Фигуры у короля важнее материала в другом месте, сначала просчитывайте форсированные ходы."
+        }
+      }
+    },
+    "defence": {
+      "title": "Защита и реализация",
+      "summary": "Держите трудное и реализуйте лёгкое.",
+      "chapters": {
+        "pawns": {
+          "title": "Держите крепость",
+          "task": "Сохраните свои пешки",
+          "intro": "Этот пешечный эндшпиль равен. Держите короля активным, не создавайте слабостей и не торопитесь.",
+          "done": "В равном эндшпиле самый безопасный план обычно, держать короля активным."
+        },
+        "opposition": {
+          "title": "Борьба за оппозицию",
+          "task": "Ничья благодаря оппозиции",
+          "intro": "Вы защищаетесь, ваш король стоит перед пешкой. Сохраняйте оппозицию и оставайтесь перед пешкой: атакующий не сможет продвинуться.",
+          "done": "Оппозиция решает пешечные эндшпили: выигрывает та сторона, которой НЕ нужно ходить."
+        },
+        "philidor": {
+          "title": "Защита Филидора",
+          "task": "Удержите ладейный эндшпиль",
+          "intro": "Держите ладью на шестой горизонтали, пока пешка не пойдёт вперёд, затем переходите к шахам сзади.",
+          "done": "Филидор: ладья на шестой горизонтали, затем шахи сзади, как только пешка пойдёт."
+        },
+        "convert": {
+          "title": "Реализуйте преимущество",
+          "task": "Используйте лишнего ферзя",
+          "intro": "Вы впереди на целого ферзя. Развивайтесь, рокируйтесь и разменивайте фигуры; не попадайтесь на дешёвые уловки.",
+          "done": "Когда вы впереди, упрощайте и держите всё защищённым."
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "Локальный турнир",
+    "intro": "Серия партий против компьютерных соперников нарастающей силы и разных стилей. По одной партии с каждым, цвета чередуются, офлайн. Результаты сохраняются, так что можно продолжить позже.",
+    "defaultName": "Мой турнир",
+    "opponents": "Число соперников",
+    "eloStart": "Elo первого соперника",
+    "eloStep": "Прирост Elo на соперника",
+    "firstColor": "Ваш цвет в 1-м туре",
+    "engineRange": "Этот движок играет в диапазоне Elo от {lo} до {hi}; значения вне него корректируются.",
+    "create": "Создать турнир",
+    "none": "Турниров пока нет.",
+    "progress": "Партий: {done} из {total}",
+    "finished": "завершён",
+    "resume": "Продолжить",
+    "view": "Открыть",
+    "delete": "Удалить турнир",
+    "all": "Все турниры",
+    "record": "Побед: {w} · ничьих: {d} · поражений: {l}",
+    "performance": "Рейтинг выступления: {elo}",
+    "complete": "Турнир завершён!",
+    "playRound": "Играть тур {n}",
+    "starting": "Запуск движка…",
+    "resign": "Сдаться",
+    "leave": "Выйти (партия не засчитывается)",
+    "continue": "Продолжить",
+    "roundTitle": "Тур {n} из {total}",
+    "youWhite": "Вы играете белыми.",
+    "youBlack": "Вы играете чёрными.",
+    "eloClamped": "Соперник скорректирован до Elo {elo} (предел движка).",
+    "result": {
+      "win": "Вы выиграли!",
+      "draw": "Ничья.",
+      "loss": "Вы проиграли."
+    },
+    "why": {
+      "checkmate": "мат",
+      "stalemate": "пат",
+      "insufficient_material": "недостаточный материал",
+      "threefold_repetition": "троекратное повторение",
+      "fifty_move_rule": "правило пятидесяти ходов"
+    },
+    "col": {
+      "opponent": "Соперник",
+      "style": "Стиль",
+      "color": "Цвет",
+      "result": "Результат"
+    }
+  },
+  "spectate": {
+    "title": "Движок против движка",
+    "watch": "Смотреть игру движков",
+    "speed": "Скорость",
+    "slow": "Медленно",
+    "normal": "Обычная",
+    "fast": "Быстро",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "restart": "Заново",
+    "result": {
+      "white": "Мат: выиграли белые.",
+      "black": "Мат: выиграли чёрные.",
+      "draw": "Ничья."
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "Новая тема",
+      "bots": "Новый набор ботов",
+      "botsText": "Наборы ботов скоро появятся в магазине.",
+      "themeText": "Наборы ботов скоро появятся в магазине.",
+      "open": "Открыть на Ko-fi"
+    }
+  },
+  "bots": {
+    "subtitle": "Соперники из наборов ботов (.ccbot): у каждого своё лицо, уровень и стиль.",
+    "empty": "Наборов пока нет. Импортируйте файл .ccbot.",
+    "import": "Импортировать набор ботов",
+    "copyAi": "Скопировать формат для ИИ",
+    "copied": "Формат скопирован. Отдайте его ИИ, чтобы настроить бота.",
+    "aiHint": "Нужен свой бот? Скопируйте формат, дайте ИИ, опишите игрока и сохраните результат как набор .ccbot.",
+    "remove": "Удалить",
+    "removeConfirm": "Удалить «{name}»?",
+    "imported": "Импортировано {name}: ботов {n}.",
+    "importFailed": "Не удалось импортировать набор"
+  }
+}

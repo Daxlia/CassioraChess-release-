@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "中文（简体）"
+  },
+  "app": {
+    "startFailed": "CaissoraChess 无法启动：{error}",
+    "viewFailed": "无法加载此部分：{error}",
+    "dbRecovered": "您的数据文件已损坏。已将其另存为 {name}，并创建了新文件。",
+    "dbTemporary": "Caissora 无法写入 {name}。本次会话中的更改将不会被保存。",
+    "dataNoticeTitle": "您的数据",
+    "gotIt": "知道了"
+  },
+  "nav": {
+    "label": "主导航",
+    "play": "对弈",
+    "training": "训练",
+    "academy": "学院",
+    "themes": "主题",
+    "settings": "设置",
+    "archive": "棋谱库",
+    "bots": "机器人"
+  },
+  "common": {
+    "retry": "重试",
+    "cancel": "取消"
+  },
+  "board": {
+    "flip": "翻转棋盘",
+    "view": {
+      "label": "视角",
+      "reset": "重置",
+      "top": "俯视",
+      "low": "低角度",
+      "hint": "拖动边框或背景可旋转和倾斜 · 滚轮或双指缩放 · 双击背景可重置",
+      "expand": "放大",
+      "collapse": "关闭"
+    }
+  },
+  "piece": {
+    "queen": "后",
+    "rook": "车",
+    "bishop": "象",
+    "knight": "马",
+    "pawn": "兵"
+  },
+  "replay": {
+    "start": "开局",
+    "first": "第一步",
+    "prev": "上一步",
+    "next": "下一步",
+    "last": "最后一步"
+  },
+  "play": {
+    "tab": {
+      "game": "对局",
+      "archive": "我的对局",
+      "tournaments": "锦标赛"
+    },
+    "moves": "着法",
+    "vsEngine": "对战 Stockfish",
+    "engine": "引擎",
+    "you": "你",
+    "newGame": "新对局",
+    "start": "开始对局",
+    "resign": "认输",
+    "offerDraw": "提和",
+    "undo": "悔棋",
+    "engineStarting": "正在启动引擎…",
+    "pressNew": "点击“新对局”开始。",
+    "strength": "引擎强度",
+    "strengthElo": "限制为 Elo {elo}",
+    "fullStrength": "全力",
+    "eloNote": "引擎声明的范围为 {min}–{max}。这是引擎的设定，并非官方等级分。",
+    "noEloSupport": "此引擎版本不支持限制强度。",
+    "color": "你的执子颜色",
+    "white": "白方",
+    "black": "黑方",
+    "random": "随机",
+    "timeControl": "用时规则",
+    "minutes": "分钟",
+    "increment": "每步加秒（秒）",
+    "tc": {
+      "bullet": "超快棋",
+      "blitz": "闪电战",
+      "rapid": "快棋",
+      "classical": "慢棋",
+      "unlimited": "不计时",
+      "custom": "自定义"
+    },
+    "promoteTitle": "升变为",
+    "draw": "和棋",
+    "youWon": "你赢了",
+    "youLost": "你输了",
+    "result": {
+      "checkmate": "将死",
+      "stalemate": "逼和",
+      "insufficient": "子力不足",
+      "fifty": "五十步规则",
+      "threefold": "三次重复局面",
+      "resigned": "认输",
+      "timeout": "超时判负",
+      "agreed": "协议和棋"
+    },
+    "drawDeclined": "引擎拒绝了和棋。",
+    "saveFailed": "无法保存对局：{error}",
+    "adaptive": "根据我的战绩调整强度",
+    "adaptiveNote": "根据你最近的对局建议：Elo {elo}",
+    "personality": {
+      "label": "对手风格",
+      "hint": "引擎只会在损失很小的着法中选择；由风格决定哪一步最符合其性格。",
+      "neutral": "中立（最佳着法）",
+      "random": "每局随机",
+      "aggressive": "进攻型",
+      "defensive": "防守型",
+      "positional": "局面型",
+      "tactical": "战术型",
+      "unpredictable": "难以预测"
+    },
+    "reviewGame": "复盘这盘棋",
+    "weakNote": "低于 1320 时，引擎会故意像初学者一样下棋（随机失误）。这些等级只是估计值，并非实测等级分。",
+    "bot": {
+      "label": "对手机器人",
+      "none": "标准引擎"
+    },
+    "level": {
+      "title": "你的水平如何？",
+      "intro": "选择一个起始水平，之后可随时在对局设置中更改。如果你已有等级分，请在下方输入。",
+      "beginner": "初学者",
+      "casual": "偶尔下棋",
+      "club": "俱乐部水平",
+      "strong": "高水平",
+      "custom": "我已有等级分",
+      "customHint": "范围 {min} 到 {max}",
+      "skip": "跳过",
+      "useCustom": "使用我的等级分"
+    }
+  },
+  "archive": {
+    "mine": "我的对局",
+    "empty": "还没有保存的对局: : 在“对弈”中下完一局后就会出现在这里。",
+    "pick": "选择一局棋进行复盘。",
+    "win": "胜",
+    "loss": "负",
+    "unfinished": "未完成",
+    "subtitle": "名局与赛事直播，支持复盘、引擎分析和“假如”推演。",
+    "tab": {
+      "historical": "历史名局",
+      "mine": "我的对局",
+      "dna": "棋风 DNA"
+    },
+    "back": "返回列表",
+    "matches": "{n} 局",
+    "noMatch": "没有符合这些筛选条件的对局。",
+    "searchPlaceholder": "棋手或赛事",
+    "yearMin": "起始年份",
+    "yearMax": "截止年份",
+    "minElo": "最低 Elo（任一方）",
+    "result": "结果",
+    "anyResult": "任意结果",
+    "source": "来源",
+    "allSources": "所有来源",
+    "licence": "许可协议",
+    "round": "轮次",
+    "original": "Lichess 上的原始对局",
+    "sources": "对局合集",
+    "aboutTitle": "这是什么？",
+    "about": "由大师和顶级赛事中下出的真实对局。点击一局棋即可逐步复盘，让引擎进行分析，或从任意局面尝试“假如”。",
+    "aboutMore": "目前仅收录了少数名局。若要再添加数千局，请使用左侧的“添加更多对局”（每次下载一个月的赛事对局）。",
+    "whiteWins": "白方胜",
+    "blackWins": "黑方胜",
+    "drawn": "和棋",
+    "unknownResult": "未完成",
+    "moves": "步",
+    "broadcasts": "Lichess 赛事直播",
+    "gamesCount": "{n} 局",
+    "manage": "显示已安装的 {n} 个文件",
+    "addMore": "添加更多对局",
+    "broadcastText": "来自 Lichess Broadcasts 的赛事对局（CC BY-SA 4.0）：每月一个文件，1–30 MB。对局会逐步校验，原始文件保持不变。",
+    "month": "月份",
+    "download": "下载",
+    "imported": "{month}：已导入 {games} 局（{skipped} 局因无效或非标准国际象棋而被跳过）。"
+  },
+  "training": {
+    "subtitle": "练习开局、解答谜题: : 一切都在本设备上运行。",
+    "openings": "开局浏览器",
+    "puzzles": "谜题",
+    "memory": "开局记忆",
+    "help": {
+      "openings": "浏览数千种有名称的开局，在棋盘上观看着法并亲自练习。",
+      "memory": "对你保存的开局进行间隔重复复习：应用会在你快要忘记之前再次提问。",
+      "puzzles": "来自真实对局的战术谜题，可按主题和难度筛选。"
+    }
+  },
+  "openings": {
+    "preparing": "正在准备开局数据库…",
+    "downloading": "正在下载开局… {kb} KB",
+    "failed": "无法准备开局数据库：{error}",
+    "searchPlaceholder": "按名称或 ECO 代码搜索",
+    "savedOnly": "仅已保存",
+    "noResults": "没有符合搜索条件的开局。",
+    "noSaved": "你还没有保存任何开局。",
+    "pick": "选择一个开局以查看其着法。",
+    "save": "保存到库",
+    "remove": "从库中移除",
+    "practice": {
+      "title": "练习此开局",
+      "guided": "引导练习",
+      "recall": "回忆练习",
+      "go": "轮到你走棋。",
+      "hint": "显示提示",
+      "correct": "正确: : 这是定式着法。",
+      "illegal": "这一步不合法。",
+      "deviation": "着法合法，但不属于这条变化。这条变化接下来走 {move}。",
+      "complete": "变化完成。",
+      "doneTitle": "开局练习完成！",
+      "doneText": "你完整走完了 {name} 的整条变化，没有出错。",
+      "again": "再练一次",
+      "notBook": "不是定式着法"
+    }
+  },
+  "academy": {
+    "subtitle": "已完成 {done} / {total} 节课程。",
+    "completed": "已完成",
+    "steps": "{n} 个步骤",
+    "back": "课程",
+    "next": "下一步",
+    "finish": "完成课程",
+    "correct": "正确！",
+    "tryAgain": "不太对: : 再试一次。",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "将杀基础",
+        "summary": "用车和后将杀。",
+        "s1": "将杀即对局结束：王被攻击，且无法逃离、阻挡或吃掉攻击子。",
+        "s2": "这是底线杀。车沿第一横线将军，黑王被困在自己的兵后面。",
+        "s3": "轮到你了：黑王被自己的兵堵住了去路。请找出一步杀。",
+        "s4": "王和后需要配合。请找出将军的一步，同时让黑王无法吃掉你的后。"
+      },
+      "forks": {
+        "title": "捉双",
+        "summary": "用马同时攻击两个棋子。",
+        "s1": "捉双是指一步棋同时攻击对方两个或更多棋子。马因为会跳跃，尤其擅长捉双。",
+        "s2": "f7 上的马同时将军并攻击后。黑方必须先保住王，然后白方吃掉后。",
+        "s3": "请找出同时攻击王和后的马步。"
+      },
+      "opening-principles": {
+        "title": "开局原则",
+        "summary": "控制中心并出动子力。",
+        "s1": "开局时要争夺中心，出动马和象，并让王进入安全位置。",
+        "s2": "走出一步争夺中心或出动一个棋子的好棋。",
+        "s3": "黑方已占据中心的空间。请向中心出动一匹马。",
+        "s4": "做得好。记住：中心、出子、王的安全。"
+      },
+      "pawns": {
+        "title": "Pawns",
+        "summary": "How pawns move, capture and promote.",
+        "s1": "Pawns move straight ahead one square, or two from their starting square. They capture one square diagonally forward. A pawn that reaches the last rank becomes a queen (or another piece).",
+        "s2": "Capture the black pawn with your pawn. Pawns capture diagonally.",
+        "s3": "Push the pawn to the last rank to promote it to a queen."
+      },
+      "rook-bishop": {
+        "title": "Rook and bishop",
+        "summary": "Straight lines and diagonals.",
+        "s1": "The rook moves in straight lines along ranks and files. The bishop moves along diagonals and always stays on the same colour of square. Neither can jump over pieces.",
+        "s2": "The black pawn is undefended. Capture it with the rook.",
+        "s3": "Capture the knight with your bishop along the diagonal."
+      },
+      "knight": {
+        "title": "The knight",
+        "summary": "The only piece that jumps.",
+        "s1": "The knight moves in an L shape: two squares in one direction and one to the side. It is the only piece that can jump over others.",
+        "s2": "Capture the pawn with your knight, and notice that it also gives check."
+      },
+      "queen": {
+        "title": "The queen",
+        "summary": "Rook and bishop in one.",
+        "s1": "The queen is the strongest piece. She moves like a rook and a bishop together: any number of squares in a straight line or along a diagonal.",
+        "s2": "Take the pawn on c3 with your queen, moving along the diagonal."
+      },
+      "castling": {
+        "title": "Castling",
+        "summary": "Safety for the king, activity for the rook.",
+        "s1": "Castling moves the king two squares toward a rook, and the rook jumps to the other side of the king. You can only castle if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "s2": "Castle kingside: move the king two squares toward the h1 rook."
+      },
+      "en-passant": {
+        "title": "En passant",
+        "summary": "The special pawn capture.",
+        "s1": "If a pawn moves two squares and lands next to an enemy pawn, that pawn may capture it as if it had moved only one square. You must do it right away or the chance is lost.",
+        "s2": "Black just played d7-d5. Capture the pawn en passant."
+      },
+      "hanging": {
+        "title": "Free pieces",
+        "summary": "Look for pieces nobody defends.",
+        "s1": "Before every move ask: what is attacked, and what is undefended? A piece that is attacked and not defended is free to take.",
+        "s2": "Black left the queen undefended. Take it."
+      },
+      "pins": {
+        "title": "Pins",
+        "summary": "A piece that cannot move.",
+        "s1": "A pin attacks a piece that has something more valuable behind it. If the piece behind is the king, the pinned piece cannot legally move at all.",
+        "s2": "Pin the knight to the black king with your bishop."
+      },
+      "discovered": {
+        "title": "Discovered attacks",
+        "summary": "Move one piece, attack with another.",
+        "s1": "A discovered attack happens when you move a piece out of the way and reveal an attack from the piece behind it. If the revealed attack is a check, the moving piece gets a free hand.",
+        "s2": "Capture the queen with the knight. The rook then gives check on the e-file."
+      },
+      "mate-in-one": {
+        "title": "Mate in one",
+        "summary": "Two rooks and the ladder.",
+        "s1": "Two rooks can drive a king to the edge. One rook cuts off a rank, the other delivers the check on the next one.",
+        "s2": "Find the checkmate in one move."
+      },
+      "stalemate": {
+        "title": "Stalemate",
+        "summary": "The draw you must avoid.",
+        "s1": "If the player to move has no legal move and is not in check, the game is a draw by stalemate. When you are winning, always make sure your opponent still has a move, unless you give checkmate.",
+        "s2": "Find the checkmate, and be careful: most queen moves here are stalemate."
+      },
+      "skewer": {
+        "title": "Skewer",
+        "summary": "Attack a valuable piece and win what hides behind it.",
+        "s1": "A skewer is a pin in reverse: you attack a valuable piece in a line, it has to move, and you capture the piece behind it. Rooks, bishops and queens skewer along lines.",
+        "s3": "Check the king along the file so the queen behind it falls."
+      },
+      "double-attack": {
+        "title": "Double attack",
+        "summary": "One move, two threats: the opponent can only answer one.",
+        "s1": "A double attack makes two threats at once. The queen is the classic piece for it because it attacks in every direction. Look for moves that check the king and attack another piece at the same time.",
+        "s2": "Check the king and attack the rook at the same time."
+      },
+      "back-rank": {
+        "title": "Back-rank mate",
+        "summary": "A king trapped behind its own pawns is easy prey for a rook.",
+        "s1": "If a king has no escape squares because its own pawns block the second rank, a rook or queen check on the first rank can be checkmate. Make a flight square (a luft) in your own games.",
+        "s2": "Deliver checkmate on the back rank.",
+        "s3": "Capture the rook with check. Is it checkmate?"
+      },
+      "smothered-mate": {
+        "title": "Smothered mate",
+        "summary": "A knight checkmates a king surrounded by its own pieces.",
+        "s1": "The knight is the only piece that jumps. When the king is boxed in by its own pieces, a knight check can be mate. This is called a smothered mate.",
+        "s2": "Find the smothered mate with the knight."
+      },
+      "ladder-mate": {
+        "title": "Two-rook mate",
+        "summary": "Two rooks push the king to the edge one rank at a time.",
+        "s1": "With two rooks you can checkmate by the ladder method: one rook cuts off a rank, the other gives check, and you climb up the board. Never put a rook where the king can take it.",
+        "s2": "Checkmate in one with the second rook.",
+        "s3": "Cut off the king by moving a rook to the next rank safely."
+      },
+      "queen-mate": {
+        "title": "King and queen mate",
+        "summary": "Win with a queen by shrinking the king's space.",
+        "s1": "With king and queen against a lone king, bring your own king close. A queen a knight's move away from the enemy king restricts it without risk of stalemate. Always check that the enemy has a legal move before you play.",
+        "s2": "Checkmate in one.",
+        "s3": "Do not stalemate. Which queen move restricts the king and keeps it moving?"
+      },
+      "opposition": {
+        "title": "Opposition",
+        "summary": "Kings face each other: the player who must move gives way.",
+        "s1": "Kings can never touch. When they face each other with one square between them, the player who has to move must step aside. This is the opposition, and it decides most king and pawn endings.",
+        "s2": "Bring the king beside the pawn so it can advance safely."
+      },
+      "square-rule": {
+        "title": "The rule of the square",
+        "summary": "Can the king catch the passed pawn? Draw a square.",
+        "s1": "To know whether a king can catch a passed pawn, imagine a square from the pawn to its promotion rank. If the king can step into that square, it catches the pawn. If not, the pawn promotes.",
+        "s2": "Black's king is outside the square. Push the pawn."
+      },
+      "pin-win": {
+        "title": "Winning a pinned piece",
+        "summary": "Attack a pinned piece again and again.",
+        "s1": "A pinned piece cannot move without exposing something more valuable. Add attackers to it and win it. The pawn is a great attacker because it is cheap.",
+        "s2": "The knight is pinned to its king. Attack it with a pawn."
+      },
+      "center-control": {
+        "title": "Control the center",
+        "summary": "Pawns and pieces in the center see more of the board.",
+        "s1": "The four central squares (d4, e4, d5, e5) give your pieces the most freedom. Begin with a central pawn move.",
+        "s2": "Play a good first move."
+      },
+      "develop": {
+        "title": "Develop your pieces",
+        "summary": "Bring pieces out before you attack.",
+        "s1": "Every move in the opening should add a piece to the game. Knights before bishops, and avoid moving the same piece twice or sending the queen out early.",
+        "s2": "Develop a piece."
+      },
+      "scholars-mate": {
+        "title": "Scholar's mate",
+        "summary": "The fastest trap, and how to avoid it.",
+        "s1": "The queen and bishop attack f7 (or f2) together. Against beginners it works. If you defend correctly it just loses time for the attacker. Defend f7 early.",
+        "s2": "Finish the Scholar's mate.",
+        "s3": "You are Black. Stop the threat on f7."
+      },
+      "fools-mate": {
+        "title": "Fool's mate",
+        "summary": "The shortest game in chess, and a lesson about the king's diagonal.",
+        "s1": "After 1.f3 e5 2.g4 the black queen finds checkmate on h4. Opening the diagonal to your own king is dangerous. Keep an eye on your king's diagonals.",
+        "s2": "Black to move: checkmate."
+      },
+      "safe-move": {
+        "title": "Check before you move",
+        "summary": "Checks, captures, threats: the habit that avoids blunders.",
+        "s1": "Before every move ask three things. What does my opponent threaten? Is my piece safe on the square I am moving to? Can I capture something for free? Most beginner losses are one unprotected piece.",
+        "s2": "The queen is unprotected. Capture it."
+      },
+      "piece-values": {
+        "title": "Piece values",
+        "summary": "Pawn 1, knight 3, bishop 3, rook 5, queen 9.",
+        "s1": "Use points to judge trades: pawn 1, knight 3, bishop 3, rook 5, queen 9. A rook for a knight and a pawn is a loss. Trade when you are ahead and avoid it when you are behind. Two bishops together are worth a bit more.",
+        "s2": "Capture the rook with your bishop. A bishop (3) for a rook (5) wins material."
+      },
+      "pawn-structure": {
+        "title": "Pawn structure",
+        "summary": "Doubled, isolated and passed pawns.",
+        "s1": "Pawns cannot move backwards, so their structure is a long-term fact. Doubled pawns (two on a file) and isolated pawns (no friendly pawn on adjacent files) are weak. A passed pawn (no enemy pawn in front or beside it) is a strength: push it.",
+        "s2": "The pawn is passed. Push it."
+      },
+      "draws": {
+        "title": "Ways a game can be drawn",
+        "summary": "Stalemate, repetition, fifty moves and dead positions.",
+        "s1": "A game is drawn by agreement, by stalemate (no legal move and not in check), by threefold repetition, by the fifty-move rule (fifty moves without a capture or pawn move), or when neither side can possibly win, like king against king. Learn to use these when you are worse.",
+        "s2": "This is stalemate: Black is not in check but has no legal move. It is a draw."
+      },
+      "discovered-check": {
+        "title": "Discovered check",
+        "summary": "Move one piece, and another one gives check.",
+        "s1": "In a discovered check you move a piece out of the way of a rook, bishop or queen behind it. The moving piece can attack something at the same time, so the opponent cannot answer both.",
+        "s2": "Move the knight with a discovered check that also wins the queen."
+      },
+      "mate-in-two": {
+        "title": "Mate in two",
+        "summary": "Plan two moves ahead: check, then finish.",
+        "s1": "A mate in two means you move, the opponent replies and then you checkmate, whatever they do. Look first at forcing moves: checks that leave few answers.",
+        "s2": "White mates in two. Find the first move, a check that leaves the king one escape."
+      }
+    },
+    "tab": {
+      "lessons": "课程",
+      "scenarios": "情景",
+      "campaigns": "战役"
+    },
+    "yourMove": "轮到你了，你执{side}。先点一个棋子，再点目标格。",
+    "hint": "显示提示"
+  },
+  "themes": {
+    "subtitle": "棋盘和棋子相互独立：任意棋盘都可搭配任意棋子套装。主题是可以导入的普通文件。",
+    "tab": {
+      "gallery": "图库",
+      "create": "创作"
+    },
+    "import": "导入主题",
+    "dropHint": "或将 .cctheme 文件拖到此页面任意位置",
+    "installed": "主题“{name}”已安装",
+    "importFailed": "无法安装此主题",
+    "nowUsing": "当前使用",
+    "nowBoard": "棋盘",
+    "nowPieces": "棋子",
+    "demo": "播放动画演示",
+    "demoHint": "走子、吃子和特效会跟随所选主题。",
+    "hoverHint": "将鼠标悬停在卡片上可查看其动画。",
+    "filter": {
+      "all": "全部",
+      "complete": "棋盘 + 棋子",
+      "boards": "棋盘",
+      "pieces": "棋子",
+      "imported": "已导入"
+    },
+    "use": "使用此主题",
+    "useBoard": "用作棋盘",
+    "usePieces": "用作棋子",
+    "inUse": "使用中",
+    "boardInUse": "棋盘使用中",
+    "piecesInUse": "棋子使用中",
+    "remove": "移除",
+    "removeTitle": "移除主题？",
+    "removeBody": "“{name}”将从本设备中删除。你的对局不受影响。",
+    "removed": "主题已移除",
+    "by": "作者：{author}",
+    "license": "许可协议：{license}",
+    "empty": "没有符合此筛选条件的主题。",
+    "badge": {
+      "board": "棋盘",
+      "pieces": "棋子",
+      "tilt": "3D 视角",
+      "animated": "动画",
+      "hd": "高清纹理",
+      "imported": "已导入"
+    },
+    "studio": {
+      "warnTitle": "刻意保持简单的工具",
+      "warnBody": "此工作室可通过颜色、渐变、你自己的纹理和内置特效来制作棋盘主题。它并不是制作主题的最佳方式，也无法制作 3D 棋子模型、动画棋子或渲染棋子：这些需要用文本编辑器编辑 theme.json，并借助 Blender 等美术工具。请用它来入门并了解格式。",
+      "previewNote": "预览使用你当前的棋子。",
+      "identity": "基本信息",
+      "name": "名称",
+      "id": "主题 ID",
+      "author": "作者",
+      "license": "许可协议",
+      "description": "描述",
+      "squares": "格子",
+      "light": "浅色格",
+      "dark": "深色格",
+      "lightTex": "浅色格纹理",
+      "darkTex": "深色格纹理",
+      "chooseImage": "选择图片",
+      "clearImage": "移除图片",
+      "gloss": "光泽",
+      "bevel": "斜面",
+      "grid": "发光网格线",
+      "gridColor": "网格颜色",
+      "frame": "边框",
+      "frameWidth": "边框宽度",
+      "frameColor": "边框颜色",
+      "frameTex": "边框纹理",
+      "glow": "发光边框",
+      "glowColor": "发光颜色",
+      "scene": "场景",
+      "bg1": "背景中心",
+      "bg2": "背景边缘",
+      "tilt": "3D 倾斜",
+      "highlights": "高亮",
+      "hlStyle": "样式",
+      "hlFill": "填充",
+      "hlRing": "圆环",
+      "hlGlow": "发光",
+      "hlLast": "上一步",
+      "hlSel": "选中的格子",
+      "effects": "特效",
+      "particles": "粒子",
+      "pNone": "无",
+      "pSnow": "雪花",
+      "pEmbers": "余烬",
+      "pSparkles": "闪光",
+      "sweep": "扫光",
+      "vignette": "暗角",
+      "install": "安装并用作棋盘",
+      "download": "下载 .cctheme",
+      "needName": "请先为主题取一个名称，并填写有效的 ID（小写字母、数字、连字符）。",
+      "bigImage": "此图片大于 6 MB。",
+      "installedOk": "已安装并使用。",
+      "guideTitle": "主题的工作原理",
+      "guideFormat": "主题是一个 .cctheme 文件：一个 ZIP 压缩包，根目录下有 theme.json 以及图片（png、webp、jpg、svg）。它是纯声明式的：不含任何代码。导入时会对所有内容进行校验：未知字段、超出范围的值、不安全的路径、伪造的图片和超大文件都会被拒绝，并给出明确的提示。",
+      "guideFieldsTitle": "theme.json 的主要字段（格式 1）",
+      "guideFields": "format（必须为 1）、id、name、version（1.0.0）、author、license、description。然后是 board 和/或 pieces。\nboard.view.tilt：镜头倾斜角度（0 = 俯视；大于 0 时应用会渲染真正的 3D 场景）。board.lighting：曝光、environment（反射）、主光和补光颜色。board.scene：背景。board.frame：以格子为单位的宽度、涂装、斜面、发光。board.squares.light / dark：颜色、渐变或纹理，以及光泽、斜面、网格。board.highlights：fill / ring / glow 样式和颜色。board.ambient：扫光、粒子、暗角。\npieces.model：带有白色和黑色材质的 3D Staunton 棋子。或者 pieces.source：图片精灵，路径模式中包含 {piece}（wK、bQ…），可选包含 {res}（1x、2x、4x），另外还有 baseSize、scale、anchor、offsetY、frames。两种类型都支持 shadow、idle（float / breathe / glow / frames）、motion（slide / arc / hop、easing、lift、squash、trail、impact）和 capture（fade / burst / shatter / dissolve）。",
+      "guide3dTitle": "如何制作 3D 主题（工作室无法做到）",
+      "guide3d": "真正的 3D 已内置：当主题使用 pieces.model，或棋盘的 tilt 大于 0 时，应用会渲染带有透视相机、灯光、阴影和反射的真正 WebGL 场景。\n1. 程序化棋子。在 theme.json 中将 pieces.model 设为一个对象，其中 style 为 staunton，包含白色和黑色材质，以及可选的 scale。材质可设置 color、metalness、roughness、clearcoat、transmission（玻璃）、ior、emissive、emissiveIntensity 和 opacity。抛光黄金：metalness 1，roughness 0.2。玻璃：transmission 0.9，roughness 0.05。象牙：roughness 0.3，clearcoat 0.6。\n2. 场景。board.view.tilt（0 到 65 度）设置镜头相对俯视的倾斜程度。board.lighting 设置曝光、反射以及主光和补光颜色。格子、边框和光泽取决于你提供的内容：请绘制两张 1024 px 的无缝格子纹理（浅色格和深色格），以及一张边框纹理。\n3. 动画：pieces.idle、pieces.motion（slide、arc 或 hop，带拖尾和冲击环）、pieces.capture（fade、burst、shatter、dissolve）、board.ambient（粒子、扫光）和 board.frame.glow。\n4. 你自己建模的棋子（Blender 或任何 3D 工具）：从同一台相机以 1024、512 和 256 px 将 12 个棋子渲染为透明图片，分别放入 pieces/4x、pieces/2x 和 pieces/1x，命名为 wP、wN、wB、wR、wQ、wK、bP … bK。将 pieces.source 设为 pieces/{res}/{piece}.webp，resolutions 设为 [\"1x\",\"2x\",\"4x\"]，baseSize 设为 256，并将 anchor.y 设为图片中底座所在的位置。不要烘焙阴影。它们会以公告板的形式站在 3D 场景中，并带有柔和的阴影。对于动画棋子，请为每个棋子渲染一条横向的帧序列，并将 pieces.frames 设置好，pieces.idle.style 设为 frames。\n5. 将文件夹的内容打包为 ZIP（theme.json 位于压缩包根目录，而不是子文件夹内），将文件重命名为 .cctheme 并导入。如果有问题，导入时会明确告诉你。\n限制：每个压缩包 64 MB，图片最大 8192 px 且不超过 36 百万像素，仅支持 png / webp / jpg / svg。自定义 3D 网格（glTF）和着色器不属于格式 1：网格加载器需要单独的安全审查，因此目前只接受程序化 Staunton 模型和精灵图。"
+    }
+  },
+  "settings": {
+    "appearance": "外观",
+    "colorMode": "颜色模式",
+    "modeSystem": "跟随系统",
+    "modeLight": "浅色",
+    "modeDark": "深色",
+    "accent": "强调色",
+    "reduceMotion": "减少动态效果和特效",
+    "qualityLabel": "图形质量",
+    "qualityAuto": "自动",
+    "qualityHigh": "高",
+    "qualityLow": "低（节省内存和电量）",
+    "qualityHint": "限制棋盘的像素密度。",
+    "language": "语言",
+    "languageHint": "当前：{current}。系统语言：{system}。尚未安装翻译，将使用英语。",
+    "game": "对局",
+    "defaultTc": "默认用时规则",
+    "allowUndo": "允许悔棋",
+    "about": "关于",
+    "aboutText": "CaissoraChess 免费、无广告，并将你的数据保存在本设备上。",
+    "viewMode": "棋盘视图",
+    "viewAuto": "跟随主题（2D 或 3D）",
+    "view2d": "始终使用平面 2D",
+    "viewHint": "平面 2D 对电池和老旧显卡更友好。仅限 3D 的棋子会被替换为经典套装。",
+    "languageOnline": "标有“下载”的语言会从项目仓库获取一次，之后可离线使用。",
+    "languageOffline": "你已离线：仅列出已安装的语言。",
+    "data": {
+      "title": "你的数据",
+      "local": "你创建的一切都保存在本设备上：对局、分析、习题结果、设置和导入的主题。没有账号、没有广告、没有追踪。",
+      "network": "只有在你要求时应用才会联网：下载习题、开局或语言。不会发送任何关于你的信息。",
+      "backup": "备份可让你保留副本或迁移到另一台设备。"
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "解题",
+      "browse": "浏览",
+      "library": "题库",
+      "stats": "统计"
+    },
+    "noneTitle": "尚未下载任何谜题",
+    "noneText": "题目来自 Lichess 数据库。在题库中下载一些，即可离线使用。",
+    "openLibrary": "打开题库",
+    "ratingMin": "最低等级分",
+    "ratingMax": "最高等级分",
+    "addTheme": "添加主题…",
+    "removeFilter": "移除此筛选",
+    "openingTag": "开局标签（例如 Sicilian_Defense）",
+    "savedOnly": "仅已保存",
+    "unsolvedOnly": "尚未解出",
+    "matches": "{n} 道符合条件的谜题",
+    "noMatch": "已下载的分区中没有符合这些筛选条件的谜题。",
+    "pick": "点击“下一题”开始。",
+    "rating": "等级分 {n}",
+    "opponentMoves": "对手走棋…",
+    "yourMoveWhite": "轮到你: : 白方先走。",
+    "yourMoveBlack": "轮到你: : 黑方先走。",
+    "correct": "正确！继续。",
+    "wrong": "不是这一步。再试一次。",
+    "illegal": "这一步不合法。",
+    "solved": "解出了！🎉",
+    "gaveUp": "答案如下。",
+    "next": "下一题",
+    "hint": "提示",
+    "giveUp": "显示答案",
+    "save": "收藏谜题",
+    "unsave": "取消收藏",
+    "loadMore": "加载更多",
+    "libraryTitle": "谜题库",
+    "libraryText": "此设备上有 {total} 道题。",
+    "download": "下载",
+    "imported": "已添加 {rows} 道题。",
+    "stat": {
+      "attempts": "尝试次数",
+      "solved": "已解出",
+      "clean": "无失误解出",
+      "streak": "当前连胜",
+      "avgTime": "平均用时",
+      "recentRating": "近期解出的等级分",
+      "saved": "已收藏的谜题",
+      "byTheme": "按主题",
+      "empty": "解几道谜题后即可查看统计数据。"
+    },
+    "theme": {
+      "advancedPawn": "通路兵",
+      "advantage": "优势",
+      "anastasiaMate": "阿纳斯塔西娅杀",
+      "arabianMate": "阿拉伯杀",
+      "attackingF2F7": "攻击 f2/f7",
+      "attraction": "引离",
+      "backRankMate": "底线杀",
+      "balestraMate": "巴莱斯特拉杀",
+      "bishopEndgame": "象残局",
+      "blindSwineMate": "双车杀",
+      "bodenMate": "博登杀",
+      "capturingDefender": "消灭防守子",
+      "castling": "王车易位",
+      "clearance": "腾挪",
+      "collinearMove": "共线着法",
+      "cornerMate": "边角杀",
+      "crushing": "压倒性优势",
+      "defensiveMove": "防守着法",
+      "deflection": "引开",
+      "discoveredAttack": "闪击",
+      "discoveredCheck": "闪将",
+      "doubleBishopMate": "双象杀",
+      "doubleCheck": "双将",
+      "dovetailMate": "燕尾杀",
+      "enPassant": "吃过路兵",
+      "endgame": "残局",
+      "epauletteMate": "肩章杀",
+      "equality": "均势",
+      "exposedKing": "暴露的王",
+      "fork": "捉双",
+      "hangingPiece": "无根子",
+      "hookMate": "钩杀",
+      "interference": "拦截",
+      "intermezzo": "中间着",
+      "killBoxMate": "杀笼杀",
+      "kingsideAttack": "王翼进攻",
+      "knightEndgame": "马残局",
+      "long": "长谜题",
+      "master": "大师对局",
+      "masterVsMaster": "大师对大师",
+      "mate": "杀棋",
+      "mateIn1": "一步杀",
+      "mateIn2": "两步杀",
+      "mateIn3": "三步杀",
+      "mateIn4": "四步杀",
+      "mateIn5": "五步杀",
+      "middlegame": "中局",
+      "morphysMate": "莫菲杀",
+      "oneMove": "一步谜题",
+      "opening": "开局",
+      "operaMate": "歌剧院杀",
+      "pawnEndgame": "兵残局",
+      "pillsburysMate": "皮尔斯伯里杀",
+      "pin": "牵制",
+      "promotion": "升变",
+      "queenEndgame": "后残局",
+      "queenRookEndgame": "后车残局",
+      "queensideAttack": "后翼进攻",
+      "quietMove": "安静着法",
+      "rookEndgame": "车残局",
+      "sacrifice": "弃子",
+      "short": "短谜题",
+      "skewer": "穿击",
+      "smotheredMate": "闷杀",
+      "superGM": "超级特级大师对局",
+      "swallowstailMate": "燕尾杀（斜后）",
+      "trappedPiece": "被困子",
+      "triangleMate": "三角杀",
+      "underPromotion": "低升变",
+      "veryLong": "超长谜题",
+      "vukovicMate": "武科维奇杀",
+      "xRayAttack": "X 光攻击",
+      "zugzwang": "逼动"
+    },
+    "getTitle": "下载以便离线练习",
+    "getText": "选择数量。每一批都是难度和主题的随机组合。",
+    "amount": "{n} 道题",
+    "browseTitle": "或者逐题挑选",
+    "browseText": "预览真实题目，只下载你喜欢的。",
+    "browseLoad": "显示题目",
+    "browseOthers": "换一批",
+    "keepAll": "下载全部显示的题目",
+    "have": "已在此设备",
+    "loading": "加载中…",
+    "removeAll": "删除所有已下载的题目",
+    "remove": "删除"
+  },
+  "study": {
+    "white": "白方",
+    "black": "黑方",
+    "thinking": "引擎正在思考…",
+    "yourMove": "轮到你走棋。",
+    "mateWhite": "将死: : 白方获胜。",
+    "mateBlack": "将死: : 黑方获胜。",
+    "drawn": "对局和棋。",
+    "playWhite": "从这里开始执白对弈",
+    "playBlack": "从这里开始执黑对弈",
+    "hint": "移动棋盘上的任意棋子可尝试不同的着法（“假如”）：引擎会应对，你可以与真实对局进行比较。",
+    "variation": "从第 {move} 步开始的变化",
+    "engineReplies": "引擎应对",
+    "level": "引擎等级",
+    "levelMax": "最高",
+    "compare": "与原对局比较",
+    "backToGame": "返回对局",
+    "compareNone": "此变化尚未到达与原对局相同的局面。请再走几步。",
+    "compareBetter": "第 {move} 步之后：你的变化优于原对局（原对局 {orig}，你的 {mine}）。",
+    "compareWorse": "第 {move} 步之后：你的变化劣于原对局（原对局 {orig}，你的 {mine}）。",
+    "compareEqual": "第 {move} 步之后：与原对局大致相同（原对局 {orig}，你的 {mine}）。",
+    "analyse": "复盘这盘棋",
+    "cancel": "停止",
+    "analysing": "正在分析每个局面……",
+    "depth": "分析速度",
+    "fast": "快速",
+    "normal": "正常",
+    "deep": "深入",
+    "graph": "评估曲线（白方在线上方）",
+    "decisive": "决定性时刻",
+    "noDecisive": "没有决定性失误：双方都下得很干净。",
+    "showBest": "显示最佳着法",
+    "tryIt": "自己找找看",
+    "exercise": "请为{side}找出更好的着法。",
+    "exerciseOk": "对: : 这正是引擎的选择。",
+    "exerciseNo": "不是这一步。再试一次。",
+    "class": {
+      "brilliant": "妙着",
+      "great": "好棋",
+      "best": "最佳",
+      "excellent": "绝佳",
+      "good": "好棋",
+      "inaccuracy": "不精确",
+      "miss": "错失良机",
+      "mistake": "失误",
+      "blunder": "漏着"
+    },
+    "comment": {
+      "inaccuracy": "{side}走了 {san}：约 {pawns} 个兵的小失误。引擎更倾向于 {best}。",
+      "mistake": "{side}走了 {san}，这是一个价值约 {pawns} 个兵的失误。引擎更倾向于 {best}。",
+      "blunder": "{side}走了 {san}，这是一个价值约 {pawns} 个兵的严重漏着。引擎更倾向于 {best}。",
+      "good": "{san} 不错。",
+      "best": "{san} 是引擎的选择。",
+      "mateAhead": "{side}走了 {san}，现在棋盘上出现了 {mate} 步内的强制杀棋。",
+      "allowsMate": "{side}走了 {san}，让对方获得了 {mate} 步内的强制杀棋。引擎更倾向于 {best}。",
+      "brilliant": "{san} 是妙着：一个弃子，却让局面依然强势。",
+      "great": "{san} 是好棋：这是唯一能守住局面的着法。",
+      "excellent": "{san} 是绝佳着法，几乎与引擎的选择一样好。",
+      "miss": "{san} 错失良机：对手刚刚失误，而 {best} 更强。"
+    },
+    "summary": "对局复盘",
+    "accuracyOf": "{side}准确率",
+    "accuracyHelp": "准确率将每一步与引擎的最佳着法比较：100 表示每步都找到了最佳着法。标签表示该着法损失了多少获胜机会。",
+    "why": {
+      "hangsMoved": "原因：{square} 上的{piece}可以被直接吃掉。",
+      "leavesEnPrise": "原因：你让 {square} 上的{piece}无人保护，可被吃掉。",
+      "missedMateNow": "原因：本可一步将死。",
+      "missedCapture": "原因：本可以白吃 {square} 上的{piece}。",
+      "missedFork": "原因：{piece}走到 {square} 可以同时攻击两个子。",
+      "missedPromotion": "原因：本可以在 {square} 升变。",
+      "none": "没有单一战术能解释：局面只是变差了（见最佳着法）。"
+    }
+  },
+  "memory": {
+    "title": "你的开局记忆",
+    "intro": "建立你的开局库，Caissora 会在你快要忘记之前把每条变化重新带回你面前。",
+    "stat": {
+      "total": "库中的变化数",
+      "due": "现在到期",
+      "learned": "已熟练掌握",
+      "recognition": "识别准确率"
+    },
+    "startReview": "复习到期变化（{n}）",
+    "emptyHint": "你的开局库是空的。请在下方搜索一个开局，并以白方或黑方添加。",
+    "nothingDue": "没有到期的内容。稍后再来: : 或者练习识别。",
+    "white": "白方",
+    "black": "黑方",
+    "lapses": "在 {a} 次复习中忘记了 {n} 次",
+    "dueNow": "现在到期",
+    "dueIn": "{d} 天后到期",
+    "remove": "从开局库中移除",
+    "added": "已将“{name}”添加到你的开局库。",
+    "weak": {
+      "title": "最不熟的变化",
+      "hint": "你最常忘记或搁置时间最久的变化。",
+      "none": "还没有薄弱的变化: : 请先复习一些变化。"
+    },
+    "repertoire": {
+      "title": "开局库",
+      "none": "还没有变化。"
+    },
+    "add": {
+      "title": "添加到开局库",
+      "hint": "请选择你下这条变化时执的颜色。"
+    },
+    "addWhite": "执白",
+    "addBlack": "执黑",
+    "review": {
+      "go": "凭记忆走出这条变化。",
+      "as": "你执{colour}。",
+      "progress": "{n} / {total}",
+      "next": "下一个",
+      "stop": "返回",
+      "done": "复习完成。"
+    },
+    "doneTitle": {
+      "clean": "开局完成: : 完美！",
+      "hinted": "开局完成，使用了提示",
+      "failed": "走错了: : 这个开局明天会再次出现"
+    },
+    "result": {
+      "clean": "记住了。下次复习在 {d} 天后。",
+      "hinted": "在提示下记住了。下次复习在 {d} 天后。",
+      "failed": "忘记了: : 明天会再次出现。"
+    },
+    "recognition": {
+      "start": "识别开局",
+      "title": "这是哪个开局？",
+      "hint": "根据已走的着法说出开局名称。",
+      "right": "正确！",
+      "wrong": "答案是 {name}（{eco}）。"
+    },
+    "stress": {
+      "title": "开局库压力测试",
+      "intro": "由 Stockfish 扮演对手：在对手可能变着的每个节点，它会找出你的开局库没有覆盖的合理应对。",
+      "run": "运行压力测试",
+      "running": "Stockfish 正在探测你的开局库…",
+      "needRepertoire": "请先向开局库添加一些变化。",
+      "none": "没有发现未覆盖的应对: : 你的开局库通过了这项检查。",
+      "summary": "发现 {n} 个未覆盖的应对，其中 {danger} 个对你构成威胁。",
+      "danger": "危险",
+      "playable": "可行",
+      "detail": "引擎对你的评估：{eval}。会选择它的对手风格：{styles}。",
+      "noStyle": "没有特别的风格",
+      "train": "训练这条变化",
+      "more": "另有 {n} 项未显示。",
+      "trainAs": "针对性训练: : 你执{colour}：找出引擎的最佳着法。",
+      "result": {
+        "clean": "你找到了最佳变化。",
+        "hinted": "完成，使用了提示。",
+        "failed": "不是引擎的选择: : 请从列表中重试。"
+      }
+    },
+    "notReviewed": "尚未复习"
+  },
+  "dna": {
+    "title": "你的棋风 DNA",
+    "empty": "请先下几局棋并保存: : 你的风格画像由它们生成。",
+    "noData": "数据不足",
+    "needMore": "需要更多对局（目前 {n} 局）",
+    "dim": {
+      "aggression": "攻击性",
+      "tactics": "战术",
+      "defence": "防守",
+      "strategy": "战略",
+      "endgames": "残局"
+    },
+    "label": {
+      "attacker": "你是进攻型棋手：吃子和将军来得又早又频繁。",
+      "positional": "你是局面型棋手：更喜欢耐心调动，而非快速出击。",
+      "resilient": "你很有韧性：即使子力落后，也能取得不错的成绩。",
+      "endgame": "你是残局专家：棋盘变空之后，你很善于转化优势。",
+      "balanced": "你的风格在进攻与调动之间保持平衡。",
+      "unknown": "对局还不够多，无法描述你的风格。"
+    },
+    "record": "{n} 局中 {w} 胜、{d} 和、{l} 负；平均长度 {plies} 步。",
+    "evolution": {
+      "title": "演变",
+      "need": "至少下满两组对局，才能看到你的风格如何变化。",
+      "hint": "每个点代表约 {n} 局为一组。"
+    },
+    "habits": {
+      "title": "习惯",
+      "first": "执白时，{of} 局中有 {n} 局你以 {mv} 开局。",
+      "e4": "执黑面对 1.e4 时，{of} 局中有 {n} 局你以 {mv} 应对。",
+      "early": "15 步以内输掉的对局：{n} 局。"
+    },
+    "method": "分数是在本设备上根据你保存的对局和谜题成绩计算出的简单启发式结果, , 不使用引擎，不靠猜测：某个维度在积累足够多的对局之前会保持空白。",
+    "privacy": "你的国际象棋 DNA 由本设备根据你保存的对局和习题结果计算，不会上传，也不与任何人比较。"
+  },
+  "language": {
+    "choose": "选择你的语言",
+    "chooseHint": "语言只需下载一次，之后即可离线使用。",
+    "offlineHint": "你已离线：仅列出英语和已安装的语言。",
+    "download": "下载",
+    "downloading": "正在下载…",
+    "failed": "无法安装该语言：{error}"
+  },
+  "backup": {
+    "title": "备份与恢复",
+    "intro": ".caissora 文件包含你的对局、设置、开局库、谜题进度和已安装的主题。已下载的数据集不包含在内。",
+    "create": "创建备份",
+    "fromFile": "从文件恢复…",
+    "restore": "恢复",
+    "confirm": "替换我的数据？",
+    "none": "还没有备份。",
+    "where": "保存位置：{path}",
+    "created": "备份已保存：{name}（{size}）。",
+    "restored": "已恢复 {n} 项内容和 {themes} 个主题。正在重新加载…",
+    "tooLarge": "该文件太大，不可能是备份文件。"
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "开局：{name}（{eco}）",
+    "tone": {
+      "label": "陪伴助手",
+      "coach": "教练: : 讲解",
+      "friend": "朋友: : 随意",
+      "brief": "简洁: : 寥寥数语",
+      "off": "关闭"
+    },
+    "hint": "点评来自规则和 Stockfish 的评估，在本设备上生成，不涉及任何在线 AI。",
+    "coach": {
+      "best": {
+        "0": "太棒了: : 这也是引擎喜欢的着法。",
+        "1": "准确。你让局面的平衡保持在对自己有利的一边。",
+        "2": "下得好：精准而且目的明确。"
+      },
+      "good": {
+        "0": "不错的一步。本来还有更好的，但无需担心。",
+        "1": "稳健的选择。你牢牢掌控着局面。",
+        "2": "合理。本可以略有改进，不过计划依然成立。"
+      },
+      "inaccuracy": {
+        "0": "有一点不精确：想想是否有更积极的选择。",
+        "1": "不是最精确的。走棋之前先问问自己对手在威胁什么。",
+        "2": "略欠精确: : 局面变得稍微难下了一点。"
+      },
+      "mistake": {
+        "0": "这是一个失误。每走一步之前，先列出将军、吃子和威胁。",
+        "1": "确实出了差错：评估明显发生了变化。事后请复盘这个局面。",
+        "2": "小心: : 这一步给了对手真正的机会。"
+      },
+      "blunder": {
+        "0": "这是严重的漏着。深呼吸，现在去找最佳的防守。",
+        "1": "大错: : 但棋不到最后一刻都不算结束。找出最顽强的一步。",
+        "2": "哎呀。把这个局面留着，以后用“着法复盘”来研究。"
+      },
+      "status": {
+        "winning": "你现在明显占优。请谨慎转化：交换子力，避免对手的反击。",
+        "losing": "你处境艰难。寻找陷阱，保留子力，给对手制造困难。",
+        "equal": "局面又平衡了。",
+        "mating": "有 {n} 步内的强制杀棋。一直算到底！",
+        "mated": "注意：对手有 {n} 步内的强制杀棋。"
+      },
+      "start": "欢迎。带着计划下棋：出子、控制中心、易位。",
+      "won": "恭喜！复盘一下，看看胜负是在哪里决定的。",
+      "lost": "每一次失败都是一堂课。棋谱库可以帮你分析这盘棋。",
+      "draw": "和棋: : 双方各得其所。"
+    },
+    "friend": {
+      "best": {
+        "0": "漂亮！绝了。",
+        "1": "对！就是这一步。",
+        "2": "哇，好棋。你状态火热。"
+      },
+      "good": {
+        "0": "不错哦。",
+        "1": "挺好的嘛！",
+        "2": "我觉得行。"
+      },
+      "inaccuracy": {
+        "0": "嗯，稍微晃了一下。",
+        "1": "呃，大概不是最好的: : 没什么大不了。",
+        "2": "我会去找更犀利的着法。"
+      },
+      "mistake": {
+        "0": "哎呀: : 这步有点疼。",
+        "1": "糟糕。这给了对手机会。",
+        "2": "啊，手滑了。别放在心上！"
+      },
+      "blunder": {
+        "0": "天哪！！深呼吸。去找最佳的防守。",
+        "1": "哎呀。好吧: : 谁都会遇到。继续战斗！",
+        "2": "这下惨了。不过继续下，什么都有可能。"
+      },
+      "status": {
+        "winning": "你现在稳赢了！别着急。",
+        "losing": "形势看起来不妙……但也要让对手费点力气。",
+        "equal": "又回到均势了。继续比！",
+        "mating": "{n} 步杀！你看到了吗？",
+        "mated": "小心: : 对手有 {n} 步杀！"
+      },
+      "start": "开始吧！玩得开心，下出你自己的棋。",
+      "won": "你做到了！精彩的一局！",
+      "lost": "打得不错。要不要看看哪里出了问题？",
+      "draw": "和棋。握个手吧！"
+    },
+    "brief": {
+      "best": {
+        "0": "最佳。",
+        "1": "精准。",
+        "2": "强。"
+      },
+      "good": {
+        "0": "好。",
+        "1": "不错。",
+        "2": "可以。"
+      },
+      "inaccuracy": {
+        "0": "不精确。",
+        "1": "欠精确。",
+        "2": "小失误。"
+      },
+      "mistake": {
+        "0": "失误。",
+        "1": "错误。",
+        "2": "这下疼了。"
+      },
+      "blunder": {
+        "0": "漏着。",
+        "1": "严重错误。",
+        "2": "大错。"
+      },
+      "status": {
+        "winning": "占优。",
+        "losing": "落后。",
+        "equal": "均势。",
+        "mating": "{n} 步杀。",
+        "mated": "{n} 步被杀。"
+      },
+      "start": "祝你好运。",
+      "won": "胜。",
+      "lost": "负。",
+      "draw": "和。"
+    }
+  },
+  "scenario": {
+    "title": "情景",
+    "intro": "摆出任意局面，选择执子颜色、对手、棋钟和目标, , 然后开始对弈、保存，或以代码分享。",
+    "new": "新建情景",
+    "none": "还没有保存的情景。",
+    "import": "导入代码",
+    "imported": "已导入“{name}”。",
+    "play": "对弈",
+    "edit": "编辑",
+    "delete": "删除情景",
+    "back": "返回",
+    "retry": "重试",
+    "full": "全力",
+    "name": "名称",
+    "yourColor": "你执",
+    "opponent": "对手",
+    "goalLabel": "目标",
+    "noteLabel": "备注",
+    "saved": "情景已保存。",
+    "code": "情景代码",
+    "copied": "代码已复制到剪贴板。",
+    "copyManually": "请选中代码并复制。",
+    "go": "准备好…",
+    "thinking": "对手正在思考…",
+    "yourTurn": "轮到你走棋。",
+    "moves": "你的步数：{n}",
+    "success": "达成目标！",
+    "engineError": "引擎不可用：{error}",
+    "fail": {
+      "lost": "这局你输了。再试一次！",
+      "drawn": "这局是和棋: : 目标要求取胜。",
+      "too_slow": "太慢了：目标有步数限制。",
+      "timeout": "你的时间用完了。"
+    },
+    "goal": {
+      "win": "将死你的对手。",
+      "winWithin": "在 {n} 步内将死对手。",
+      "survive": "坚持 {n} 步不败。",
+      "kindWin": "获胜",
+      "kindWinWithin": "N 步内获胜",
+      "kindSurvive": "坚持 N 步"
+    },
+    "editor": {
+      "title": "情景",
+      "board": "局面编辑器",
+      "palette": "棋子",
+      "erase": "擦除",
+      "valid": "局面有效。",
+      "badFen": "无法读取该 FEN。",
+      "toMove": "走棋方",
+      "whiteToMove": "白方走棋",
+      "blackToMove": "黑方走棋",
+      "fullStrength": "全力",
+      "clock": "你的棋钟",
+      "noClock": "无棋钟",
+      "minutes": "{n} 分钟",
+      "test": "试玩",
+      "save": "保存",
+      "share": "分享代码",
+      "start": "初始局面",
+      "kingsOnly": "仅保留王"
+    }
+  },
+  "campaign": {
+    "title": "战役",
+    "intro": "由若干章节组成的短系列。完成一章即可解锁下一章。",
+    "chapterCount": "{done} / {total} 章",
+    "locked": "已锁定: : 请先完成上一章。",
+    "start": "开始本章",
+    "next": "下一章",
+    "back": "所有战役",
+    "chapter": "第 {n} 章",
+    "goalHeader": "你的任务",
+    "lesson": "要点回顾",
+    "allDone": "战役完成！",
+    "attempts": "{n} 次尝试"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "残局要领",
+      "summary": "学习把胜势残局真正转化为胜利的技术。",
+      "chapters": {
+        "queen": {
+          "title": "王后对王",
+          "task": "用后将杀",
+          "intro": "用后把对方的王隔断，然后把自己的王靠近。当心逼和：除非是将杀，否则绝不要让对方的王无子可动。",
+          "done": "王后杀王：限制、靠近、将杀: : 而且始终先检查是否会逼和。"
+        },
+        "rook": {
+          "title": "王车对王",
+          "task": "用车将杀",
+          "intro": "沿一条横线把对方的王隔断，然后用你的王一步一步把它逼退。车沿底边给出最后一将。",
+          "done": "车杀王：一步步缩小包围圈；车绝不站在对方王能攻击到的位置。"
+        },
+        "bishops": {
+          "title": "双象",
+          "task": "用双象将杀",
+          "intro": "两个象控制相邻的斜线，把王扫向角落。让它们并肩而行，并让你的王前来协助。",
+          "done": "双象可以强制将杀，但只能在正确的角落, , 要有耐心。"
+        },
+        "lucena": {
+          "title": "卢塞纳局面",
+          "task": "搭桥",
+          "intro": "兵在第七横线，你的王在它前面。用车在第四横线搭桥，让王离开兵的前进路线。",
+          "done": "卢塞纳：车到第四横线，然后为你的王挡住将军。"
+        },
+        "pawn": {
+          "title": "后对兵",
+          "task": "拦住这个兵",
+          "intro": "即将升变的兵很危险，但你的后可以利用将军把对方的王拖到它自己的兵前面。然后你的王赶上来。",
+          "done": "迫使王走到尴尬格子的将军能赢得先手。"
+        }
+      }
+    },
+    "tactics": {
+      "title": "战术模式",
+      "summary": "识别经典的杀棋模式并结束对局。",
+      "chapters": {
+        "backrank": {
+          "title": "底线杀",
+          "task": "找出杀棋",
+          "intro": "被自己的兵堵住的王没有逃生格。车或后落到底线就是将杀。",
+          "done": "底线杀：只要对方的王没有透气孔，就要留意它。"
+        },
+        "scholar": {
+          "title": "薄弱的 f7 格",
+          "task": "攻击 f7",
+          "intro": "开局时 f7 只有王在防守。后和象瞄准它，可以迅速结束对局。",
+          "done": "绝不要让 f7（或 f2）只由王来防守。"
+        },
+        "smothered": {
+          "title": "闷杀",
+          "task": "弃子闷杀",
+          "intro": "王被自己的棋子包围。一次马将军就够了, , 但必须先弃后，把车引到 g8。",
+          "done": "闷杀：陷阱由王自己的棋子构成。"
+        },
+        "sacrifice": {
+          "title": "进攻王",
+          "task": "突破",
+          "intro": "当你的棋子都指向对方的王时，打开局面的弃子往往能强制取胜。数一数进攻子和防守子。",
+          "done": "王附近的子力胜过别处的物质: : 先计算强制着法。"
+        }
+      }
+    },
+    "defence": {
+      "title": "防守与转化",
+      "summary": "守住困难的局面，转化容易的局面。",
+      "chapters": {
+        "pawns": {
+          "title": "守住堡垒",
+          "task": "保护好你的兵",
+          "intro": "这个兵残局是均势的。让你的王保持活跃，避免制造弱点，不要急。",
+          "done": "在均势残局中，最稳妥的计划通常是让王保持活跃。"
+        },
+        "opposition": {
+          "title": "争夺对王",
+          "task": "靠对王逼和",
+          "intro": "你是防守方，王在兵的前面。保持对王并留在兵的前方：进攻方无法取得进展。",
+          "done": "对王决定兵残局：不轮到走棋的一方获胜。"
+        },
+        "philidor": {
+          "title": "菲利多尔防御",
+          "task": "守住车残局",
+          "intro": "让你的车留在第六横线，直到兵前进，然后转为从后方将军。",
+          "done": "菲利多尔：车在第六横线，兵一动就从后方将军。"
+        },
+        "convert": {
+          "title": "转化优势",
+          "task": "利用你多出的后",
+          "intro": "你多了一整个后。出子、易位、交换子力；不要踏入廉价的陷阱。",
+          "done": "领先时，要化简局面，并确保所有棋子都有保护。"
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "本地锦标赛",
+    "intro": "对阵实力递增、风格各异的电脑对手的连续挑战赛。每人一局，轮流执黑白，离线进行。成绩会被保存，方便以后继续。",
+    "defaultName": "我的锦标赛",
+    "opponents": "对手数量",
+    "eloStart": "第一位对手的 Elo",
+    "eloStep": "每位对手的 Elo 增幅",
+    "firstColor": "第 1 轮你执的颜色",
+    "engineRange": "此引擎的强度范围为 Elo {lo} 至 {hi}；超出范围的值会被调整。",
+    "create": "创建锦标赛",
+    "none": "还没有锦标赛。",
+    "progress": "{done} / {total} 局",
+    "finished": "已结束",
+    "resume": "继续",
+    "view": "查看",
+    "delete": "删除锦标赛",
+    "all": "所有锦标赛",
+    "record": "{w} 胜 · {d} 和 · {l} 负",
+    "performance": "表现等级分：{elo}",
+    "complete": "锦标赛完成！",
+    "playRound": "进行第 {n} 轮",
+    "starting": "正在启动引擎…",
+    "resign": "认输",
+    "leave": "离开（本局不计入）",
+    "continue": "继续",
+    "roundTitle": "第 {n} 轮，共 {total} 轮",
+    "youWhite": "你执白。",
+    "youBlack": "你执黑。",
+    "eloClamped": "对手已调整为 Elo {elo}（引擎的上限）。",
+    "result": {
+      "win": "你赢了！",
+      "draw": "和棋。",
+      "loss": "你输了。"
+    },
+    "why": {
+      "checkmate": "将死",
+      "stalemate": "逼和",
+      "insufficient_material": "子力不足",
+      "threefold_repetition": "三次重复局面",
+      "fifty_move_rule": "五十步规则"
+    },
+    "col": {
+      "opponent": "对手",
+      "style": "风格",
+      "color": "颜色",
+      "result": "结果"
+    }
+  },
+  "spectate": {
+    "title": "引擎对引擎",
+    "watch": "观看引擎对弈",
+    "speed": "速度",
+    "slow": "慢",
+    "normal": "正常",
+    "fast": "快",
+    "pause": "暂停",
+    "resume": "继续",
+    "restart": "重新开始",
+    "result": {
+      "white": "将杀：白方获胜。",
+      "black": "将杀：黑方获胜。",
+      "draw": "和棋。"
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "最新主题",
+      "bots": "最新机器人包",
+      "botsText": "机器人包即将上架。",
+      "themeText": "机器人包即将上架。",
+      "open": "在 Ko-fi 查看"
+    }
+  },
+  "bots": {
+    "subtitle": "来自机器人包（.ccbot）的对手：每个都有自己的头像、等级和风格。",
+    "empty": "还没有机器人包。请导入 .ccbot 文件。",
+    "import": "导入机器人包",
+    "copyAi": "为 AI 复制格式",
+    "copied": "格式已复制。把它交给 AI 来配置你的机器人。",
+    "aiHint": "想要定制机器人？复制格式交给 AI，描述想要的棋手，再把结果保存为 .ccbot 包。",
+    "remove": "移除",
+    "removeConfirm": "移除“{name}”？",
+    "imported": "已导入 {name}：{n} 个机器人。",
+    "importFailed": "无法导入机器人包"
+  }
+}

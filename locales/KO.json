@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "한국어"
+  },
+  "app": {
+    "startFailed": "CaissoraChess를 시작할 수 없습니다: {error}",
+    "viewFailed": "이 화면을 불러올 수 없습니다: {error}",
+    "dbRecovered": "데이터 파일이 손상되었습니다. {name}(으)로 따로 보관하고 새 파일을 만들었습니다.",
+    "dbTemporary": "Caissora가 {name}에 쓸 수 없습니다. 이번 세션의 변경 사항은 저장되지 않습니다.",
+    "dataNoticeTitle": "내 데이터",
+    "gotIt": "확인"
+  },
+  "nav": {
+    "label": "주 메뉴",
+    "play": "대국",
+    "training": "훈련",
+    "academy": "아카데미",
+    "themes": "테마",
+    "settings": "설정",
+    "archive": "기보 보관함",
+    "bots": "봇"
+  },
+  "common": {
+    "retry": "다시 시도",
+    "cancel": "취소"
+  },
+  "board": {
+    "flip": "보드 뒤집기",
+    "view": {
+      "label": "카메라",
+      "reset": "초기화",
+      "top": "위에서",
+      "low": "낮게",
+      "hint": "테두리나 배경을 끌어 회전·기울이기 · 휠이나 핀치로 확대 · 배경을 더블클릭하면 초기화",
+      "expand": "확대",
+      "collapse": "닫기"
+    }
+  },
+  "piece": {
+    "queen": "퀸",
+    "rook": "룩",
+    "bishop": "비숍",
+    "knight": "나이트",
+    "pawn": "폰"
+  },
+  "replay": {
+    "start": "처음",
+    "first": "첫 수",
+    "prev": "이전 수",
+    "next": "다음 수",
+    "last": "마지막 수"
+  },
+  "play": {
+    "tab": {
+      "game": "대국",
+      "archive": "내 대국",
+      "tournaments": "토너먼트"
+    },
+    "moves": "수순",
+    "vsEngine": "Stockfish와 대국",
+    "engine": "엔진",
+    "you": "나",
+    "newGame": "새 대국",
+    "start": "대국 시작",
+    "resign": "기권",
+    "offerDraw": "무승부 제안",
+    "undo": "수 무르기",
+    "engineStarting": "엔진을 시작하는 중…",
+    "pressNew": "“새 대국”을 눌러 시작하세요.",
+    "strength": "엔진 강도",
+    "strengthElo": "Elo {elo}(으)로 제한",
+    "fullStrength": "최대 강도",
+    "eloNote": "엔진이 지원하는 범위는 {min}–{max}입니다. 공식 레이팅이 아니라 엔진의 설정값입니다.",
+    "noEloSupport": "이 엔진 빌드는 강도 제한을 지원하지 않습니다.",
+    "color": "내 색",
+    "white": "백",
+    "black": "흑",
+    "random": "무작위",
+    "timeControl": "시간 제한",
+    "minutes": "분",
+    "increment": "추가 시간(초)",
+    "tc": {
+      "bullet": "불릿",
+      "blitz": "블리츠",
+      "rapid": "래피드",
+      "classical": "클래식",
+      "unlimited": "시간 무제한",
+      "custom": "사용자 설정"
+    },
+    "promoteTitle": "승급할 기물",
+    "draw": "무승부",
+    "youWon": "승리했습니다",
+    "youLost": "패배했습니다",
+    "result": {
+      "checkmate": "체크메이트",
+      "stalemate": "스테일메이트",
+      "insufficient": "기물 부족",
+      "fifty": "50수 규칙",
+      "threefold": "3회 동형 반복",
+      "resigned": "기권",
+      "timeout": "시간 초과",
+      "agreed": "무승부 합의"
+    },
+    "drawDeclined": "엔진이 무승부 제안을 거절했습니다.",
+    "saveFailed": "대국을 저장할 수 없습니다: {error}",
+    "adaptive": "내 결과에 맞춰 강도 조절",
+    "adaptiveNote": "최근 대국 기준 추천: Elo {elo}",
+    "personality": {
+      "label": "상대 성향",
+      "hint": "엔진은 손실이 적은 수 중에서만 고르고, 그중 성향에 맞는 수를 선택합니다.",
+      "neutral": "중립(최선수)",
+      "random": "대국마다 무작위",
+      "aggressive": "공격적",
+      "defensive": "방어적",
+      "positional": "포지셔널",
+      "tactical": "전술적",
+      "unpredictable": "예측 불가"
+    },
+    "reviewGame": "대국 리뷰",
+    "weakNote": "1320 미만에서는 엔진이 일부러 초보자처럼 둡니다(무작위 실수). 이 레벨은 추정치이며 실제 측정된 레이팅이 아닙니다.",
+    "bot": {
+      "label": "상대 봇",
+      "none": "기본 엔진"
+    },
+    "level": {
+      "title": "실력이 어느 정도인가요?",
+      "intro": "시작 레벨을 고르세요. 대국 설정에서 언제든 바꿀 수 있습니다. 이미 Elo가 있다면 아래에 입력하세요.",
+      "beginner": "초보자",
+      "casual": "가끔 두는 사람",
+      "club": "클럽 수준",
+      "strong": "고수",
+      "custom": "이미 Elo가 있어요",
+      "customHint": "{min}에서 {max} 사이",
+      "skip": "건너뛰기",
+      "useCustom": "내 Elo 사용"
+    }
+  },
+  "archive": {
+    "mine": "내 대국",
+    "empty": "저장된 대국이 아직 없습니다, 대국 탭에서 한 판을 끝내면 여기에 표시됩니다.",
+    "pick": "복기할 대국을 선택하세요.",
+    "win": "승",
+    "loss": "패",
+    "unfinished": "미완료",
+    "subtitle": "유명한 대국과 토너먼트 중계를 복기, 엔진 분석, “만약에” 기능과 함께 살펴보세요.",
+    "tab": {
+      "historical": "역사적 대국",
+      "mine": "내 대국",
+      "dna": "체스 DNA"
+    },
+    "back": "목록으로 돌아가기",
+    "matches": "{n}개 대국",
+    "noMatch": "이 조건에 맞는 대국이 없습니다.",
+    "searchPlaceholder": "선수 또는 대회",
+    "yearMin": "시작 연도",
+    "yearMax": "종료 연도",
+    "minElo": "최소 Elo(양 선수 중 한 명)",
+    "result": "결과",
+    "anyResult": "모든 결과",
+    "source": "출처",
+    "allSources": "모든 출처",
+    "licence": "라이선스",
+    "round": "라운드",
+    "original": "Lichess 원본 대국",
+    "sources": "대국 모음",
+    "aboutTitle": "이게 뭔가요?",
+    "about": "마스터와 최상위 토너먼트에서 둔 실제 대국입니다. 대국을 클릭해 한 수씩 복기하거나, 엔진에 분석을 맡기거나, 아무 局面에서나 “만약에”를 시도해 보세요.",
+    "aboutMore": "유명한 대국 몇 개만 포함되어 있습니다. 수천 판을 더 추가하려면 왼쪽의 “대국 더 추가”를 사용하세요(한 번에 한 달 치 토너먼트 대국을 내려받습니다).",
+    "whiteWins": "백 승",
+    "blackWins": "흑 승",
+    "drawn": "무승부",
+    "unknownResult": "미완료",
+    "moves": "수",
+    "broadcasts": "Lichess 토너먼트 중계",
+    "gamesCount": "{n}개 대국",
+    "manage": "설치된 파일 {n}개 보기",
+    "addMore": "대국 더 추가",
+    "broadcastText": "Lichess 중계(CC BY-SA 4.0)의 토너먼트 대국입니다. 월별 파일 하나당 1–30MB이며, 대국은 수마다 검증되고 원본 파일은 그대로 보관됩니다.",
+    "month": "월",
+    "download": "다운로드",
+    "imported": "{month}: {games}개 대국을 가져왔습니다(유효하지 않거나 표준 체스가 아니어서 {skipped}개 제외)."
+  },
+  "training": {
+    "subtitle": "오프닝을 연습하고 퍼즐을 풀어 보세요, 모든 것이 이 기기에서 실행됩니다.",
+    "openings": "오프닝 탐색기",
+    "puzzles": "퍼즐",
+    "memory": "오프닝 암기",
+    "help": {
+      "openings": "이름이 붙은 수천 개의 오프닝을 둘러보고, 보드에서 수순을 확인하며 직접 연습해 보세요.",
+      "memory": "저장한 오프닝을 간격 반복으로 복습합니다. 잊어버리기 직전에 앱이 다시 물어봅니다.",
+      "puzzles": "실제 대국에서 가져온 전술 퍼즐을 테마와 난이도별로 골라 풀 수 있습니다."
+    }
+  },
+  "openings": {
+    "preparing": "오프닝 데이터베이스를 준비하는 중…",
+    "downloading": "오프닝을 내려받는 중… {kb} KB",
+    "failed": "오프닝 데이터베이스를 준비할 수 없습니다: {error}",
+    "searchPlaceholder": "이름 또는 ECO 코드로 검색",
+    "savedOnly": "저장한 것만",
+    "noResults": "검색 결과와 일치하는 오프닝이 없습니다.",
+    "noSaved": "저장한 오프닝이 없습니다.",
+    "pick": "수순을 보려면 오프닝을 선택하세요.",
+    "save": "라이브러리에 저장",
+    "remove": "라이브러리에서 제거",
+    "practice": {
+      "title": "이 오프닝 연습",
+      "guided": "안내 연습",
+      "recall": "기억 연습",
+      "go": "당신 차례입니다.",
+      "hint": "힌트 보기",
+      "correct": "정답: 정석 수입니다.",
+      "illegal": "둘 수 없는 수입니다.",
+      "deviation": "둘 수는 있지만 이 변화에는 없는 수입니다. 정석은 {move}(으)로 이어집니다.",
+      "complete": "수순 완료.",
+      "doneTitle": "오프닝 완료!",
+      "doneText": "{name} 수순을 실수 없이 끝까지 두었습니다.",
+      "again": "다시 연습",
+      "notBook": "정석 수가 아닙니다"
+    }
+  },
+  "academy": {
+    "subtitle": "{total}개 레슨 중 {done}개 완료.",
+    "completed": "완료",
+    "steps": "{n}단계",
+    "back": "레슨",
+    "next": "다음",
+    "finish": "레슨 마치기",
+    "correct": "정답입니다!",
+    "tryAgain": "아쉽네요: 다시 해 보세요.",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "체크메이트 기초",
+        "summary": "룩과 퀸으로 메이트를 거세요.",
+        "s1": "체크메이트는 대국을 끝냅니다. 킹이 공격받고 있으며 도망가거나, 막거나, 공격 기물을 잡을 방법이 없습니다.",
+        "s2": "이것은 백랭크 메이트입니다. 룩이 1랭크를 따라 체크를 걸고, 흑 킹은 자기 폰 뒤에 갇혀 있습니다.",
+        "s3": "당신 차례입니다. 흑 킹은 자기 폰에 둘러싸여 있습니다. 한 수로 끝나는 체크메이트를 찾으세요.",
+        "s4": "킹과 퀸은 함께 움직입니다. 킹이 퀸을 잡지 못하도록 하면서 체크를 거는 수를 찾으세요."
+      },
+      "forks": {
+        "title": "포크",
+        "summary": "나이트로 두 기물을 동시에 공격하세요.",
+        "s1": "포크는 한 수로 상대 기물 둘 이상을 동시에 공격하는 것입니다. 나이트는 뛰어넘어 움직이기 때문에 포크에 아주 뛰어납니다.",
+        "s2": "f7의 나이트가 킹에게 체크를 걸면서 동시에 퀸을 공격합니다. 흑은 킹을 지켜야 하고, 그러면 백이 퀸을 잡습니다.",
+        "s3": "킹과 퀸을 동시에 공격하는 나이트 수를 찾으세요."
+      },
+      "opening-principles": {
+        "title": "오프닝 원칙",
+        "summary": "중앙을 장악하고 기물을 전개하세요.",
+        "s1": "오프닝에서는 중앙을 다투고, 나이트와 비숍을 전개하고, 킹을 안전하게 만드세요.",
+        "s2": "중앙을 다투거나 기물을 전개하는 좋은 첫 수를 두세요.",
+        "s3": "흑이 중앙에 공간을 차지했습니다. 나이트를 중앙 쪽으로 전개하세요.",
+        "s4": "잘했습니다. 기억하세요: 중앙, 전개, 킹의 안전."
+      },
+      "pawns": {
+        "title": "Pawns",
+        "summary": "How pawns move, capture and promote.",
+        "s1": "Pawns move straight ahead one square, or two from their starting square. They capture one square diagonally forward. A pawn that reaches the last rank becomes a queen (or another piece).",
+        "s2": "Capture the black pawn with your pawn. Pawns capture diagonally.",
+        "s3": "Push the pawn to the last rank to promote it to a queen."
+      },
+      "rook-bishop": {
+        "title": "Rook and bishop",
+        "summary": "Straight lines and diagonals.",
+        "s1": "The rook moves in straight lines along ranks and files. The bishop moves along diagonals and always stays on the same colour of square. Neither can jump over pieces.",
+        "s2": "The black pawn is undefended. Capture it with the rook.",
+        "s3": "Capture the knight with your bishop along the diagonal."
+      },
+      "knight": {
+        "title": "The knight",
+        "summary": "The only piece that jumps.",
+        "s1": "The knight moves in an L shape: two squares in one direction and one to the side. It is the only piece that can jump over others.",
+        "s2": "Capture the pawn with your knight, and notice that it also gives check."
+      },
+      "queen": {
+        "title": "The queen",
+        "summary": "Rook and bishop in one.",
+        "s1": "The queen is the strongest piece. She moves like a rook and a bishop together: any number of squares in a straight line or along a diagonal.",
+        "s2": "Take the pawn on c3 with your queen, moving along the diagonal."
+      },
+      "castling": {
+        "title": "Castling",
+        "summary": "Safety for the king, activity for the rook.",
+        "s1": "Castling moves the king two squares toward a rook, and the rook jumps to the other side of the king. You can only castle if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "s2": "Castle kingside: move the king two squares toward the h1 rook."
+      },
+      "en-passant": {
+        "title": "En passant",
+        "summary": "The special pawn capture.",
+        "s1": "If a pawn moves two squares and lands next to an enemy pawn, that pawn may capture it as if it had moved only one square. You must do it right away or the chance is lost.",
+        "s2": "Black just played d7-d5. Capture the pawn en passant."
+      },
+      "hanging": {
+        "title": "Free pieces",
+        "summary": "Look for pieces nobody defends.",
+        "s1": "Before every move ask: what is attacked, and what is undefended? A piece that is attacked and not defended is free to take.",
+        "s2": "Black left the queen undefended. Take it."
+      },
+      "pins": {
+        "title": "Pins",
+        "summary": "A piece that cannot move.",
+        "s1": "A pin attacks a piece that has something more valuable behind it. If the piece behind is the king, the pinned piece cannot legally move at all.",
+        "s2": "Pin the knight to the black king with your bishop."
+      },
+      "discovered": {
+        "title": "Discovered attacks",
+        "summary": "Move one piece, attack with another.",
+        "s1": "A discovered attack happens when you move a piece out of the way and reveal an attack from the piece behind it. If the revealed attack is a check, the moving piece gets a free hand.",
+        "s2": "Capture the queen with the knight. The rook then gives check on the e-file."
+      },
+      "mate-in-one": {
+        "title": "Mate in one",
+        "summary": "Two rooks and the ladder.",
+        "s1": "Two rooks can drive a king to the edge. One rook cuts off a rank, the other delivers the check on the next one.",
+        "s2": "Find the checkmate in one move."
+      },
+      "stalemate": {
+        "title": "Stalemate",
+        "summary": "The draw you must avoid.",
+        "s1": "If the player to move has no legal move and is not in check, the game is a draw by stalemate. When you are winning, always make sure your opponent still has a move, unless you give checkmate.",
+        "s2": "Find the checkmate, and be careful: most queen moves here are stalemate."
+      },
+      "skewer": {
+        "title": "Skewer",
+        "summary": "Attack a valuable piece and win what hides behind it.",
+        "s1": "A skewer is a pin in reverse: you attack a valuable piece in a line, it has to move, and you capture the piece behind it. Rooks, bishops and queens skewer along lines.",
+        "s3": "Check the king along the file so the queen behind it falls."
+      },
+      "double-attack": {
+        "title": "Double attack",
+        "summary": "One move, two threats: the opponent can only answer one.",
+        "s1": "A double attack makes two threats at once. The queen is the classic piece for it because it attacks in every direction. Look for moves that check the king and attack another piece at the same time.",
+        "s2": "Check the king and attack the rook at the same time."
+      },
+      "back-rank": {
+        "title": "Back-rank mate",
+        "summary": "A king trapped behind its own pawns is easy prey for a rook.",
+        "s1": "If a king has no escape squares because its own pawns block the second rank, a rook or queen check on the first rank can be checkmate. Make a flight square (a luft) in your own games.",
+        "s2": "Deliver checkmate on the back rank.",
+        "s3": "Capture the rook with check. Is it checkmate?"
+      },
+      "smothered-mate": {
+        "title": "Smothered mate",
+        "summary": "A knight checkmates a king surrounded by its own pieces.",
+        "s1": "The knight is the only piece that jumps. When the king is boxed in by its own pieces, a knight check can be mate. This is called a smothered mate.",
+        "s2": "Find the smothered mate with the knight."
+      },
+      "ladder-mate": {
+        "title": "Two-rook mate",
+        "summary": "Two rooks push the king to the edge one rank at a time.",
+        "s1": "With two rooks you can checkmate by the ladder method: one rook cuts off a rank, the other gives check, and you climb up the board. Never put a rook where the king can take it.",
+        "s2": "Checkmate in one with the second rook.",
+        "s3": "Cut off the king by moving a rook to the next rank safely."
+      },
+      "queen-mate": {
+        "title": "King and queen mate",
+        "summary": "Win with a queen by shrinking the king's space.",
+        "s1": "With king and queen against a lone king, bring your own king close. A queen a knight's move away from the enemy king restricts it without risk of stalemate. Always check that the enemy has a legal move before you play.",
+        "s2": "Checkmate in one.",
+        "s3": "Do not stalemate. Which queen move restricts the king and keeps it moving?"
+      },
+      "opposition": {
+        "title": "Opposition",
+        "summary": "Kings face each other: the player who must move gives way.",
+        "s1": "Kings can never touch. When they face each other with one square between them, the player who has to move must step aside. This is the opposition, and it decides most king and pawn endings.",
+        "s2": "Bring the king beside the pawn so it can advance safely."
+      },
+      "square-rule": {
+        "title": "The rule of the square",
+        "summary": "Can the king catch the passed pawn? Draw a square.",
+        "s1": "To know whether a king can catch a passed pawn, imagine a square from the pawn to its promotion rank. If the king can step into that square, it catches the pawn. If not, the pawn promotes.",
+        "s2": "Black's king is outside the square. Push the pawn."
+      },
+      "pin-win": {
+        "title": "Winning a pinned piece",
+        "summary": "Attack a pinned piece again and again.",
+        "s1": "A pinned piece cannot move without exposing something more valuable. Add attackers to it and win it. The pawn is a great attacker because it is cheap.",
+        "s2": "The knight is pinned to its king. Attack it with a pawn."
+      },
+      "center-control": {
+        "title": "Control the center",
+        "summary": "Pawns and pieces in the center see more of the board.",
+        "s1": "The four central squares (d4, e4, d5, e5) give your pieces the most freedom. Begin with a central pawn move.",
+        "s2": "Play a good first move."
+      },
+      "develop": {
+        "title": "Develop your pieces",
+        "summary": "Bring pieces out before you attack.",
+        "s1": "Every move in the opening should add a piece to the game. Knights before bishops, and avoid moving the same piece twice or sending the queen out early.",
+        "s2": "Develop a piece."
+      },
+      "scholars-mate": {
+        "title": "Scholar's mate",
+        "summary": "The fastest trap, and how to avoid it.",
+        "s1": "The queen and bishop attack f7 (or f2) together. Against beginners it works. If you defend correctly it just loses time for the attacker. Defend f7 early.",
+        "s2": "Finish the Scholar's mate.",
+        "s3": "You are Black. Stop the threat on f7."
+      },
+      "fools-mate": {
+        "title": "Fool's mate",
+        "summary": "The shortest game in chess, and a lesson about the king's diagonal.",
+        "s1": "After 1.f3 e5 2.g4 the black queen finds checkmate on h4. Opening the diagonal to your own king is dangerous. Keep an eye on your king's diagonals.",
+        "s2": "Black to move: checkmate."
+      },
+      "safe-move": {
+        "title": "Check before you move",
+        "summary": "Checks, captures, threats: the habit that avoids blunders.",
+        "s1": "Before every move ask three things. What does my opponent threaten? Is my piece safe on the square I am moving to? Can I capture something for free? Most beginner losses are one unprotected piece.",
+        "s2": "The queen is unprotected. Capture it."
+      },
+      "piece-values": {
+        "title": "Piece values",
+        "summary": "Pawn 1, knight 3, bishop 3, rook 5, queen 9.",
+        "s1": "Use points to judge trades: pawn 1, knight 3, bishop 3, rook 5, queen 9. A rook for a knight and a pawn is a loss. Trade when you are ahead and avoid it when you are behind. Two bishops together are worth a bit more.",
+        "s2": "Capture the rook with your bishop. A bishop (3) for a rook (5) wins material."
+      },
+      "pawn-structure": {
+        "title": "Pawn structure",
+        "summary": "Doubled, isolated and passed pawns.",
+        "s1": "Pawns cannot move backwards, so their structure is a long-term fact. Doubled pawns (two on a file) and isolated pawns (no friendly pawn on adjacent files) are weak. A passed pawn (no enemy pawn in front or beside it) is a strength: push it.",
+        "s2": "The pawn is passed. Push it."
+      },
+      "draws": {
+        "title": "Ways a game can be drawn",
+        "summary": "Stalemate, repetition, fifty moves and dead positions.",
+        "s1": "A game is drawn by agreement, by stalemate (no legal move and not in check), by threefold repetition, by the fifty-move rule (fifty moves without a capture or pawn move), or when neither side can possibly win, like king against king. Learn to use these when you are worse.",
+        "s2": "This is stalemate: Black is not in check but has no legal move. It is a draw."
+      },
+      "discovered-check": {
+        "title": "Discovered check",
+        "summary": "Move one piece, and another one gives check.",
+        "s1": "In a discovered check you move a piece out of the way of a rook, bishop or queen behind it. The moving piece can attack something at the same time, so the opponent cannot answer both.",
+        "s2": "Move the knight with a discovered check that also wins the queen."
+      },
+      "mate-in-two": {
+        "title": "Mate in two",
+        "summary": "Plan two moves ahead: check, then finish.",
+        "s1": "A mate in two means you move, the opponent replies and then you checkmate, whatever they do. Look first at forcing moves: checks that leave few answers.",
+        "s2": "White mates in two. Find the first move, a check that leaves the king one escape."
+      }
+    },
+    "tab": {
+      "lessons": "레슨",
+      "scenarios": "시나리오",
+      "campaigns": "캠페인"
+    },
+    "yourMove": "당신 차례입니다({side}). 기물을 누른 다음 이동할 칸을 누르세요.",
+    "hint": "힌트 보기"
+  },
+  "themes": {
+    "subtitle": "보드와 기물은 서로 독립적입니다. 어떤 보드든 어떤 기물 세트든 자유롭게 조합하세요. 테마는 가져올 수 있는 일반 파일입니다.",
+    "tab": {
+      "gallery": "갤러리",
+      "create": "만들기"
+    },
+    "import": "테마 가져오기",
+    "dropHint": "또는 .cctheme 파일을 이 페이지 아무 곳에나 끌어다 놓으세요",
+    "installed": "테마 “{name}” 설치 완료",
+    "importFailed": "이 테마는 설치할 수 없습니다",
+    "nowUsing": "현재 사용 중",
+    "nowBoard": "보드",
+    "nowPieces": "기물",
+    "demo": "애니메이션 데모 재생",
+    "demoHint": "이동, 기물 잡기, 효과가 선택한 테마를 따릅니다.",
+    "hoverHint": "카드 위에 마우스를 올리면 애니메이션을 볼 수 있습니다.",
+    "filter": {
+      "all": "전체",
+      "complete": "보드 + 기물",
+      "boards": "보드",
+      "pieces": "기물",
+      "imported": "가져온 테마"
+    },
+    "use": "이 테마 사용",
+    "useBoard": "보드로 사용",
+    "usePieces": "기물로 사용",
+    "inUse": "사용 중",
+    "boardInUse": "보드 사용 중",
+    "piecesInUse": "기물 사용 중",
+    "remove": "삭제",
+    "removeTitle": "테마를 삭제할까요?",
+    "removeBody": "“{name}”이(가) 이 기기에서 삭제됩니다. 대국 기록에는 영향이 없습니다.",
+    "removed": "테마를 삭제했습니다",
+    "by": "제작: {author}",
+    "license": "라이선스: {license}",
+    "empty": "이 필터에 맞는 테마가 없습니다.",
+    "badge": {
+      "board": "보드",
+      "pieces": "기물",
+      "tilt": "3D 뷰",
+      "animated": "애니메이션",
+      "hd": "HD 텍스처",
+      "imported": "가져옴"
+    },
+    "studio": {
+      "warnTitle": "일부러 단순하게 만든 도구입니다",
+      "warnBody": "이 스튜디오는 색상, 그라데이션, 직접 만든 텍스처, 내장 효과로 보드 테마를 만듭니다. 테마를 만드는 최선의 방법은 아니며, 3D 기물 모델, 애니메이션 기물, 렌더링된 기물은 만들 수 없습니다. 그런 것은 theme.json을 편집할 텍스트 에디터와 Blender 같은 아트 도구가 필요합니다. 시작하고 형식을 익히는 용도로 사용하세요.",
+      "previewNote": "미리보기에는 현재 사용 중인 기물이 쓰입니다.",
+      "identity": "기본 정보",
+      "name": "이름",
+      "id": "테마 ID",
+      "author": "제작자",
+      "license": "라이선스",
+      "description": "설명",
+      "squares": "칸",
+      "light": "밝은 칸",
+      "dark": "어두운 칸",
+      "lightTex": "밝은 칸 텍스처",
+      "darkTex": "어두운 칸 텍스처",
+      "chooseImage": "이미지 선택",
+      "clearImage": "이미지 제거",
+      "gloss": "광택",
+      "bevel": "경사면",
+      "grid": "빛나는 격자선",
+      "gridColor": "격자 색상",
+      "frame": "프레임",
+      "frameWidth": "프레임 너비",
+      "frameColor": "프레임 색상",
+      "frameTex": "프레임 텍스처",
+      "glow": "빛나는 프레임",
+      "glowColor": "광채 색상",
+      "scene": "장면",
+      "bg1": "배경 중앙",
+      "bg2": "배경 가장자리",
+      "tilt": "3D 기울기",
+      "highlights": "하이라이트",
+      "hlStyle": "스타일",
+      "hlFill": "채우기",
+      "hlRing": "링",
+      "hlGlow": "광채",
+      "hlLast": "마지막 수",
+      "hlSel": "선택한 칸",
+      "effects": "효과",
+      "particles": "파티클",
+      "pNone": "없음",
+      "pSnow": "눈",
+      "pEmbers": "불씨",
+      "pSparkles": "반짝임",
+      "sweep": "빛 스윕",
+      "vignette": "비네트",
+      "install": "설치하고 보드로 사용",
+      "download": ".cctheme 다운로드",
+      "needName": "먼저 테마 이름과 올바른 ID(소문자, 숫자, 하이픈)를 입력하세요.",
+      "bigImage": "이 이미지는 6MB보다 큽니다.",
+      "installedOk": "설치되었고 사용 중입니다.",
+      "guideTitle": "테마의 작동 방식",
+      "guideFormat": "테마는 .cctheme 파일입니다. 루트에 theme.json이 있고 이미지(png, webp, jpg, svg)를 포함한 ZIP 압축 파일입니다. 순수하게 선언형이며 어떤 종류의 코드도 포함하지 않습니다. 가져올 때 모든 것이 검증되며, 알 수 없는 필드, 범위를 벗어난 값, 안전하지 않은 경로, 가짜 이미지, 너무 큰 파일은 정확한 메시지와 함께 거부됩니다.",
+      "guideFieldsTitle": "theme.json의 주요 필드(형식 1)",
+      "guideFields": "format(반드시 1), id, name, version(1.0.0), author, license, description. 그다음 board 및/또는 pieces.\nboard.view.tilt: 카메라 기울기(도 단위, 0 = 위에서 본 시점, 0보다 크면 앱이 실제 3D 장면을 렌더링). board.lighting: 노출, environment(반사), 주광과 보조광 색상. board.scene: 배경. board.frame: 칸 단위 너비, 색칠, 경사면, 광채. board.squares.light / dark: 색상, 그라데이션 또는 텍스처와 광택, 경사면, 격자. board.highlights: fill / ring / glow 스타일과 색상. board.ambient: 스윕, 파티클, 비네트.\npieces.model: 백과 흑 재질을 가진 3D 스타운턴 기물. 또는 pieces.source: {piece}(wK, bQ…)와 선택적으로 {res}(1x, 2x, 4x)를 포함한 경로 패턴의 이미지 스프라이트, 그리고 baseSize, scale, anchor, offsetY, frames. 두 종류 모두 shadow, idle(float / breathe / glow / frames), motion(slide / arc / hop, easing, lift, squash, trail, impact), capture(fade / burst / shatter / dissolve)를 지원합니다.",
+      "guide3dTitle": "3D 테마 만드는 법(스튜디오로는 불가능)",
+      "guide3d": "실제 3D가 내장되어 있습니다. 테마가 pieces.model을 사용하거나 보드의 tilt가 0보다 크면, 앱이 원근 카메라, 조명, 그림자, 반사가 있는 실제 WebGL 장면을 렌더링합니다.\n1. 절차적 기물. theme.json에서 pieces.model을 style이 staunton인 객체로 설정하고, 백과 흑 재질, 선택적으로 scale을 지정하세요. 재질에는 color, metalness, roughness, clearcoat, transmission(유리), ior, emissive, emissiveIntensity, opacity를 쓸 수 있습니다. 광택 나는 금: metalness 1, roughness 0.2. 유리: transmission 0.9, roughness 0.05. 상아: roughness 0.3, clearcoat 0.6.\n2. 장면. board.view.tilt(0~65도)는 카메라가 위에서 본 시점에서 얼마나 기울어지는지 정합니다. board.lighting은 노출, 반사, 주광과 보조광 색상을 정합니다. 칸, 프레임, 광택은 직접 제공하는 것에서 나옵니다. 1024px의 이음매 없는 칸 텍스처 두 장(밝은 칸, 어두운 칸)과 프레임용 한 장을 그리세요.\n3. 애니메이션: pieces.idle, pieces.motion(slide, arc, hop, trail과 impact 링 포함), pieces.capture(fade, burst, shatter, dissolve), board.ambient(파티클, 빛 스윕), board.frame.glow.\n4. 직접 모델링한 기물(Blender 또는 아무 3D 도구): 12개 기물을 한 카메라에서 투명 이미지로 1024, 512, 256px로 렌더링해 pieces/4x, pieces/2x, pieces/1x에 wP, wN, wB, wR, wQ, wK, bP … bK 이름으로 넣으세요. pieces.source를 pieces/{res}/{piece}.webp로, resolutions를 [\"1x\",\"2x\",\"4x\"]로, baseSize를 256으로, anchor.y를 이미지에서 기물의 밑부분이 놓이는 위치로 설정하세요. 그림자는 구워 넣지 마세요. 기물은 3D 장면에서 부드러운 그림자와 함께 빌보드로 서 있게 됩니다. 애니메이션 기물은 기물마다 프레임을 가로로 이어 붙인 스트립 하나를 렌더링하고 pieces.frames를 설정하며 pieces.idle.style을 frames로 지정하세요.\n5. 폴더의 내용을 압축하고(theme.json은 하위 폴더 안이 아니라 압축 파일 루트에 있어야 합니다), 파일 확장자를 .cctheme으로 바꿔 가져오세요. 문제가 있으면 가져올 때 정확히 알려 줍니다.\n제한: 압축 파일당 64MB, 이미지는 8192px 및 36메가픽셀까지, png / webp / jpg / svg만 가능. 사용자 지정 3D 메시(glTF)와 셰이더는 형식 1에 포함되지 않습니다. 메시 로더에는 별도의 보안 검토가 필요하므로, 현재는 절차적 스타운턴 모델과 스프라이트만 허용됩니다."
+    }
+  },
+  "settings": {
+    "appearance": "화면",
+    "colorMode": "색상 모드",
+    "modeSystem": "시스템 설정 따르기",
+    "modeLight": "라이트",
+    "modeDark": "다크",
+    "accent": "강조 색상",
+    "reduceMotion": "동작 및 효과 줄이기",
+    "qualityLabel": "그래픽 품질",
+    "qualityAuto": "자동",
+    "qualityHigh": "높음",
+    "qualityLow": "낮음(메모리와 배터리 절약)",
+    "qualityHint": "보드의 픽셀 밀도를 제한합니다.",
+    "language": "언어",
+    "languageHint": "현재: {current}. 시스템 언어: {system}. 번역이 아직 설치되지 않아 영어가 사용됩니다.",
+    "game": "대국",
+    "defaultTc": "기본 시간 제한",
+    "allowUndo": "수 무르기 허용",
+    "about": "정보",
+    "aboutText": "CaissoraChess는 무료이고 광고가 없으며 데이터를 이 기기에만 보관합니다.",
+    "viewMode": "보드 보기",
+    "viewAuto": "테마 따르기(2D 또는 3D)",
+    "view2d": "항상 평면 2D",
+    "viewHint": "평면 2D는 배터리와 오래된 그래픽 카드에 부담이 적습니다. 3D 전용 기물은 기본 세트로 대체됩니다.",
+    "languageOnline": "“다운로드”로 표시된 언어는 프로젝트 저장소에서 한 번 내려받은 뒤 오프라인에서도 작동합니다.",
+    "languageOffline": "오프라인 상태입니다. 설치된 언어만 표시됩니다.",
+    "data": {
+      "title": "내 데이터",
+      "local": "만든 모든 것은 이 기기에 남습니다: 대국, 분석, 문제 결과, 설정, 가져온 테마. 계정, 광고, 추적이 없습니다.",
+      "network": "앱은 문제, 오프닝, 언어를 내려받는 등 사용자가 요청할 때만 인터넷에 연결합니다. 사용자에 관한 정보는 전송되지 않습니다.",
+      "backup": "백업으로 사본을 보관하거나 다른 기기로 옮길 수 있습니다."
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "풀기",
+      "browse": "탐색",
+      "library": "라이브러리",
+      "stats": "통계"
+    },
+    "noneTitle": "내려받은 퍼즐이 아직 없습니다",
+    "noneText": "퍼즐은 Lichess 데이터베이스에서 가져옵니다. 라이브러리에서 몇 개 내려받으면 오프라인에서 쓸 수 있습니다.",
+    "openLibrary": "라이브러리 열기",
+    "ratingMin": "최소 레이팅",
+    "ratingMax": "최대 레이팅",
+    "addTheme": "테마 추가…",
+    "removeFilter": "이 필터 제거",
+    "openingTag": "오프닝 태그(예: Sicilian_Defense)",
+    "savedOnly": "저장한 것만",
+    "unsolvedOnly": "아직 풀지 않은 것",
+    "matches": "일치하는 퍼즐 {n}개",
+    "noMatch": "내려받은 파티션에 이 필터와 일치하는 퍼즐이 없습니다.",
+    "pick": "“다음 퍼즐”을 눌러 시작하세요.",
+    "rating": "레이팅 {n}",
+    "opponentMoves": "상대가 둡니다…",
+    "yourMoveWhite": "당신 차례: 백이 둘 차례입니다.",
+    "yourMoveBlack": "당신 차례: 흑이 둘 차례입니다.",
+    "correct": "정답! 계속하세요.",
+    "wrong": "그 수가 아닙니다. 다시 해 보세요.",
+    "illegal": "둘 수 없는 수입니다.",
+    "solved": "해결! 🎉",
+    "gaveUp": "정답은 다음과 같습니다.",
+    "next": "다음 퍼즐",
+    "hint": "힌트",
+    "giveUp": "정답 보기",
+    "save": "퍼즐 저장",
+    "unsave": "저장 해제",
+    "loadMore": "더 보기",
+    "libraryTitle": "퍼즐 라이브러리",
+    "libraryText": "이 기기에 퍼즐 {total}개가 있습니다.",
+    "download": "다운로드",
+    "imported": "퍼즐 {rows}개를 추가했습니다.",
+    "stat": {
+      "attempts": "시도",
+      "solved": "해결",
+      "clean": "실수 없이 해결",
+      "streak": "현재 연속 기록",
+      "avgTime": "평균 시간",
+      "recentRating": "최근 해결한 레이팅",
+      "saved": "저장한 퍼즐",
+      "byTheme": "테마별",
+      "empty": "퍼즐을 몇 개 풀면 통계가 표시됩니다."
+    },
+    "theme": {
+      "advancedPawn": "전진한 폰",
+      "advantage": "우세",
+      "anastasiaMate": "아나스타샤 메이트",
+      "arabianMate": "아라비안 메이트",
+      "attackingF2F7": "f2/f7 공격",
+      "attraction": "유인",
+      "backRankMate": "백랭크 메이트",
+      "balestraMate": "발레스트라 메이트",
+      "bishopEndgame": "비숍 엔드게임",
+      "blindSwineMate": "블라인드 스와인 메이트",
+      "bodenMate": "보덴 메이트",
+      "capturingDefender": "수비수 제거",
+      "castling": "캐슬링",
+      "clearance": "클리어런스",
+      "collinearMove": "동일선 이동",
+      "cornerMate": "코너 메이트",
+      "crushing": "압도적 우세",
+      "defensiveMove": "방어수",
+      "deflection": "디플렉션",
+      "discoveredAttack": "디스커버드 어택",
+      "discoveredCheck": "디스커버드 체크",
+      "doubleBishopMate": "더블 비숍 메이트",
+      "doubleCheck": "더블 체크",
+      "dovetailMate": "도브테일 메이트",
+      "enPassant": "앙파상",
+      "endgame": "엔드게임",
+      "epauletteMate": "견장 메이트",
+      "equality": "균형",
+      "exposedKing": "노출된 킹",
+      "fork": "포크",
+      "hangingPiece": "무방비 기물",
+      "hookMate": "후크 메이트",
+      "interference": "인터피어런스",
+      "intermezzo": "인터메초",
+      "killBoxMate": "킬박스 메이트",
+      "kingsideAttack": "킹사이드 공격",
+      "knightEndgame": "나이트 엔드게임",
+      "long": "긴 퍼즐",
+      "master": "마스터 대국",
+      "masterVsMaster": "마스터 대 마스터",
+      "mate": "메이트",
+      "mateIn1": "1수 메이트",
+      "mateIn2": "2수 메이트",
+      "mateIn3": "3수 메이트",
+      "mateIn4": "4수 메이트",
+      "mateIn5": "5수 메이트",
+      "middlegame": "미들게임",
+      "morphysMate": "모피 메이트",
+      "oneMove": "1수 퍼즐",
+      "opening": "오프닝",
+      "operaMate": "오페라 메이트",
+      "pawnEndgame": "폰 엔드게임",
+      "pillsburysMate": "필스버리 메이트",
+      "pin": "핀",
+      "promotion": "프로모션",
+      "queenEndgame": "퀸 엔드게임",
+      "queenRookEndgame": "퀸과 룩 엔드게임",
+      "queensideAttack": "퀸사이드 공격",
+      "quietMove": "조용한 수",
+      "rookEndgame": "룩 엔드게임",
+      "sacrifice": "희생",
+      "short": "짧은 퍼즐",
+      "skewer": "스큐어",
+      "smotheredMate": "스머더드 메이트",
+      "superGM": "슈퍼 그랜드마스터 대국",
+      "swallowstailMate": "제비꼬리 메이트",
+      "trappedPiece": "갇힌 기물",
+      "triangleMate": "트라이앵글 메이트",
+      "underPromotion": "언더프로모션",
+      "veryLong": "매우 긴 퍼즐",
+      "vukovicMate": "부코비치 메이트",
+      "xRayAttack": "엑스레이 어택",
+      "zugzwang": "추크츠방"
+    },
+    "getTitle": "오프라인용으로 내려받기",
+    "getText": "개수를 고르세요. 각 묶음은 난이도와 주제가 무작위로 섞여 있습니다.",
+    "amount": "퍼즐 {n}개",
+    "browseTitle": "또는 하나씩 고르기",
+    "browseText": "실제 퍼즐을 미리 보고 마음에 드는 것만 내려받으세요.",
+    "browseLoad": "퍼즐 보기",
+    "browseOthers": "다른 퍼즐 보기",
+    "keepAll": "표시된 퍼즐 모두 내려받기",
+    "have": "기기에 있음",
+    "loading": "불러오는 중…",
+    "removeAll": "내려받은 퍼즐 모두 삭제",
+    "remove": "삭제"
+  },
+  "study": {
+    "white": "백",
+    "black": "흑",
+    "thinking": "엔진이 생각하는 중…",
+    "yourMove": "당신 차례입니다.",
+    "mateWhite": "체크메이트: 백 승리.",
+    "mateBlack": "체크메이트: 흑 승리.",
+    "drawn": "무승부로 끝났습니다.",
+    "playWhite": "여기서부터 백으로 두기",
+    "playBlack": "여기서부터 흑으로 두기",
+    "hint": "보드의 아무 기물이나 움직여 다른 수(“만약에”)를 시도해 보세요. 엔진이 응수하고, 실제 대국과 비교할 수 있습니다.",
+    "variation": "{move}수부터의 변화",
+    "engineReplies": "엔진 응수",
+    "level": "엔진 레벨",
+    "levelMax": "최대",
+    "compare": "실제 대국과 비교",
+    "backToGame": "대국으로 돌아가기",
+    "compareNone": "변화가 아직 실제 대국과 같은 局面에 이르지 않았습니다. 몇 수 더 두어 보세요.",
+    "compareBetter": "{move}수 이후: 당신의 변화가 실제 대국보다 낫습니다(대국 {orig}, 당신 {mine}).",
+    "compareWorse": "{move}수 이후: 당신의 변화가 실제 대국보다 나쁩니다(대국 {orig}, 당신 {mine}).",
+    "compareEqual": "{move}수 이후: 실제 대국과 거의 비슷합니다(대국 {orig}, 당신 {mine}).",
+    "analyse": "대국 리뷰",
+    "cancel": "중지",
+    "analysing": "모든 국면 분석 중…",
+    "depth": "분석 속도",
+    "fast": "빠름",
+    "normal": "보통",
+    "deep": "깊게",
+    "graph": "평가 그래프(선 위쪽이 백 우세)",
+    "decisive": "결정적인 순간",
+    "noDecisive": "결정적인 실수가 없습니다. 양측 모두 깔끔하게 두었습니다.",
+    "showBest": "최선수 보기",
+    "tryIt": "직접 찾아보기",
+    "exercise": "{side}의 더 나은 수를 찾으세요.",
+    "exerciseOk": "맞습니다: 엔진의 선택입니다.",
+    "exerciseNo": "그 수가 아닙니다. 다시 해 보세요.",
+    "class": {
+      "brilliant": "훌륭한 희생",
+      "great": "좋은 수",
+      "best": "최선",
+      "excellent": "탁월함",
+      "good": "좋은 수",
+      "inaccuracy": "부정확",
+      "miss": "놓친 기회",
+      "mistake": "실수",
+      "blunder": "대악수"
+    },
+    "comment": {
+      "inaccuracy": "{side}이(가) {san}을(를) 두었습니다. 폰 {pawns}개 정도의 작은 실수입니다. 엔진은 {best}을(를) 선호했습니다.",
+      "mistake": "{side}이(가) {san}을(를) 두었습니다. 폰 {pawns}개 정도의 손실이 나는 실수입니다. 엔진은 {best}을(를) 선호했습니다.",
+      "blunder": "{side}이(가) {san}을(를) 두었습니다. 폰 {pawns}개 정도의 손실이 나는 심각한 대악수입니다. 엔진은 {best}을(를) 선호했습니다.",
+      "good": "{san}, 괜찮은 수입니다.",
+      "best": "{san}, 엔진의 선택입니다.",
+      "mateAhead": "{side}이(가) {san}을(를) 두었고, 이제 {mate}수 안에 강제 메이트가 보입니다.",
+      "allowsMate": "{side}이(가) {san}을(를) 두어 {mate}수 안에 강제 메이트를 허용했습니다. 엔진은 {best}을(를) 선호했습니다.",
+      "brilliant": "{san}은(는) 훌륭한 희생입니다: 강한 형세를 유지합니다.",
+      "great": "{san}은(는) 좋은 수입니다: 형세를 지킬 수 있는 유일한 수였습니다.",
+      "excellent": "{san}은(는) 탁월한 수로, 엔진의 선택에 거의 견줄 만합니다.",
+      "miss": "{san}은(는) 기회를 놓쳤습니다: 상대가 방금 실수했고 {best}이(가) 더 강했습니다."
+    },
+    "summary": "대국 리뷰",
+    "accuracyOf": "{side} 정확도",
+    "accuracyHelp": "정확도는 각 수를 엔진의 최선수와 비교한 값입니다. 100은 항상 최선수를 찾았다는 뜻입니다. 라벨은 그 수로 잃은 승률의 크기를 보여 줍니다.",
+    "why": {
+      "hangsMoved": "이유: {square}의 {piece}을(를) 그냥 잡을 수 있습니다.",
+      "leavesEnPrise": "이유: {square}의 {piece}을(를) 잡히도록 방치했습니다.",
+      "missedMateNow": "이유: 한 수 체크메이트가 있었습니다.",
+      "missedCapture": "이유: {square}의 {piece}을(를) 공짜로 잡을 수 있었습니다.",
+      "missedFork": "이유: {piece}을(를) {square}로 두면 기물 두 개를 동시에 공격합니다.",
+      "missedPromotion": "이유: {square}에서 승급할 수 있었습니다.",
+      "none": "하나의 전술로는 설명되지 않습니다. 형세가 단순히 나빠졌습니다(최선수 참고)."
+    }
+  },
+  "memory": {
+    "title": "나의 오프닝 암기",
+    "intro": "레퍼토리를 만들면 Caissora가 잊어버리기 직전에 각 수순을 다시 보여 줍니다.",
+    "stat": {
+      "total": "레퍼토리의 수순 수",
+      "due": "지금 복습할 것",
+      "learned": "잘 외운 것",
+      "recognition": "식별 정확도"
+    },
+    "startReview": "복습할 수순 ({n})",
+    "emptyHint": "레퍼토리가 비어 있습니다. 아래에서 오프닝을 검색해 백 또는 흑으로 추가하세요.",
+    "nothingDue": "복습할 것이 없습니다. 나중에 다시 오거나, 식별 연습을 해 보세요.",
+    "white": "백",
+    "black": "흑",
+    "lapses": "복습 {a}회 중 {n}번 잊음",
+    "dueNow": "지금 복습",
+    "dueIn": "{d}일 후 복습",
+    "remove": "레퍼토리에서 제거",
+    "added": "“{name}”을(를) 레퍼토리에 추가했습니다.",
+    "weak": {
+      "title": "가장 약한 수순",
+      "hint": "가장 자주 잊어버렸거나 가장 오래 방치한 변화입니다.",
+      "none": "아직 약한 수순이 없습니다: 먼저 몇 가지 수순을 복습하세요."
+    },
+    "repertoire": {
+      "title": "레퍼토리",
+      "none": "아직 수순이 없습니다."
+    },
+    "add": {
+      "title": "레퍼토리에 추가",
+      "hint": "이 수순을 둘 때의 색을 선택하세요."
+    },
+    "addWhite": "백으로",
+    "addBlack": "흑으로",
+    "review": {
+      "go": "수순을 기억해서 두세요.",
+      "as": "당신은 {colour}입니다.",
+      "progress": "{total}개 중 {n}번째",
+      "next": "다음",
+      "stop": "뒤로",
+      "done": "복습 완료."
+    },
+    "doneTitle": {
+      "clean": "오프닝 완료: 완벽해요!",
+      "hinted": "힌트와 함께 오프닝 완료",
+      "failed": "틀린 수: 이 오프닝은 내일 다시 나옵니다"
+    },
+    "result": {
+      "clean": "기억했습니다. 다음 복습은 {d}일 후입니다.",
+      "hinted": "도움을 받아 기억했습니다. 다음 복습은 {d}일 후입니다.",
+      "failed": "잊어버렸습니다: 내일 다시 나옵니다."
+    },
+    "recognition": {
+      "start": "오프닝 맞히기",
+      "title": "이 오프닝은 무엇일까요?",
+      "hint": "두어진 수를 보고 오프닝 이름을 맞혀 보세요.",
+      "right": "정답!",
+      "wrong": "정답은 {name}({eco})였습니다."
+    },
+    "stress": {
+      "title": "레퍼토리 스트레스 테스트",
+      "intro": "Stockfish가 상대 역할을 합니다. 상대가 다른 수를 둘 수 있는 모든 지점에서, 당신의 레퍼토리가 다루지 못하는 합리적인 응수를 찾아냅니다.",
+      "run": "스트레스 테스트 실행",
+      "running": "Stockfish가 레퍼토리를 점검하는 중…",
+      "needRepertoire": "먼저 레퍼토리에 수순을 추가하세요.",
+      "none": "다루지 못하는 응수가 없습니다, 레퍼토리가 이번 점검을 통과했습니다.",
+      "summary": "다루지 못하는 응수 {n}개를 찾았고, 그중 {danger}개가 당신에게 위험합니다.",
+      "danger": "위험",
+      "playable": "둘 만함",
+      "detail": "당신 기준 엔진 평가: {eval}. 이 수를 선택할 상대 스타일: {styles}.",
+      "noStyle": "특별히 없음",
+      "train": "이 변화 훈련",
+      "more": "{n}개 더 있음(표시되지 않음).",
+      "trainAs": "집중 훈련: 당신은 {colour}입니다. 엔진의 최선수를 찾으세요.",
+      "result": {
+        "clean": "최선의 수순을 찾았습니다.",
+        "hinted": "힌트와 함께 완료.",
+        "failed": "엔진의 선택이 아닙니다: 목록에서 다시 시도하세요."
+      }
+    },
+    "notReviewed": "아직 복습 안 함"
+  },
+  "dna": {
+    "title": "나의 체스 DNA",
+    "empty": "먼저 대국을 하고 저장하세요, 스타일 프로필은 그 대국들로 만들어집니다.",
+    "noData": "데이터 부족",
+    "needMore": "대국이 더 필요합니다(현재 {n}판)",
+    "dim": {
+      "aggression": "공격성",
+      "tactics": "전술",
+      "defence": "수비",
+      "strategy": "전략",
+      "endgames": "엔드게임"
+    },
+    "label": {
+      "attacker": "당신은 공격형 기사입니다. 기물 잡기와 체크가 일찍, 그리고 자주 나옵니다.",
+      "positional": "당신은 포지셔널 플레이어입니다. 빠른 공격보다 끈기 있는 기동을 선호합니다.",
+      "resilient": "당신은 회복력이 강합니다. 기물에서 뒤처진 후에도 좋은 성적을 냅니다.",
+      "endgame": "당신은 엔드게임 전문가입니다. 보드가 비어 갈 때 승리를 잘 마무리합니다.",
+      "balanced": "당신의 스타일은 공격과 기동 사이에서 균형이 잡혀 있습니다.",
+      "unknown": "스타일을 설명하기에는 아직 대국이 부족합니다."
+    },
+    "record": "{n}판 중 {w}승 {d}무 {l}패, 평균 길이 {plies}수.",
+    "evolution": {
+      "title": "변화 추이",
+      "need": "스타일이 어떻게 변하는지 보려면 최소 두 구간의 대국이 필요합니다.",
+      "hint": "각 점은 약 {n}판 단위의 구간입니다."
+    },
+    "habits": {
+      "title": "습관",
+      "first": "백일 때 {of}판 중 {n}판에서 {mv}(으)로 시작합니다.",
+      "e4": "흑으로 1.e4를 만났을 때 {of}판 중 {n}판에서 {mv}(으)로 응수합니다.",
+      "early": "15수 이내에 진 대국: {n}판."
+    },
+    "method": "점수는 저장한 대국과 퍼즐 결과를 바탕으로 이 기기에서 계산하는 단순한 휴리스틱입니다. 엔진도 추측도 없으며, 충분한 대국이 쌓이기 전까지 해당 항목은 비어 있습니다.",
+    "privacy": "체스 DNA는 저장한 대국과 문제 결과를 바탕으로 이 기기에서 계산됩니다. 업로드되거나 다른 사람과 비교되지 않습니다."
+  },
+  "language": {
+    "choose": "언어 선택",
+    "chooseHint": "언어는 한 번 내려받으면 오프라인에서도 작동합니다.",
+    "offlineHint": "오프라인 상태입니다. 영어와 이미 설치된 언어만 표시됩니다.",
+    "download": "다운로드",
+    "downloading": "다운로드 중…",
+    "failed": "언어를 설치할 수 없습니다: {error}"
+  },
+  "backup": {
+    "title": "백업 및 복원",
+    "intro": ".caissora 파일에는 대국, 설정, 레퍼토리, 퍼즐 진행 상황, 설치된 테마가 들어 있습니다. 내려받은 데이터셋은 포함되지 않습니다.",
+    "create": "백업 만들기",
+    "fromFile": "파일에서 복원…",
+    "restore": "복원",
+    "confirm": "내 데이터를 교체할까요?",
+    "none": "백업이 아직 없습니다.",
+    "where": "저장 위치: {path}",
+    "created": "백업을 저장했습니다: {name}({size}).",
+    "restored": "항목 {n}개와 테마 {themes}개를 복원했습니다. 다시 불러오는 중…",
+    "tooLarge": "백업 파일로 보기에는 파일이 너무 큽니다."
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "오프닝: {name}({eco})",
+    "tone": {
+      "label": "동반자",
+      "coach": "코치: 설명해 줌",
+      "friend": "친구: 편하게",
+      "brief": "간결: 짧게",
+      "off": "끔"
+    },
+    "hint": "코멘트는 규칙과 Stockfish의 평가를 바탕으로 이 기기에서 생성됩니다. 온라인 AI는 사용되지 않습니다.",
+    "coach": {
+      "best": {
+        "0": "훌륭합니다: 엔진도 좋아할 만한 수입니다.",
+        "1": "정확합니다. 局面의 균형을 당신에게 유리하게 유지했습니다.",
+        "2": "잘 두셨습니다. 정확하고 목적이 분명한 수입니다."
+      },
+      "good": {
+        "0": "좋은 수입니다. 조금 더 나은 수가 있었지만 걱정할 정도는 아닙니다.",
+        "1": "탄탄한 선택입니다. 局面을 안정적으로 이끌고 있습니다.",
+        "2": "무난합니다. 작은 개선의 여지가 있었지만 계획은 유효합니다."
+      },
+      "inaccuracy": {
+        "0": "작은 부정확입니다. 더 적극적인 수가 없었는지 확인해 보세요.",
+        "1": "가장 정확한 수는 아닙니다. 두기 전에 상대가 무엇을 노리는지 자문해 보세요.",
+        "2": "약간 부정확합니다: 局面이 조금 더 어려워졌습니다."
+      },
+      "mistake": {
+        "0": "실수였습니다. 매 수 전에 체크, 기물 잡기, 위협을 먼저 나열해 보세요.",
+        "1": "분명한 실수입니다. 평가가 눈에 띄게 달라졌습니다. 나중에 이 局面을 복기해 보세요.",
+        "2": "조심하세요: 이 수는 상대에게 실질적인 기회를 주었습니다."
+      },
+      "blunder": {
+        "0": "심각한 대악수입니다. 숨을 고르고 지금부터 최선의 방어를 찾아보세요.",
+        "1": "큰 실수입니다. 하지만 끝나기 전까지는 끝난 게 아닙니다. 가장 끈질긴 수를 찾으세요.",
+        "2": "아야. 이 局面을 나중에 수 부검을 위해 저장해 두세요."
+      },
+      "status": {
+        "winning": "이제 확실히 우세합니다. 신중하게 마무리하세요. 기물을 교환하고 상대의 반격을 피하세요.",
+        "losing": "어려운 상황입니다. 함정을 찾고, 기물을 남겨 두고, 상대가 쉽게 이기지 못하게 하세요.",
+        "equal": "局面이 균형을 되찾았습니다.",
+        "mating": "{n}수 안에 강제 메이트가 있습니다. 끝까지 계산해 보세요!",
+        "mated": "경고: 상대에게 {n}수 안에 강제 메이트가 있습니다."
+      },
+      "start": "환영합니다. 계획을 가지고 두세요. 전개하고, 중앙을 장악하고, 캐슬링하세요.",
+      "won": "축하합니다! 대국을 복기해서 어디서 승부가 갈렸는지 확인해 보세요.",
+      "lost": "모든 패배는 배움입니다. 보관함에서 이 대국을 분석해 드릴 수 있어요.",
+      "draw": "무승부: 승점을 공평하게 나눴습니다."
+    },
+    "friend": {
+      "best": {
+        "0": "굿! 완벽해!",
+        "1": "그래! 바로 그거야.",
+        "2": "오, 좋은 수야. 완전 물올랐는데."
+      },
+      "good": {
+        "0": "좋아, 좋아.",
+        "1": "꽤 괜찮은데!",
+        "2": "난 괜찮다고 봐."
+      },
+      "inaccuracy": {
+        "0": "음, 살짝 흔들렸네.",
+        "1": "음, 최선은 아닌 듯: 별일 아냐.",
+        "2": "난 좀 더 날카로운 수를 찾아봤을 거야."
+      },
+      "mistake": {
+        "0": "앗: 그건 좀 아팠다.",
+        "1": "어어. 상대한테 기회를 줬네.",
+        "2": "아, 실수였네. 털어 버려!"
+      },
+      "blunder": {
+        "0": "헉!! 심호흡. 최선의 방어를 찾아봐.",
+        "1": "아 이런. 괜찮아, 누구나 그래. 끝까지 싸워!",
+        "2": "좀 심했다. 그래도 계속해, 무슨 일이든 일어날 수 있어."
+      },
+      "status": {
+        "winning": "이제 완전히 이기고 있어! 서두르지 마.",
+        "losing": "상황이 어려워 보여… 그래도 쉽게 이기게 두진 말자.",
+        "equal": "다시 팽팽해졌어. 계속 가자!",
+        "mating": "{n}수 메이트! 보여?",
+        "mated": "조심해: 너한테 {n}수 메이트가 있어!"
+      },
+      "start": "가자! 즐기면서 네 체스를 둬.",
+      "won": "해냈다! 멋진 대국이었어!",
+      "lost": "잘 싸웠어. 뭐가 문제였는지 같이 볼래?",
+      "draw": "무승부. 악수하자!"
+    },
+    "brief": {
+      "best": {
+        "0": "최선.",
+        "1": "정확.",
+        "2": "강력."
+      },
+      "good": {
+        "0": "좋음.",
+        "1": "무난.",
+        "2": "OK."
+      },
+      "inaccuracy": {
+        "0": "부정확.",
+        "1": "미흡.",
+        "2": "사소한 실수."
+      },
+      "mistake": {
+        "0": "실수.",
+        "1": "오류.",
+        "2": "뼈아픔."
+      },
+      "blunder": {
+        "0": "대악수.",
+        "1": "심각한 오류.",
+        "2": "큰 실수."
+      },
+      "status": {
+        "winning": "우세.",
+        "losing": "열세.",
+        "equal": "균형.",
+        "mating": "{n}수 메이트.",
+        "mated": "{n}수 후 메이트당함."
+      },
+      "start": "행운을 빕니다.",
+      "won": "승리.",
+      "lost": "패배.",
+      "draw": "무승부."
+    }
+  },
+  "scenario": {
+    "title": "시나리오",
+    "intro": "원하는 局面을 구성하고, 색, 상대, 시계, 목표를 고르세요. 그런 다음 두거나, 저장하거나, 코드로 공유할 수 있습니다.",
+    "new": "새 시나리오",
+    "none": "저장된 시나리오가 아직 없습니다.",
+    "import": "코드 가져오기",
+    "imported": "“{name}”을(를) 가져왔습니다.",
+    "play": "플레이",
+    "edit": "편집",
+    "delete": "시나리오 삭제",
+    "back": "뒤로",
+    "retry": "다시 시도",
+    "full": "최대 강도",
+    "name": "이름",
+    "yourColor": "내 색",
+    "opponent": "상대",
+    "goalLabel": "목표",
+    "noteLabel": "메모",
+    "saved": "시나리오를 저장했습니다.",
+    "code": "시나리오 코드",
+    "copied": "코드를 클립보드에 복사했습니다.",
+    "copyManually": "코드를 선택해서 복사하세요.",
+    "go": "준비하세요…",
+    "thinking": "상대가 생각하는 중…",
+    "yourTurn": "당신 차례입니다.",
+    "moves": "내가 둔 수: {n}",
+    "success": "목표 달성!",
+    "engineError": "엔진을 사용할 수 없습니다: {error}",
+    "fail": {
+      "lost": "이번엔 졌습니다. 다시 도전하세요!",
+      "drawn": "무승부였습니다: 목표는 승리였습니다.",
+      "too_slow": "너무 느렸습니다. 목표에는 수 제한이 있었습니다.",
+      "timeout": "시간이 다 되었습니다."
+    },
+    "goal": {
+      "win": "상대를 체크메이트하세요.",
+      "winWithin": "{n}수 이내에 체크메이트하세요.",
+      "survive": "{n}수 동안 지지 마세요.",
+      "kindWin": "승리",
+      "kindWinWithin": "N수 이내 승리",
+      "kindSurvive": "N수 버티기"
+    },
+    "editor": {
+      "title": "시나리오",
+      "board": "局面 편집기",
+      "palette": "기물",
+      "erase": "지우기",
+      "valid": "유효한 局面입니다.",
+      "badFen": "FEN을 읽을 수 없습니다.",
+      "toMove": "둘 차례",
+      "whiteToMove": "백 차례",
+      "blackToMove": "흑 차례",
+      "fullStrength": "최대 강도",
+      "clock": "내 시계",
+      "noClock": "시계 없음",
+      "minutes": "{n}분",
+      "test": "테스트 플레이",
+      "save": "저장",
+      "share": "코드 공유",
+      "start": "초기 局面",
+      "kingsOnly": "킹만"
+    }
+  },
+  "campaign": {
+    "title": "캠페인",
+    "intro": "짧은 챕터로 이어진 과정입니다. 하나를 끝내면 다음 챕터가 열립니다.",
+    "chapterCount": "{total}개 챕터 중 {done}개",
+    "locked": "잠김: 이전 챕터를 먼저 끝내세요.",
+    "start": "챕터 시작",
+    "next": "다음 챕터",
+    "back": "모든 캠페인",
+    "chapter": "챕터 {n}",
+    "goalHeader": "당신의 과제",
+    "lesson": "기억할 점",
+    "allDone": "캠페인 완료!",
+    "attempts": "{n}회 시도"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "엔드게임 핵심",
+      "summary": "이긴 엔드게임을 실제 승리로 바꾸는 기술을 배우세요.",
+      "chapters": {
+        "queen": {
+          "title": "킹과 퀸",
+          "task": "퀸으로 메이트하기",
+          "intro": "퀸으로 상대 킹의 길을 차단한 뒤 자신의 킹을 가까이 데려가세요. 스테일메이트를 조심하세요. 메이트가 아니라면 상대 킹이 둘 수 있는 수가 없게 만들면 안 됩니다.",
+          "done": "퀸과 킹 메이트: 제한하고, 접근하고, 메이트하세요. 그리고 항상 스테일메이트부터 확인하세요."
+        },
+        "rook": {
+          "title": "킹과 룩",
+          "task": "룩으로 메이트하기",
+          "intro": "랭크를 따라 상대 킹의 길을 차단한 뒤, 자신의 킹으로 한 걸음씩 밀어붙이세요. 룩은 가장자리에서 마지막 체크를 겁니다.",
+          "done": "룩과 킹 메이트: 상자를 한 단계씩 좁혀 가세요. 룩은 킹이 공격할 수 있는 곳에 두면 안 됩니다."
+        },
+        "bishops": {
+          "title": "비숍 두 개",
+          "task": "비숍 두 개로 메이트하기",
+          "intro": "비숍 두 개는 이웃한 대각선을 장악해 킹을 코너로 몰아냅니다. 나란히 붙여 두고 킹도 가까이 데려와 도우세요.",
+          "done": "비숍 두 개로 메이트를 강제할 수 있지만, 올바른 코너에서만 가능합니다. 인내심을 가지세요."
+        },
+        "lucena": {
+          "title": "루세나 포지션",
+          "task": "다리 놓기",
+          "intro": "폰은 7랭크에 있고 당신의 킹은 그 앞에 있습니다. 룩으로 4랭크에 다리를 놓아 킹을 폰의 진로에서 빼내세요.",
+          "done": "루세나: 룩을 4랭크로 옮긴 다음, 킹을 체크로부터 보호하세요."
+        },
+        "pawn": {
+          "title": "퀸 대 폰",
+          "task": "폰 막기",
+          "intro": "승급 직전의 폰은 위험하지만, 퀸은 체크를 이용해 상대 킹을 자기 폰 앞으로 끌어올 수 있습니다. 그러면 당신의 킹이 따라붙습니다.",
+          "done": "킹을 불편한 칸으로 몰아넣는 체크는 템포를 얻게 해 줍니다."
+        }
+      }
+    },
+    "tactics": {
+      "title": "전술 패턴",
+      "summary": "고전적인 메이트 패턴을 알아보고 대국을 끝내세요.",
+      "chapters": {
+        "backrank": {
+          "title": "백랭크 메이트",
+          "task": "메이트 찾기",
+          "intro": "자기 폰에 갇힌 킹은 도망칠 칸이 없습니다. 룩이나 퀸이 백랭크에 내려앉으면 메이트입니다.",
+          "done": "백랭크 메이트: 상대 킹에게 루프트(숨구멍)가 없을 때마다 노려 보세요."
+        },
+        "scholar": {
+          "title": "약한 f7 칸",
+          "task": "f7 공격하기",
+          "intro": "대국 초반에 f7은 킹만이 지키고 있습니다. 퀸과 비숍이 겨냥하면 대국이 금방 끝날 수 있습니다.",
+          "done": "f7(또는 f2)을 킹 혼자만 지키는 상태로 두지 마세요."
+        },
+        "smothered": {
+          "title": "스머더드 메이트",
+          "task": "희생으로 질식시키기",
+          "intro": "킹이 자기 기물들에 둘러싸여 있습니다. 나이트 체크면 충분하지만, 그 전에 퀸을 희생해 룩을 g8로 끌어와야 합니다.",
+          "done": "스머더드 메이트: 킹 자신의 기물들이 덫을 만듭니다."
+        },
+        "sacrifice": {
+          "title": "킹 공격",
+          "task": "돌파하기",
+          "intro": "기물들이 킹을 겨누고 있다면, 局面을 여는 희생이 강제로 이기는 경우가 많습니다. 공격 기물과 수비 기물의 수를 세어 보세요.",
+          "done": "킹 근처의 기물이 다른 곳의 물질적 이득을 이깁니다. 강제 수부터 계산하세요."
+        }
+      }
+    },
+    "defence": {
+      "title": "수비와 마무리",
+      "summary": "어려운 局面은 버텨 내고, 쉬운 局面은 확실히 마무리하세요.",
+      "chapters": {
+        "pawns": {
+          "title": "요새 지키기",
+          "task": "폰을 안전하게 지키기",
+          "intro": "이 폰 엔딩은 균형 상태입니다. 킹을 활동적으로 유지하고, 약점을 만들지 말고, 서두르지 마세요.",
+          "done": "균형 잡힌 엔딩에서는 킹을 활동적으로 유지하는 것이 대체로 가장 안전한 계획입니다."
+        },
+        "opposition": {
+          "title": "오포지션 다툼",
+          "task": "오포지션으로 비기기",
+          "intro": "당신은 폰 앞에 킹이 있는 수비측입니다. 오포지션을 유지하며 폰 앞에 머무세요. 공격측은 진전할 수 없습니다.",
+          "done": "오포지션이 폰 엔딩을 결정합니다. 둘 차례가 아닌 쪽이 이깁니다."
+        },
+        "philidor": {
+          "title": "필리도르 방어",
+          "task": "룩 엔딩 버티기",
+          "intro": "폰이 전진할 때까지 룩을 6랭크에 두었다가, 그다음 뒤에서 체크를 거는 방식으로 전환하세요.",
+          "done": "필리도르: 룩은 6랭크에, 폰이 움직이면 뒤에서 체크를 거세요."
+        },
+        "convert": {
+          "title": "우세 마무리하기",
+          "task": "추가된 퀸 활용하기",
+          "intro": "퀸 하나만큼 앞서 있습니다. 전개하고, 캐슬링하고, 기물을 교환하세요. 값싼 함정에 걸려들지 마세요.",
+          "done": "앞서 있을 때는 단순화하고 모든 기물을 보호하세요."
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "로컬 토너먼트",
+    "intro": "점점 강해지고 스타일이 다양한 컴퓨터 상대들과 겨루는 연승전입니다. 상대마다 한 판씩, 색은 번갈아 가며, 오프라인으로 진행됩니다. 결과가 저장되므로 나중에 이어서 할 수 있습니다.",
+    "defaultName": "내 토너먼트",
+    "opponents": "상대 수",
+    "eloStart": "첫 상대의 Elo",
+    "eloStep": "상대별 Elo 증가량",
+    "firstColor": "1라운드의 내 색",
+    "engineRange": "이 엔진은 Elo {lo}에서 {hi} 사이로 둡니다. 범위를 벗어난 값은 조정됩니다.",
+    "create": "토너먼트 만들기",
+    "none": "토너먼트가 아직 없습니다.",
+    "progress": "{total}판 중 {done}판",
+    "finished": "종료",
+    "resume": "이어하기",
+    "view": "보기",
+    "delete": "토너먼트 삭제",
+    "all": "모든 토너먼트",
+    "record": "{w}승 · {d}무 · {l}패",
+    "performance": "퍼포먼스 레이팅: {elo}",
+    "complete": "토너먼트 완료!",
+    "playRound": "{n}라운드 시작",
+    "starting": "엔진을 시작하는 중…",
+    "resign": "기권",
+    "leave": "나가기(대국은 기록되지 않음)",
+    "continue": "계속",
+    "roundTitle": "{total}라운드 중 {n}라운드",
+    "youWhite": "당신은 백입니다.",
+    "youBlack": "당신은 흑입니다.",
+    "eloClamped": "상대가 Elo {elo}(으)로 조정되었습니다(엔진의 한계).",
+    "result": {
+      "win": "승리했습니다!",
+      "draw": "무승부.",
+      "loss": "패배했습니다."
+    },
+    "why": {
+      "checkmate": "체크메이트",
+      "stalemate": "스테일메이트",
+      "insufficient_material": "기물 부족",
+      "threefold_repetition": "3회 동형 반복",
+      "fifty_move_rule": "50수 규칙"
+    },
+    "col": {
+      "opponent": "상대",
+      "style": "스타일",
+      "color": "색",
+      "result": "결과"
+    }
+  },
+  "spectate": {
+    "title": "엔진 대 엔진",
+    "watch": "엔진 대국 보기",
+    "speed": "속도",
+    "slow": "느림",
+    "normal": "보통",
+    "fast": "빠름",
+    "pause": "일시정지",
+    "resume": "재개",
+    "restart": "다시 시작",
+    "result": {
+      "white": "체크메이트: 백 승리.",
+      "black": "체크메이트: 흑 승리.",
+      "draw": "무승부."
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "최신 테마",
+      "bots": "최신 봇 팩",
+      "botsText": "봇 팩이 곧 출시됩니다.",
+      "themeText": "봇 팩이 곧 출시됩니다.",
+      "open": "Ko-fi에서 보기"
+    }
+  },
+  "bots": {
+    "subtitle": "봇 팩(.ccbot)의 상대: 각각 고유한 얼굴, 레벨, 스타일을 가집니다.",
+    "empty": "봇 팩이 없습니다. .ccbot 파일을 가져오세요.",
+    "import": "봇 팩 가져오기",
+    "copyAi": "AI용 형식 복사",
+    "copied": "형식을 복사했습니다. AI에게 붙여넣어 봇을 설정하세요.",
+    "aiHint": "맞춤 봇? 형식을 복사해 AI에게 주고 원하는 기사를 설명한 뒤 결과를 .ccbot 팩으로 저장하세요.",
+    "remove": "삭제",
+    "removeConfirm": "“{name}”을(를) 삭제할까요?",
+    "imported": "{name} 가져옴: 봇 {n}개.",
+    "importFailed": "봇 팩을 가져오지 못했습니다"
+  }
+}

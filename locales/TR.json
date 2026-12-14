@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "Türkçe"
+  },
+  "app": {
+    "startFailed": "CaissoraChess başlatılamadı: {error}",
+    "viewFailed": "Bu bölüm yüklenemedi: {error}",
+    "dbRecovered": "Veri dosyan bozulmuştu. {name} adıyla kenara alındı ve yenisi oluşturuldu.",
+    "dbTemporary": "Caissora {name} konumuna yazamıyor. Bu oturumdaki değişiklikler kaydedilmeyecek.",
+    "dataNoticeTitle": "Verilerin",
+    "gotIt": "Anladım"
+  },
+  "nav": {
+    "label": "Ana gezinme",
+    "play": "Oyna",
+    "training": "Antrenman",
+    "academy": "Akademi",
+    "themes": "Temalar",
+    "settings": "Ayarlar",
+    "archive": "Arşiv",
+    "bots": "Botlar"
+  },
+  "common": {
+    "retry": "Tekrar dene",
+    "cancel": "İptal"
+  },
+  "board": {
+    "flip": "Tahtayı çevir",
+    "view": {
+      "label": "Kamera",
+      "reset": "Sıfırla",
+      "top": "Yukarıdan",
+      "low": "Alçak",
+      "hint": "Döndürmek ve eğmek için çerçeveyi veya arka planı sürükle · yakınlaştırmak için tekerlek veya çimdik · sıfırlamak için arka plana çift tıkla",
+      "expand": "Genişlet",
+      "collapse": "Kapat"
+    }
+  },
+  "piece": {
+    "queen": "Vezir",
+    "rook": "Kale",
+    "bishop": "Fil",
+    "knight": "At",
+    "pawn": "Piyon"
+  },
+  "replay": {
+    "start": "Başlangıç",
+    "first": "İlk hamle",
+    "prev": "Önceki hamle",
+    "next": "Sonraki hamle",
+    "last": "Son hamle"
+  },
+  "play": {
+    "tab": {
+      "game": "Oyun",
+      "archive": "Oyunlarım",
+      "tournaments": "Turnuvalar"
+    },
+    "moves": "Hamleler",
+    "vsEngine": "Stockfish ile oyna",
+    "engine": "Motor",
+    "you": "Sen",
+    "newGame": "Yeni oyun",
+    "start": "Oyunu başlat",
+    "resign": "Terk et",
+    "offerDraw": "Beraberlik öner",
+    "undo": "Hamleyi geri al",
+    "engineStarting": "Motor başlatılıyor…",
+    "pressNew": "Başlamak için “Yeni oyun”a basın.",
+    "strength": "Motor gücü",
+    "strengthElo": "Elo {elo} ile sınırlı",
+    "fullStrength": "Tam güç",
+    "eloNote": "Motorun bildirdiği aralık {min}–{max}. Bu, motorun bir ayarıdır; resmî bir derece değildir.",
+    "noEloSupport": "Bu motor sürümü gücünün sınırlandırılmasını desteklemiyor.",
+    "color": "Rengin",
+    "white": "Beyaz",
+    "black": "Siyah",
+    "random": "Rastgele",
+    "timeControl": "Süre kontrolü",
+    "minutes": "Dakika",
+    "increment": "Ek süre (sn)",
+    "tc": {
+      "bullet": "Bullet",
+      "blitz": "Blitz",
+      "rapid": "Rapid",
+      "classical": "Klasik",
+      "unlimited": "Süresiz",
+      "custom": "Özel"
+    },
+    "promoteTitle": "Terfi et",
+    "draw": "Beraberlik",
+    "youWon": "Kazandın",
+    "youLost": "Kaybettin",
+    "result": {
+      "checkmate": "şah mat",
+      "stalemate": "pat",
+      "insufficient": "yetersiz materyal",
+      "fifty": "elli hamle kuralı",
+      "threefold": "üç kez tekrar",
+      "resigned": "terk",
+      "timeout": "süre aşımı",
+      "agreed": "anlaşmalı beraberlik"
+    },
+    "drawDeclined": "Motor beraberliği reddetti.",
+    "saveFailed": "Oyun kaydedilemedi: {error}",
+    "adaptive": "Gücü sonuçlarıma göre uyarla",
+    "adaptiveNote": "Son oyunlarına göre önerilen: Elo {elo}",
+    "personality": {
+      "label": "Rakip kişiliği",
+      "hint": "Motor yalnızca az kayıp getiren hamleler arasından seçer; kişilik, karakterine uyan hamleyi belirler.",
+      "neutral": "Nötr (en iyi hamle)",
+      "random": "Her oyunda rastgele",
+      "aggressive": "Saldırgan",
+      "defensive": "Savunmacı",
+      "positional": "Pozisyonel",
+      "tactical": "Taktiksel",
+      "unpredictable": "Tahmin edilemez"
+    },
+    "reviewGame": "Oyunu incele",
+    "weakNote": "1320'nin altında motor bilerek acemi gibi oynar (rastgele hatalar). Bu seviyeler bir tahmindir, ölçülmüş bir reyting değildir.",
+    "bot": {
+      "label": "Rakip bot",
+      "none": "Standart motor"
+    },
+    "level": {
+      "title": "Ne kadar güçlüsün?",
+      "intro": "Bir başlangıç seviyesi seç. Oyun ayarlarından istediğin zaman değiştirebilirsin. Zaten bir Elo puanın varsa aşağıya yaz.",
+      "beginner": "Başlangıç",
+      "casual": "Ara sıra oynayan",
+      "club": "Kulüp oyuncusu",
+      "strong": "Güçlü oyuncu",
+      "custom": "Zaten bir Elo puanım var",
+      "customHint": "{min} ile {max} arasında",
+      "skip": "Atla",
+      "useCustom": "Elo puanımı kullan"
+    }
+  },
+  "archive": {
+    "mine": "Oyunlarım",
+    "empty": "Henüz kayıtlı oyun yok. Oyna bölümünde bir oyunu bitirin, burada görünecek.",
+    "pick": "Tekrar izlemek için bir oyun seçin.",
+    "win": "Galibiyet",
+    "loss": "Mağlubiyet",
+    "unfinished": "Bitmemiş",
+    "subtitle": "Ünlü oyunlar ve turnuva yayınları; tekrar izleme, motor analizi ve “ya şöyle olsaydı” ile.",
+    "tab": {
+      "historical": "Tarihî oyunlar",
+      "mine": "Oyunlarım",
+      "dna": "Satranç DNA'sı"
+    },
+    "back": "Listeye dön",
+    "matches": "{n} oyun",
+    "noMatch": "Bu filtrelere uyan oyun yok.",
+    "searchPlaceholder": "Oyuncu veya etkinlik",
+    "yearMin": "Başlangıç yılı",
+    "yearMax": "Bitiş yılı",
+    "minElo": "En düşük Elo (iki oyuncudan biri)",
+    "result": "Sonuç",
+    "anyResult": "Herhangi bir sonuç",
+    "source": "Kaynak",
+    "allSources": "Tüm kaynaklar",
+    "licence": "Lisans",
+    "round": "Tur",
+    "original": "Lichess'teki özgün oyun",
+    "sources": "Oyun koleksiyonları",
+    "aboutTitle": "Bu nedir?",
+    "about": "Ustaların ve büyük turnuvaların gerçek oyunları. Bir oyuna tıklayarak hamle hamle izleyebilir, motora analiz ettirebilir veya herhangi bir pozisyondan “ya şöyle olsaydı” deneyebilirsiniz.",
+    "aboutMore": "Yalnızca birkaç ünlü oyun dahildir. Binlercesini eklemek için soldaki “Daha fazla oyun ekle” seçeneğini kullanın (her seferinde bir aylık turnuva oyunları indirir).",
+    "whiteWins": "Beyaz kazandı",
+    "blackWins": "Siyah kazandı",
+    "drawn": "Beraberlik",
+    "unknownResult": "Bitmemiş",
+    "moves": "hamle",
+    "broadcasts": "Lichess turnuva yayınları",
+    "gamesCount": "{n} oyun",
+    "manage": "Yüklü {n} dosyayı göster",
+    "addMore": "Daha fazla oyun ekle",
+    "broadcastText": "Lichess Yayınları'ndan turnuva oyunları (CC BY-SA 4.0): ayda bir dosya, 1–30 MB. Oyunlar hamle hamle denetlenir ve özgün dosya değiştirilmeden saklanır.",
+    "month": "Ay",
+    "download": "İndir",
+    "imported": "{month}: {games} oyun içe aktarıldı ({skipped} oyun geçersiz veya standart satranç olmadığı için atlandı)."
+  },
+  "training": {
+    "subtitle": "Açılışları çalış, bulmacaları çöz, her şey bu cihazda çalışır.",
+    "openings": "Açılış Gezgini",
+    "puzzles": "Bulmacalar",
+    "memory": "Açılış Belleği",
+    "help": {
+      "openings": "Binlerce adlandırılmış açılışa göz atın, hamleleri tahtada izleyin ve kendiniz çalışın.",
+      "memory": "Kaydettiğiniz açılışların aralıklı tekrarı: uygulama, unutmanıza çok az kala size tekrar sorar.",
+      "puzzles": "Gerçek oyunlardan taktik bulmacaları; tema ve zorluğa göre filtrelenir."
+    }
+  },
+  "openings": {
+    "preparing": "Açılış veritabanı hazırlanıyor…",
+    "downloading": "Açılışlar indiriliyor… {kb} KB",
+    "failed": "Açılış veritabanı hazırlanamadı: {error}",
+    "searchPlaceholder": "Ada veya ECO koduna göre ara",
+    "savedOnly": "Yalnızca kayıtlılar",
+    "noResults": "Aramanıza uyan açılış yok.",
+    "noSaved": "Kayıtlı açılışınız yok.",
+    "pick": "Hamle dizisini görmek için bir açılış seçin.",
+    "save": "Kitaplığa kaydet",
+    "remove": "Kitaplıktan kaldır",
+    "practice": {
+      "title": "Bu açılışı çalış",
+      "guided": "Rehberli Çalışma",
+      "recall": "Hatırlama Çalışması",
+      "go": "Hamle sende.",
+      "hint": "İpucu göster",
+      "correct": "Doğru: bu kitap hamlesi.",
+      "illegal": "Bu hamle yasal değil.",
+      "deviation": "Yasal, ancak bu dizinin parçası değil. Dizi {move} ile devam ediyor.",
+      "complete": "Dizi tamamlandı.",
+      "doneTitle": "Açılış tamamlandı!",
+      "doneText": "{name} dizisinin tamamını hatasız oynadınız.",
+      "again": "Tekrar çalış",
+      "notBook": "Kitap hamlesi değil"
+    }
+  },
+  "academy": {
+    "subtitle": "{total} dersin {done} tanesi tamamlandı.",
+    "completed": "Tamamlandı",
+    "steps": "{n} adım",
+    "back": "Dersler",
+    "next": "İleri",
+    "finish": "Dersi bitir",
+    "correct": "Doğru!",
+    "tryAgain": "Pek değil: tekrar dene.",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "Şah mat temelleri",
+        "summary": "Kale ve vezirle mat et.",
+        "s1": "Şah mat oyunu bitirir: şah tehdit altındadır ve kaçacak, araya girecek veya tehdit eden taşı alacak hiçbir yolu yoktur.",
+        "s2": "Bu bir arka sıra matıdır. Kale birinci sırada şah çeker ve siyah şah kendi piyonlarının arkasında sıkışır.",
+        "s3": "Sıra sende: siyah şah kendi piyonlarınca kuşatılmış. Tek hamlede şah matı bul.",
+        "s4": "Şah ve vezir birlikte çalışır. Şahı, vezirini alamayacağı şekilde şaha çeken hamleyi bul."
+      },
+      "forks": {
+        "title": "Çatallar",
+        "summary": "At ile aynı anda iki taşa saldır.",
+        "s1": "Çatal, rakibin iki veya daha fazla taşına aynı anda saldıran tek bir hamledir. Atlar zıpladıkları için bunda çok başarılıdır.",
+        "s2": "f7'deki at hem şaha şah çeker hem de vezire saldırır. Siyah şahını kurtarmak zorundadır, ardından Beyaz veziri alır.",
+        "s3": "Hem şaha hem de vezire saldıran at hamlesini bul."
+      },
+      "opening-principles": {
+        "title": "Açılış ilkeleri",
+        "summary": "Merkezi kontrol et ve taşlarını geliştir.",
+        "s1": "Açılışta merkez için mücadele et, atlarını ve fillerini geliştir, şahını güvene al.",
+        "s2": "Merkez için mücadele eden veya bir taşı geliştiren iyi bir ilk hamle yap.",
+        "s3": "Siyah merkezde alan kazandı. Bir atı merkeze doğru geliştir.",
+        "s4": "Aferin. Unutma: merkez, gelişim, şah güvenliği."
+      },
+      "pawns": {
+        "title": "Pawns",
+        "summary": "How pawns move, capture and promote.",
+        "s1": "Pawns move straight ahead one square, or two from their starting square. They capture one square diagonally forward. A pawn that reaches the last rank becomes a queen (or another piece).",
+        "s2": "Capture the black pawn with your pawn. Pawns capture diagonally.",
+        "s3": "Push the pawn to the last rank to promote it to a queen."
+      },
+      "rook-bishop": {
+        "title": "Rook and bishop",
+        "summary": "Straight lines and diagonals.",
+        "s1": "The rook moves in straight lines along ranks and files. The bishop moves along diagonals and always stays on the same colour of square. Neither can jump over pieces.",
+        "s2": "The black pawn is undefended. Capture it with the rook.",
+        "s3": "Capture the knight with your bishop along the diagonal."
+      },
+      "knight": {
+        "title": "The knight",
+        "summary": "The only piece that jumps.",
+        "s1": "The knight moves in an L shape: two squares in one direction and one to the side. It is the only piece that can jump over others.",
+        "s2": "Capture the pawn with your knight, and notice that it also gives check."
+      },
+      "queen": {
+        "title": "The queen",
+        "summary": "Rook and bishop in one.",
+        "s1": "The queen is the strongest piece. She moves like a rook and a bishop together: any number of squares in a straight line or along a diagonal.",
+        "s2": "Take the pawn on c3 with your queen, moving along the diagonal."
+      },
+      "castling": {
+        "title": "Castling",
+        "summary": "Safety for the king, activity for the rook.",
+        "s1": "Castling moves the king two squares toward a rook, and the rook jumps to the other side of the king. You can only castle if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "s2": "Castle kingside: move the king two squares toward the h1 rook."
+      },
+      "en-passant": {
+        "title": "En passant",
+        "summary": "The special pawn capture.",
+        "s1": "If a pawn moves two squares and lands next to an enemy pawn, that pawn may capture it as if it had moved only one square. You must do it right away or the chance is lost.",
+        "s2": "Black just played d7-d5. Capture the pawn en passant."
+      },
+      "hanging": {
+        "title": "Free pieces",
+        "summary": "Look for pieces nobody defends.",
+        "s1": "Before every move ask: what is attacked, and what is undefended? A piece that is attacked and not defended is free to take.",
+        "s2": "Black left the queen undefended. Take it."
+      },
+      "pins": {
+        "title": "Pins",
+        "summary": "A piece that cannot move.",
+        "s1": "A pin attacks a piece that has something more valuable behind it. If the piece behind is the king, the pinned piece cannot legally move at all.",
+        "s2": "Pin the knight to the black king with your bishop."
+      },
+      "discovered": {
+        "title": "Discovered attacks",
+        "summary": "Move one piece, attack with another.",
+        "s1": "A discovered attack happens when you move a piece out of the way and reveal an attack from the piece behind it. If the revealed attack is a check, the moving piece gets a free hand.",
+        "s2": "Capture the queen with the knight. The rook then gives check on the e-file."
+      },
+      "mate-in-one": {
+        "title": "Mate in one",
+        "summary": "Two rooks and the ladder.",
+        "s1": "Two rooks can drive a king to the edge. One rook cuts off a rank, the other delivers the check on the next one.",
+        "s2": "Find the checkmate in one move."
+      },
+      "stalemate": {
+        "title": "Stalemate",
+        "summary": "The draw you must avoid.",
+        "s1": "If the player to move has no legal move and is not in check, the game is a draw by stalemate. When you are winning, always make sure your opponent still has a move, unless you give checkmate.",
+        "s2": "Find the checkmate, and be careful: most queen moves here are stalemate."
+      },
+      "skewer": {
+        "title": "Skewer",
+        "summary": "Attack a valuable piece and win what hides behind it.",
+        "s1": "A skewer is a pin in reverse: you attack a valuable piece in a line, it has to move, and you capture the piece behind it. Rooks, bishops and queens skewer along lines.",
+        "s3": "Check the king along the file so the queen behind it falls."
+      },
+      "double-attack": {
+        "title": "Double attack",
+        "summary": "One move, two threats: the opponent can only answer one.",
+        "s1": "A double attack makes two threats at once. The queen is the classic piece for it because it attacks in every direction. Look for moves that check the king and attack another piece at the same time.",
+        "s2": "Check the king and attack the rook at the same time."
+      },
+      "back-rank": {
+        "title": "Back-rank mate",
+        "summary": "A king trapped behind its own pawns is easy prey for a rook.",
+        "s1": "If a king has no escape squares because its own pawns block the second rank, a rook or queen check on the first rank can be checkmate. Make a flight square (a luft) in your own games.",
+        "s2": "Deliver checkmate on the back rank.",
+        "s3": "Capture the rook with check. Is it checkmate?"
+      },
+      "smothered-mate": {
+        "title": "Smothered mate",
+        "summary": "A knight checkmates a king surrounded by its own pieces.",
+        "s1": "The knight is the only piece that jumps. When the king is boxed in by its own pieces, a knight check can be mate. This is called a smothered mate.",
+        "s2": "Find the smothered mate with the knight."
+      },
+      "ladder-mate": {
+        "title": "Two-rook mate",
+        "summary": "Two rooks push the king to the edge one rank at a time.",
+        "s1": "With two rooks you can checkmate by the ladder method: one rook cuts off a rank, the other gives check, and you climb up the board. Never put a rook where the king can take it.",
+        "s2": "Checkmate in one with the second rook.",
+        "s3": "Cut off the king by moving a rook to the next rank safely."
+      },
+      "queen-mate": {
+        "title": "King and queen mate",
+        "summary": "Win with a queen by shrinking the king's space.",
+        "s1": "With king and queen against a lone king, bring your own king close. A queen a knight's move away from the enemy king restricts it without risk of stalemate. Always check that the enemy has a legal move before you play.",
+        "s2": "Checkmate in one.",
+        "s3": "Do not stalemate. Which queen move restricts the king and keeps it moving?"
+      },
+      "opposition": {
+        "title": "Opposition",
+        "summary": "Kings face each other: the player who must move gives way.",
+        "s1": "Kings can never touch. When they face each other with one square between them, the player who has to move must step aside. This is the opposition, and it decides most king and pawn endings.",
+        "s2": "Bring the king beside the pawn so it can advance safely."
+      },
+      "square-rule": {
+        "title": "The rule of the square",
+        "summary": "Can the king catch the passed pawn? Draw a square.",
+        "s1": "To know whether a king can catch a passed pawn, imagine a square from the pawn to its promotion rank. If the king can step into that square, it catches the pawn. If not, the pawn promotes.",
+        "s2": "Black's king is outside the square. Push the pawn."
+      },
+      "pin-win": {
+        "title": "Winning a pinned piece",
+        "summary": "Attack a pinned piece again and again.",
+        "s1": "A pinned piece cannot move without exposing something more valuable. Add attackers to it and win it. The pawn is a great attacker because it is cheap.",
+        "s2": "The knight is pinned to its king. Attack it with a pawn."
+      },
+      "center-control": {
+        "title": "Control the center",
+        "summary": "Pawns and pieces in the center see more of the board.",
+        "s1": "The four central squares (d4, e4, d5, e5) give your pieces the most freedom. Begin with a central pawn move.",
+        "s2": "Play a good first move."
+      },
+      "develop": {
+        "title": "Develop your pieces",
+        "summary": "Bring pieces out before you attack.",
+        "s1": "Every move in the opening should add a piece to the game. Knights before bishops, and avoid moving the same piece twice or sending the queen out early.",
+        "s2": "Develop a piece."
+      },
+      "scholars-mate": {
+        "title": "Scholar's mate",
+        "summary": "The fastest trap, and how to avoid it.",
+        "s1": "The queen and bishop attack f7 (or f2) together. Against beginners it works. If you defend correctly it just loses time for the attacker. Defend f7 early.",
+        "s2": "Finish the Scholar's mate.",
+        "s3": "You are Black. Stop the threat on f7."
+      },
+      "fools-mate": {
+        "title": "Fool's mate",
+        "summary": "The shortest game in chess, and a lesson about the king's diagonal.",
+        "s1": "After 1.f3 e5 2.g4 the black queen finds checkmate on h4. Opening the diagonal to your own king is dangerous. Keep an eye on your king's diagonals.",
+        "s2": "Black to move: checkmate."
+      },
+      "safe-move": {
+        "title": "Check before you move",
+        "summary": "Checks, captures, threats: the habit that avoids blunders.",
+        "s1": "Before every move ask three things. What does my opponent threaten? Is my piece safe on the square I am moving to? Can I capture something for free? Most beginner losses are one unprotected piece.",
+        "s2": "The queen is unprotected. Capture it."
+      },
+      "piece-values": {
+        "title": "Piece values",
+        "summary": "Pawn 1, knight 3, bishop 3, rook 5, queen 9.",
+        "s1": "Use points to judge trades: pawn 1, knight 3, bishop 3, rook 5, queen 9. A rook for a knight and a pawn is a loss. Trade when you are ahead and avoid it when you are behind. Two bishops together are worth a bit more.",
+        "s2": "Capture the rook with your bishop. A bishop (3) for a rook (5) wins material."
+      },
+      "pawn-structure": {
+        "title": "Pawn structure",
+        "summary": "Doubled, isolated and passed pawns.",
+        "s1": "Pawns cannot move backwards, so their structure is a long-term fact. Doubled pawns (two on a file) and isolated pawns (no friendly pawn on adjacent files) are weak. A passed pawn (no enemy pawn in front or beside it) is a strength: push it.",
+        "s2": "The pawn is passed. Push it."
+      },
+      "draws": {
+        "title": "Ways a game can be drawn",
+        "summary": "Stalemate, repetition, fifty moves and dead positions.",
+        "s1": "A game is drawn by agreement, by stalemate (no legal move and not in check), by threefold repetition, by the fifty-move rule (fifty moves without a capture or pawn move), or when neither side can possibly win, like king against king. Learn to use these when you are worse.",
+        "s2": "This is stalemate: Black is not in check but has no legal move. It is a draw."
+      },
+      "discovered-check": {
+        "title": "Discovered check",
+        "summary": "Move one piece, and another one gives check.",
+        "s1": "In a discovered check you move a piece out of the way of a rook, bishop or queen behind it. The moving piece can attack something at the same time, so the opponent cannot answer both.",
+        "s2": "Move the knight with a discovered check that also wins the queen."
+      },
+      "mate-in-two": {
+        "title": "Mate in two",
+        "summary": "Plan two moves ahead: check, then finish.",
+        "s1": "A mate in two means you move, the opponent replies and then you checkmate, whatever they do. Look first at forcing moves: checks that leave few answers.",
+        "s2": "White mates in two. Find the first move, a check that leaves the king one escape."
+      }
+    },
+    "tab": {
+      "lessons": "Dersler",
+      "scenarios": "Senaryolar",
+      "campaigns": "Kampanyalar"
+    },
+    "yourMove": "Sıra sende, {side} oynuyorsun. Bir taşa, sonra gideceği kareye dokun.",
+    "hint": "İpucu göster"
+  },
+  "themes": {
+    "subtitle": "Tahtalar ve taşlar bağımsızdır: istediğiniz tahtayı istediğiniz taş setiyle birleştirin. Temalar, içe aktarabileceğiniz sade dosyalardır.",
+    "tab": {
+      "gallery": "Galeri",
+      "create": "Oluştur"
+    },
+    "import": "Tema içe aktar",
+    "dropHint": "veya bir .cctheme dosyasını bu sayfanın herhangi bir yerine bırakın",
+    "installed": "“{name}” teması yüklendi",
+    "importFailed": "Bu tema yüklenemiyor",
+    "nowUsing": "Şu an kullanımda",
+    "nowBoard": "Tahta",
+    "nowPieces": "Taşlar",
+    "demo": "Animasyon demosunu oynat",
+    "demoHint": "Hamleler, alımlar ve efektler seçili temayı izler.",
+    "hoverHint": "Animasyonlarını görmek için bir kartın üzerine gelin.",
+    "filter": {
+      "all": "Tümü",
+      "complete": "Tahta + taşlar",
+      "boards": "Tahtalar",
+      "pieces": "Taşlar",
+      "imported": "İçe aktarılanlar"
+    },
+    "use": "Bu temayı kullan",
+    "useBoard": "Tahta olarak kullan",
+    "usePieces": "Taş olarak kullan",
+    "inUse": "Kullanımda",
+    "boardInUse": "Tahta kullanımda",
+    "piecesInUse": "Taşlar kullanımda",
+    "remove": "Kaldır",
+    "removeTitle": "Tema kaldırılsın mı?",
+    "removeBody": "“{name}” bu cihazdan silinecek. Oyunlarınız etkilenmez.",
+    "removed": "Tema kaldırıldı",
+    "by": "yazan: {author}",
+    "license": "Lisans: {license}",
+    "empty": "Bu filtreye uyan tema yok.",
+    "badge": {
+      "board": "Tahta",
+      "pieces": "Taşlar",
+      "tilt": "3B görünüm",
+      "animated": "Animasyonlu",
+      "hd": "HD dokular",
+      "imported": "İçe aktarıldı"
+    },
+    "studio": {
+      "warnTitle": "Bilerek basit bir araç",
+      "warnBody": "Bu stüdyo; renklerden, geçişlerden, kendi dokularınızdan ve yerleşik efektlerden tahta temaları oluşturur. Tema yapmanın en iyi yolu değildir; 3B taş modelleri, animasyonlu veya render edilmiş taşlar yapamaz: bunlar için theme.json'u düzenleyecek bir metin düzenleyici ve Blender gibi sanat araçları gerekir. Başlamak ve biçimi öğrenmek için kullanın.",
+      "previewNote": "Önizleme mevcut taşlarınızı kullanır.",
+      "identity": "Kimlik",
+      "name": "Ad",
+      "id": "Tema kimliği",
+      "author": "Yazar",
+      "license": "Lisans",
+      "description": "Açıklama",
+      "squares": "Kareler",
+      "light": "Açık kareler",
+      "dark": "Koyu kareler",
+      "lightTex": "Açık doku",
+      "darkTex": "Koyu doku",
+      "chooseImage": "Görsel seç",
+      "clearImage": "Görseli kaldır",
+      "gloss": "Parlaklık",
+      "bevel": "Pah",
+      "grid": "Parlayan ızgara çizgileri",
+      "gridColor": "Izgara rengi",
+      "frame": "Çerçeve",
+      "frameWidth": "Çerçeve genişliği",
+      "frameColor": "Çerçeve rengi",
+      "frameTex": "Çerçeve dokusu",
+      "glow": "Parlayan çerçeve",
+      "glowColor": "Parlama rengi",
+      "scene": "Sahne",
+      "bg1": "Arka plan merkezi",
+      "bg2": "Arka plan kenarı",
+      "tilt": "3B eğim",
+      "highlights": "Vurgular",
+      "hlStyle": "Stil",
+      "hlFill": "Dolgu",
+      "hlRing": "Halka",
+      "hlGlow": "Parlama",
+      "hlLast": "Son hamle",
+      "hlSel": "Seçili kare",
+      "effects": "Efektler",
+      "particles": "Parçacıklar",
+      "pNone": "Yok",
+      "pSnow": "Kar",
+      "pEmbers": "Kor",
+      "pSparkles": "Kıvılcım",
+      "sweep": "Işık taraması",
+      "vignette": "Vinyet",
+      "install": "Yükle ve tahta olarak kullan",
+      "download": ".cctheme indir",
+      "needName": "Önce temanıza bir ad ve geçerli bir kimlik verin (küçük harfler, rakamlar, tireler).",
+      "bigImage": "Bu görsel 6 MB'tan büyük.",
+      "installedOk": "Yüklendi ve kullanımda.",
+      "guideTitle": "Temalar nasıl çalışır",
+      "guideFormat": "Tema, kök dizininde bir theme.json ve görseller (png, webp, jpg, svg) bulunan bir ZIP arşivi olan .cctheme dosyasıdır. Tamamen bildirimseldir: hiçbir türde kod içermez. İçe aktarırken her şey doğrulanır: bilinmeyen alanlar, aralık dışı değerler, güvenli olmayan yollar, sahte görseller ve aşırı büyük dosyalar kesin bir iletiyle reddedilir.",
+      "guideFieldsTitle": "theme.json ana alanları (biçim 1)",
+      "guideFields": "format (1 olmalı), id, name, version (1.0.0), author, license, description. Ardından board ve/veya pieces.\nboard.view.tilt: kameranın derece cinsinden eğimi (0 = yukarıdan görünüm; 0'ın üzerinde uygulama gerçek bir 3B sahne çizer). board.lighting: pozlama, environment (yansımalar), ana ve dolgu ışık renkleri. board.scene: arka plan. board.frame: kare cinsinden genişlik, boya, pah, parlama. board.squares.light / dark: renk, gradyan veya doku; ayrıca gloss, bevel, grid. board.highlights: fill / ring / glow stili ve renkler. board.ambient: sweep, particles, vignette.\npieces.model: beyaz ve siyah malzemeli 3B Staunton taşları. Ya da pieces.source: {piece} (wK, bQ…) ve isteğe bağlı {res} (1x, 2x, 4x) içeren bir yol deseniyle görsel sprite'lar; ayrıca baseSize, scale, anchor, offsetY, frames. Her iki tür de shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) ve capture (fade / burst / shatter / dissolve) kabul eder.",
+      "guide3dTitle": "3B tema nasıl yapılır (stüdyo yapamaz)",
+      "guide3d": "Gerçek 3B yerleşik olarak gelir: bir tema pieces.model kullandığında veya tahtanın eğimi 0'ın üzerinde olduğunda, uygulama perspektif kamerası, ışıklar, gölgeler ve yansımalarla gerçek bir WebGL sahnesi çizer.\n1. Prosedürel taşlar. theme.json içinde pieces.model değerini staunton stili, bir beyaz ve bir siyah malzeme ve isteğe bağlı bir scale içeren bir nesneye ayarlayın. Malzeme color, metalness, roughness, clearcoat, transmission (cam), ior, emissive, emissiveIntensity ve opacity alır. Parlak altın: metalness 1, roughness 0.2. Cam: transmission 0.9, roughness 0.05. Fildişi: roughness 0.3, clearcoat 0.6.\n2. Sahne. board.view.tilt (0 ile 65 derece) kameranın yukarıdan görünümden ne kadar eğileceğini belirler. board.lighting pozlamayı, yansımaları ve ana ile dolgu ışık renklerini belirler. Kareler, çerçeve ve parlaklık sizin sağladıklarınızdan gelir: 1024 px'lik dikişsiz iki kare dokusu (açık ve koyu kareler) ve çerçeve için bir doku çizin.\n3. Animasyon: pieces.idle, pieces.motion (iz ve çarpma halkalarıyla slide, arc veya hop), pieces.capture (fade, burst, shatter, dissolve), board.ambient (parçacıklar, ışık taraması) ve board.frame.glow.\n4. Kendi modellediğiniz taşlar (Blender veya herhangi bir 3B araç): 12 taşı tek bir kameradan şeffaf görseller olarak 1024, 512 ve 256 px'te pieces/4x, pieces/2x ve pieces/1x klasörlerine render edin; adları wP, wN, wB, wR, wQ, wK, bP … bK olsun. pieces.source değerini pieces/{res}/{piece}.webp, resolutions değerini [\"1x\",\"2x\",\"4x\"], baseSize değerini 256 yapın ve anchor.y değerini taşın ayağının görselde durduğu yere ayarlayın. Gölgeyi görsele işlemeyin. Taşlar 3B sahnede yumuşak bir gölgeyle billboard olarak durur. Animasyonlu taşlar için her taşa bir yatay kare şeridi render edin ve pieces.frames ile pieces.idle.style değerini frames yapın.\n5. Klasörün içeriğini sıkıştırın (theme.json arşivin kökünde olmalı, alt klasörün içinde değil), dosyanın adını .cctheme olarak değiştirin ve içe aktarın. Bir sorun varsa içe aktarma size tam olarak ne olduğunu söyler.\nSınırlar: arşiv başına 64 MB, görseller 8192 px ve 36 megapiksele kadar, yalnızca png / webp / jpg / svg. Özel 3B meshler (glTF) ve shader'lar biçim 1'in parçası değildir: bir mesh yükleyicisi kendi güvenlik incelemesini gerektirir; bu nedenle bugün yalnızca prosedürel Staunton modeli ve sprite'lar kabul edilir."
+    }
+  },
+  "settings": {
+    "appearance": "Görünüm",
+    "colorMode": "Renk modu",
+    "modeSystem": "Sistemi izle",
+    "modeLight": "Açık",
+    "modeDark": "Koyu",
+    "accent": "Vurgu rengi",
+    "reduceMotion": "Hareketi ve efektleri azalt",
+    "qualityLabel": "Grafik kalitesi",
+    "qualityAuto": "Otomatik",
+    "qualityHigh": "Yüksek",
+    "qualityLow": "Düşük (bellek ve pil tasarrufu)",
+    "qualityHint": "Tahtanın piksel yoğunluğunu sınırlar.",
+    "language": "Dil",
+    "languageHint": "Geçerli: {current}. Sistem dili: {system}. Çeviriler henüz yüklenmedi; İngilizce kullanılıyor.",
+    "game": "Oyun",
+    "defaultTc": "Varsayılan süre kontrolü",
+    "allowUndo": "Hamle geri almaya izin ver",
+    "about": "Hakkında",
+    "aboutText": "CaissoraChess ücretsizdir, reklam içermez ve verilerinizi bu cihazda tutar.",
+    "viewMode": "Tahta görünümü",
+    "viewAuto": "Temayı izle (2B veya 3B)",
+    "view2d": "Her zaman düz 2B",
+    "viewHint": "Düz 2B, pili ve eski ekran kartlarını daha az yorar. Yalnızca 3B olan taşlar klasik setle değiştirilir.",
+    "languageOnline": "“indir” işaretli diller proje deposundan bir kez alınır, sonra çevrimdışı çalışır.",
+    "languageOffline": "Çevrimdışısınız: yalnızca yüklü diller listelenir.",
+    "data": {
+      "title": "Verilerin",
+      "local": "Oluşturduğun her şey bu cihazda kalır: oyunlar, analizler, bulmaca sonuçları, ayarlar ve içe aktarılan temalar. Hesap yok, reklam yok, izleme yok.",
+      "network": "Uygulama yalnızca sen istediğinde internete bağlanır: bulmaca, açılış veya dil indirme. Hakkında hiçbir şey gönderilmez.",
+      "backup": "Yedekleme, bir kopya saklamanı veya başka bir cihaza geçmeni sağlar."
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "Çöz",
+      "browse": "Gözat",
+      "library": "Kitaplık",
+      "stats": "İstatistikler"
+    },
+    "noneTitle": "Henüz indirilmiş bulmaca yok",
+    "noneText": "Bulmacalar Lichess veritabanından gelir. Kitaplıktan birkaç tane indir, çevrimdışı çalışır.",
+    "openLibrary": "Kitaplığı aç",
+    "ratingMin": "En düşük puan",
+    "ratingMax": "En yüksek puan",
+    "addTheme": "Tema ekle…",
+    "removeFilter": "Bu filtreyi kaldır",
+    "openingTag": "Açılış etiketi (örn. Sicilian_Defense)",
+    "savedOnly": "Yalnızca kayıtlılar",
+    "unsolvedOnly": "Henüz çözülmemiş",
+    "matches": "{n} eşleşen bulmaca",
+    "noMatch": "İndirilen bölümlerde bu filtrelere uyan bulmaca yok.",
+    "pick": "Başlamak için “Sonraki bulmaca”ya basın.",
+    "rating": "Puan {n}",
+    "opponentMoves": "Rakip oynuyor…",
+    "yourMoveWhite": "Hamle sende: Beyaz oynuyor.",
+    "yourMoveBlack": "Hamle sende: Siyah oynuyor.",
+    "correct": "Doğru! Devam et.",
+    "wrong": "Bu hamle değil. Tekrar dene.",
+    "illegal": "Bu hamle yasal değil.",
+    "solved": "Çözüldü! 🎉",
+    "gaveUp": "İşte çözüm.",
+    "next": "Sonraki bulmaca",
+    "hint": "İpucu",
+    "giveUp": "Çözümü göster",
+    "save": "Bulmacayı kaydet",
+    "unsave": "Kaydı kaldır",
+    "loadMore": "Daha fazla yükle",
+    "libraryTitle": "Bulmaca kitaplığı",
+    "libraryText": "Bu cihazda {total} bulmaca var.",
+    "download": "İndir",
+    "imported": "{rows} bulmaca eklendi.",
+    "stat": {
+      "attempts": "Denemeler",
+      "solved": "Çözülen",
+      "clean": "Hatasız çözülen",
+      "streak": "Güncel seri",
+      "avgTime": "Ortalama süre",
+      "recentRating": "Son çözülen puanı",
+      "saved": "Kayıtlı bulmacalar",
+      "byTheme": "Temaya göre",
+      "empty": "İstatistiklerinizi görmek için birkaç bulmaca çözün."
+    },
+    "theme": {
+      "advancedPawn": "İlerlemiş piyon",
+      "advantage": "Üstünlük",
+      "anastasiaMate": "Anastasia matı",
+      "arabianMate": "Arap matı",
+      "attackingF2F7": "f2/f7'ye saldırı",
+      "attraction": "Çekme",
+      "backRankMate": "Arka sıra matı",
+      "balestraMate": "Balestra matı",
+      "bishopEndgame": "Fil oyunsonu",
+      "blindSwineMate": "Kör domuz matı",
+      "bodenMate": "Boden matı",
+      "capturingDefender": "Savunucuyu alma",
+      "castling": "Rok",
+      "clearance": "Yol açma",
+      "collinearMove": "Doğrusal hamle",
+      "cornerMate": "Köşe matı",
+      "crushing": "Ezici üstünlük",
+      "defensiveMove": "Savunma hamlesi",
+      "deflection": "Saptırma",
+      "discoveredAttack": "Açılan saldırı",
+      "discoveredCheck": "Açılan şah",
+      "doubleBishopMate": "Çift fil matı",
+      "doubleCheck": "Çift şah",
+      "dovetailMate": "Kırlangıç kuyruğu matı",
+      "enPassant": "Geçerken alma",
+      "endgame": "Oyunsonu",
+      "epauletteMate": "Apolet matı",
+      "equality": "Eşitlik",
+      "exposedKing": "Açıkta kalan şah",
+      "fork": "Çatal",
+      "hangingPiece": "Korunmasız taş",
+      "hookMate": "Kanca matı",
+      "interference": "Engelleme",
+      "intermezzo": "Ara hamle",
+      "killBoxMate": "Ölüm kutusu matı",
+      "kingsideAttack": "Şah kanadı saldırısı",
+      "knightEndgame": "At oyunsonu",
+      "long": "Uzun bulmaca",
+      "master": "Usta oyunu",
+      "masterVsMaster": "Usta karşı usta",
+      "mate": "Mat",
+      "mateIn1": "1 hamlede mat",
+      "mateIn2": "2 hamlede mat",
+      "mateIn3": "3 hamlede mat",
+      "mateIn4": "4 hamlede mat",
+      "mateIn5": "5 hamlede mat",
+      "middlegame": "Oyun ortası",
+      "morphysMate": "Morphy matı",
+      "oneMove": "Tek hamlelik bulmaca",
+      "opening": "Açılış",
+      "operaMate": "Opera matı",
+      "pawnEndgame": "Piyon oyunsonu",
+      "pillsburysMate": "Pillsbury matı",
+      "pin": "Çivileme",
+      "promotion": "Terfi",
+      "queenEndgame": "Vezir oyunsonu",
+      "queenRookEndgame": "Vezir-kale oyunsonu",
+      "queensideAttack": "Vezir kanadı saldırısı",
+      "quietMove": "Sessiz hamle",
+      "rookEndgame": "Kale oyunsonu",
+      "sacrifice": "Feda",
+      "short": "Kısa bulmaca",
+      "skewer": "Şiş",
+      "smotheredMate": "Boğulma matı",
+      "superGM": "Süper büyükusta oyunu",
+      "swallowstailMate": "Kırlangıç kuyruğu matı (Swallow)",
+      "trappedPiece": "Kıstırılmış taş",
+      "triangleMate": "Üçgen matı",
+      "underPromotion": "Düşük terfi",
+      "veryLong": "Çok uzun bulmaca",
+      "vukovicMate": "Vuković matı",
+      "xRayAttack": "X-ray saldırısı",
+      "zugzwang": "Zugzwang"
+    },
+    "getTitle": "Çevrimdışı oynamak için indir",
+    "getText": "Kaç tane istediğini seç. Her paket zorluk ve temaların rastgele karışımıdır.",
+    "amount": "{n} bulmaca",
+    "browseTitle": "Ya da tek tek seç",
+    "browseText": "Gerçek bulmacaları önizle, yalnızca beğendiklerini indir.",
+    "browseLoad": "Bulmacaları göster",
+    "browseOthers": "Diğerlerini göster",
+    "keepAll": "Gösterilenlerin hepsini indir",
+    "have": "Bu cihazda",
+    "loading": "Yükleniyor…",
+    "removeAll": "İndirilen tüm bulmacaları kaldır",
+    "remove": "Kaldır"
+  },
+  "study": {
+    "white": "Beyaz",
+    "black": "Siyah",
+    "thinking": "Motor düşünüyor…",
+    "yourMove": "Hamle sende.",
+    "mateWhite": "Şah mat: Beyaz kazandı.",
+    "mateBlack": "Şah mat: Siyah kazandı.",
+    "drawn": "Oyun berabere.",
+    "playWhite": "Buradan Beyaz olarak oyna",
+    "playBlack": "Buradan Siyah olarak oyna",
+    "hint": "Farklı bir hamle denemek için tahtadaki herhangi bir taşı oynatın (“ya şöyle olsaydı”): motor yanıt verir ve gerçek oyunla karşılaştırabilirsiniz.",
+    "variation": "{move}. hamleden varyant",
+    "engineReplies": "Motor yanıtları",
+    "level": "Motor seviyesi",
+    "levelMax": "En yüksek",
+    "compare": "Oyunla karşılaştır",
+    "backToGame": "Oyuna dön",
+    "compareNone": "Varyant henüz oyunla aynı noktaya ulaşmadı. Birkaç hamle daha oynayın.",
+    "compareBetter": "{move} hamlesinden sonra: varyantınız oyundan daha iyi (oyun {orig}, sizinki {mine}).",
+    "compareWorse": "{move} hamlesinden sonra: varyantınız oyundan daha kötü (oyun {orig}, sizinki {mine}).",
+    "compareEqual": "{move} hamlesinden sonra: oyunla aşağı yukarı aynı (oyun {orig}, sizinki {mine}).",
+    "analyse": "Oyunu incele",
+    "cancel": "Durdur",
+    "analysing": "Her konum inceleniyor…",
+    "depth": "Analiz hızı",
+    "fast": "Hızlı",
+    "normal": "Normal",
+    "deep": "Derin",
+    "graph": "Değerlendirme grafiği (Beyaz çizginin üstünde)",
+    "decisive": "Belirleyici anlar",
+    "noDecisive": "Belirleyici hata yok: iki taraf da temiz oynadı.",
+    "showBest": "En iyi hamleyi göster",
+    "tryIt": "Kendin bul",
+    "exercise": "{side} için daha iyi hamleyi bul.",
+    "exerciseOk": "Evet: motorun seçimi bu.",
+    "exerciseNo": "O değil. Tekrar dene.",
+    "class": {
+      "brilliant": "Muhteşem",
+      "great": "Harika hamle",
+      "best": "En iyi",
+      "excellent": "Mükemmel",
+      "good": "İyi",
+      "inaccuracy": "Yanlışlık",
+      "miss": "Kaçırılan fırsat",
+      "mistake": "Hata",
+      "blunder": "Büyük hata"
+    },
+    "comment": {
+      "inaccuracy": "{side} {san} oynadı: yaklaşık {pawns} piyonluk küçük bir kayma. Motor {best} hamlesini tercih etti.",
+      "mistake": "{side} {san} oynadı; yaklaşık {pawns} piyon değerinde bir hata. Motor {best} hamlesini tercih etti.",
+      "blunder": "{side} {san} oynadı; yaklaşık {pawns} piyon değerinde ciddi bir büyük hata. Motor {best} hamlesini tercih etti.",
+      "good": "{san} gayet iyi.",
+      "best": "{san} motorun seçimi.",
+      "mateAhead": "{side} {san} oynadı ve şimdi tahtada {mate} hamlede zorunlu mat var.",
+      "allowsMate": "{side} {san} oynadı; bu, {mate} hamlede zorunlu mata izin veriyor. Motor {best} hamlesini tercih etti.",
+      "brilliant": "{san} muhteşem: konumu güçlü tutan bir fedâ.",
+      "great": "{san} harika bir hamle: konumu koruyan tek hamleydi.",
+      "excellent": "{san} mükemmel bir hamle, motorun seçimine neredeyse eşit.",
+      "miss": "{san} fırsatı kaçırdı: rakip az önce hata yapmıştı ve {best} daha güçlüydü."
+    },
+    "summary": "Oyun incelemesi",
+    "accuracyOf": "{side} doğruluğu",
+    "accuracyHelp": "Doğruluk, her hamleyi motorun en iyi hamlesiyle karşılaştırır: 100, her zaman onu bulduğunuz anlamına gelir. Etiketler bir hamlenin ne kadar kazanma şansı kaybettirdiğini gösterir.",
+    "why": {
+      "hangsMoved": "Neden: {square} karesindeki {piece} bedavaya alınabilir.",
+      "leavesEnPrise": "Neden: {square} karesindeki {piece} taşını alınmaya açık bıraktın.",
+      "missedMateNow": "Neden: tek hamlede mat vardı.",
+      "missedCapture": "Neden: {square} karesindeki {piece} bedavaya alınabilirdi.",
+      "missedFork": "Neden: {piece} ile {square} karesine gitmek iki taşa birden saldırırdı.",
+      "missedPromotion": "Neden: {square} karesinde terfi edebilirdin.",
+      "none": "Tek bir taktik bunu açıklamıyor: konum sadece kötüleşti (en iyi hamleye bak)."
+    }
+  },
+  "memory": {
+    "title": "Açılış belleğiniz",
+    "intro": "Bir repertuvar oluşturun; Caissora her diziyi tam unutacağınız sırada size geri getirir.",
+    "stat": {
+      "total": "Repertuvardaki diziler",
+      "due": "Şimdi vadesi gelen",
+      "learned": "İyi öğrenilen",
+      "recognition": "Tanıma doğruluğu"
+    },
+    "startReview": "Vadesi gelen dizileri tekrarla ({n})",
+    "emptyHint": "Repertuvarınız boş. Aşağıdan bir açılış arayın ve Beyaz ya da Siyah olarak ekleyin.",
+    "nothingDue": "Vadesi gelen yok. Daha sonra gelin, ya da tanıma çalışın.",
+    "white": "Beyaz",
+    "black": "Siyah",
+    "lapses": "{a} tekrarda {n}× unutuldu",
+    "dueNow": "şimdi vadesi geldi",
+    "dueIn": "{d} gün sonra",
+    "remove": "Repertuvardan kaldır",
+    "added": "“{name}” repertuvarınıza eklendi.",
+    "weak": {
+      "title": "En az bilinen diziler",
+      "hint": "En sık unuttuğunuz veya en uzun süredir bekleyen varyantlar.",
+      "none": "Henüz zayıf dizi yok. önce birkaç dizi tekrarlayın."
+    },
+    "repertoire": {
+      "title": "Repertuvar",
+      "none": "Henüz dizi yok."
+    },
+    "add": {
+      "title": "Repertuvara ekle",
+      "hint": "Bu diziyi hangi renkle oynayacağınızı seçin."
+    },
+    "addWhite": "Beyaz olarak",
+    "addBlack": "Siyah olarak",
+    "review": {
+      "go": "Diziyi ezberden oyna.",
+      "as": "{colour} oynuyorsun.",
+      "progress": "{n} / {total}",
+      "next": "İleri",
+      "stop": "Geri",
+      "done": "Tekrar tamamlandı."
+    },
+    "doneTitle": {
+      "clean": "Açılış tamamlandı, kusursuz!",
+      "hinted": "Açılış tamamlandı, ipuçlarıyla",
+      "failed": "Yanlış hamle: bu açılış yarın geri gelecek"
+    },
+    "result": {
+      "clean": "Hatırlandı. Sonraki tekrar {d} gün sonra.",
+      "hinted": "Yardımla hatırlandı. Sonraki tekrar {d} gün sonra.",
+      "failed": "Unutuldu: yarın geri gelecek."
+    },
+    "recognition": {
+      "start": "Açılışı tanı",
+      "title": "Bu hangi açılış?",
+      "hint": "Oynanan hamlelerden açılışı adlandırın.",
+      "right": "Doğru!",
+      "wrong": "Cevap {name} ({eco}) idi."
+    },
+    "stress": {
+      "title": "Repertuvar stres testi",
+      "intro": "Rakibi Stockfish oynar: rakibin sapabileceği her noktada, repertuvarınızın kapsamadığı makul yanıtları bulur.",
+      "run": "Stres testini çalıştır",
+      "running": "Stockfish repertuvarınızı yokluyor…",
+      "needRepertoire": "Önce repertuvarınıza birkaç dizi ekleyin.",
+      "none": "Kapsanmayan yanıt bulunamadı, repertuvarınız bu denetimde sağlam.",
+      "summary": "{n} kapsanmayan yanıt bulundu, bunların {danger} tanesi sizin için tehlikeli.",
+      "danger": "Tehlikeli",
+      "playable": "Oynanabilir",
+      "detail": "Sizin için motor değerlendirmesi: {eval}. Bunu seçecek rakip stilleri: {styles}.",
+      "noStyle": "özellikle yok",
+      "train": "Bu varyantı çalış",
+      "more": "{n} tane daha gösterilmiyor.",
+      "trainAs": "Hedefli çalışma, {colour} oynuyorsun: motorun en iyi hamlelerini bul.",
+      "result": {
+        "clean": "En iyi diziyi buldun.",
+        "hinted": "Tamamlandı, ipuçlarıyla.",
+        "failed": "Motorun seçimi değil, listeden tekrar dene."
+      }
+    },
+    "notReviewed": "henüz tekrarlanmadı"
+  },
+  "dna": {
+    "title": "Satranç DNA'nız",
+    "empty": "Önce birkaç oyun oynayıp kaydedin, stil profiliniz onlardan oluşturulur.",
+    "noData": "yeterli veri yok",
+    "needMore": "daha fazla oyun gerekli (şu ana kadar {n})",
+    "dim": {
+      "aggression": "Saldırganlık",
+      "tactics": "Taktik",
+      "defence": "Savunma",
+      "strategy": "Strateji",
+      "endgames": "Oyunsonu"
+    },
+    "label": {
+      "attacker": "Saldırgan oynuyorsun: alımlar ve şahlar erken ve sık geliyor.",
+      "positional": "Pozisyonel oynuyorsun: hızlı vuruşlar yerine sabırlı manevralar.",
+      "resilient": "Dirençlisin: materyalde geride kaldıktan sonra bile iyi sonuç alıyorsun.",
+      "endgame": "Oyunsonu uzmanısın: tahta boşaldığında avantajı iyi değerlendiriyorsun.",
+      "balanced": "Stilin saldırı ve manevra arasında dengeli.",
+      "unknown": "Stilini tanımlamak için henüz yeterli oyun yok."
+    },
+    "record": "{n} oyunda {w} galibiyet, {d} beraberlik, {l} mağlubiyet; ortalama uzunluk {plies} hamle.",
+    "evolution": {
+      "title": "Gelişim",
+      "need": "Stilinizin nasıl değiştiğini görmek için en az iki oyun bloğu oynayın.",
+      "hint": "Her nokta yaklaşık {n} oyunluk bir bloktur."
+    },
+    "habits": {
+      "title": "Alışkanlıklar",
+      "first": "Beyaz olarak {of} oyunun {n} tanesinde {mv} ile açıyorsun.",
+      "e4": "Siyah olarak 1.e4'e karşı {of} oyunun {n} tanesinde {mv} oynuyorsun.",
+      "early": "15 hamleden kısa sürede kaybedilen oyunlar: {n}."
+    },
+    "method": "Puanlar, kayıtlı oyunlarınızdan ve bulmaca sonuçlarınızdan bu cihazda hesaplanan basit sezgisel yöntemlerdir, motor yok, tahmin yok: bir boyut, arkasında yeterli oyun olana kadar boş kalır.",
+    "privacy": "Satranç DNA'n, kaydettiğin oyunlardan ve bulmaca sonuçlarından bu cihazda hesaplanır. Asla yüklenmez ve kimseyle karşılaştırılmaz."
+  },
+  "language": {
+    "choose": "Dilinizi seçin",
+    "chooseHint": "Diller bir kez indirilir, sonra çevrimdışı çalışır.",
+    "offlineHint": "Çevrimdışısınız: yalnızca İngilizce ve zaten yüklü diller listelenir.",
+    "download": "indir",
+    "downloading": "İndiriliyor…",
+    "failed": "Dil yüklenemedi: {error}"
+  },
+  "backup": {
+    "title": "Yedekleme ve geri yükleme",
+    "intro": "Bir .caissora dosyası oyunlarınızı, ayarlarınızı, repertuvarınızı, bulmaca ilerlemenizi ve yüklü temalarınızı içerir. İndirilen veri kümeleri dahil değildir.",
+    "create": "Yedek oluştur",
+    "fromFile": "Dosyadan geri yükle…",
+    "restore": "Geri yükle",
+    "confirm": "Verilerim değiştirilsin mi?",
+    "none": "Henüz yedek yok.",
+    "where": "Kaydedildiği yer: {path}",
+    "created": "Yedek kaydedildi: {name} ({size}).",
+    "restored": "{n} öğe ve {themes} tema geri yüklendi. Yeniden yükleniyor…",
+    "tooLarge": "Bu dosya bir yedek olamayacak kadar büyük."
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "Açılış: {name} ({eco})",
+    "tone": {
+      "label": "Yoldaş",
+      "coach": "Koç: açıklar",
+      "friend": "Arkadaş: rahat",
+      "brief": "Kısa: az sözcük",
+      "off": "Kapalı"
+    },
+    "hint": "Yorumlar, bu cihazda kurallardan ve Stockfish'in değerlendirmesinden gelir. Çevrimiçi yapay zeka kullanılmaz.",
+    "coach": {
+      "best": {
+        "0": "Mükemmel: motorun da beğeneceği türden bir hamle.",
+        "1": "Doğru. Pozisyonun dengesini lehine tuttun.",
+        "2": "Güzel oynadın: isabetli ve amaçlı."
+      },
+      "good": {
+        "0": "İyi hamle. Biraz daha iyisi vardı ama endişe edecek bir şey yok.",
+        "1": "Sağlam seçim. Pozisyonu kontrol altında tutuyorsun.",
+        "2": "Makul. Küçük bir iyileştirme mümkündü, yine de plan geçerli."
+      },
+      "inaccuracy": {
+        "0": "Küçük bir yanlışlık: daha aktif bir seçenek olup olmadığına bak.",
+        "1": "En isabetli değil. Hamle yapmadan önce rakibinin neyi tehdit ettiğini kendine sor.",
+        "2": "Biraz isabetsiz, pozisyon bir parça zorlaştı."
+      },
+      "mistake": {
+        "0": "Bu bir hataydı. Her hamleden önce şahları, alımları ve tehditleri say.",
+        "1": "Gerçek bir kayma: değerlendirme belirgin biçimde değişti. Bu pozisyonu sonra incele.",
+        "2": "Dikkat: bu hamle rakibine gerçek şanslar verdi."
+      },
+      "blunder": {
+        "0": "Bu ciddi bir büyük hata. Derin bir nefes al; şimdi en iyi savunmayı ara.",
+        "1": "Büyük bir hata: ama oyun bitene kadar bitmez. En dirençli hamleyi bul.",
+        "2": "Eyvah. Bu pozisyonu daha sonra Hamle Otopsisi için kaydet."
+      },
+      "status": {
+        "winning": "Artık net olarak daha iyisin. Dikkatle değerlendir: taş değiş, karşı oyuna fırsat verme.",
+        "losing": "Zor durumdasın. Hileler ara, taşları tahtada tut ve rakibinin işini zorlaştır.",
+        "equal": "Pozisyon dengelendi.",
+        "mating": "{n} hamlede zorunlu mat var. Sonuna kadar hesapla!",
+        "mated": "Uyarı: rakibinin {n} hamlede zorunlu matı var."
+      },
+      "start": "Hoş geldin. Plan yaparak oyna: geliştir, merkezi kontrol et, rok yap.",
+      "won": "Tebrikler! Galibiyetin nerede belli olduğunu görmek için oyunu incele.",
+      "lost": "Her mağlubiyet bir derstir. Arşiv bu oyunu senin için analiz edebilir.",
+      "draw": "Beraberlik: puanların adil paylaşımı."
+    },
+    "friend": {
+      "best": {
+        "0": "Harika! Mükemmel hamle.",
+        "1": "Evet! Tam da buydu.",
+        "2": "Vay, güzel hamle. Çok iyi gidiyorsun."
+      },
+      "good": {
+        "0": "Güzel.",
+        "1": "Hiç fena değil!",
+        "2": "Bana uyar."
+      },
+      "inaccuracy": {
+        "0": "Hmm, küçük bir sendeleme.",
+        "1": "Eh, belki en iyisi değil. önemli değil.",
+        "2": "Ben daha keskin bir şey ararım."
+      },
+      "mistake": {
+        "0": "Ayy: bu biraz acıttı.",
+        "1": "Eyvah. Bu onlara bir şans verdi.",
+        "2": "Ah, bu bir kaymaydı. Üzerine takılma!"
+      },
+      "blunder": {
+        "0": "Vay be!! Derin nefes al. En iyi savunmayı ara.",
+        "1": "Eyvah. Neyse: herkesin başına gelir. Savaşmaya devam!",
+        "2": "Bu zordu. Ama devam et, her şey olabilir."
+      },
+      "status": {
+        "winning": "Artık tamamen kazanıyorsun! Acele etme.",
+        "losing": "İşler zor görünüyor… ama kolay kazandırma.",
+        "equal": "Yine eşitlik. Oyun devam!",
+        "mating": "{n} hamlede mat! Görüyor musun?",
+        "mated": "Dikkat: aleyhine {n} hamlede mat var!"
+      },
+      "start": "Hadi başlayalım! İyi eğlenceler, kendi oyununu oyna.",
+      "won": "Başardın! Harika oyun!",
+      "lost": "İyi mücadeleydi. Neyin ters gittiğine bakalım mı?",
+      "draw": "Beraberlik. Tokalaşın!"
+    },
+    "brief": {
+      "best": {
+        "0": "En iyi.",
+        "1": "İsabetli.",
+        "2": "Güçlü."
+      },
+      "good": {
+        "0": "İyi.",
+        "1": "Fena değil.",
+        "2": "Tamam."
+      },
+      "inaccuracy": {
+        "0": "Yanlışlık.",
+        "1": "İsabetsiz.",
+        "2": "Hafif kayma."
+      },
+      "mistake": {
+        "0": "Hata.",
+        "1": "Yanlış.",
+        "2": "Bu acıtır."
+      },
+      "blunder": {
+        "0": "Büyük hata.",
+        "1": "Ciddi hata.",
+        "2": "Kocaman hata."
+      },
+      "status": {
+        "winning": "Kazanıyor.",
+        "losing": "Kaybediyor.",
+        "equal": "Eşit.",
+        "mating": "{n} hamlede mat.",
+        "mated": "{n} hamlede mat olacaksın."
+      },
+      "start": "İyi şanslar.",
+      "won": "Kazandın.",
+      "lost": "Kaybettin.",
+      "draw": "Berabere."
+    }
+  },
+  "scenario": {
+    "title": "Senaryolar",
+    "intro": "Herhangi bir pozisyon kurun; rengi, rakibi, saati ve hedefi seçin, sonra oynayın, kaydedin veya kod olarak paylaşın.",
+    "new": "Yeni senaryo",
+    "none": "Henüz kayıtlı senaryo yok.",
+    "import": "Kodu içe aktar",
+    "imported": "“{name}” içe aktarıldı.",
+    "play": "Oyna",
+    "edit": "Düzenle",
+    "delete": "Senaryoyu sil",
+    "back": "Geri",
+    "retry": "Tekrar dene",
+    "full": "tam güç",
+    "name": "Ad",
+    "yourColor": "Rengin",
+    "opponent": "Rakip",
+    "goalLabel": "Hedef",
+    "noteLabel": "Not",
+    "saved": "Senaryo kaydedildi.",
+    "code": "Senaryo kodu",
+    "copied": "Kod panoya kopyalandı.",
+    "copyManually": "Kodu seçip kopyalayın.",
+    "go": "Hazırlan…",
+    "thinking": "Rakip düşünüyor…",
+    "yourTurn": "Hamle sende.",
+    "moves": "Hamlelerin: {n}",
+    "success": "Hedefe ulaşıldı!",
+    "engineError": "Motor kullanılamıyor: {error}",
+    "fail": {
+      "lost": "Bunu kaybettin. Tekrar dene!",
+      "drawn": "Berabere bitti: hedef galibiyet gerektiriyordu.",
+      "too_slow": "Çok yavaş: hedefin bir hamle sınırı vardı.",
+      "timeout": "Süren doldu."
+    },
+    "goal": {
+      "win": "Rakibine şah mat yap.",
+      "winWithin": "{n} hamle içinde şah mat yap.",
+      "survive": "{n} hamle boyunca kaybetme.",
+      "kindWin": "Kazan",
+      "kindWinWithin": "N hamlede kazan",
+      "kindSurvive": "N hamle dayan"
+    },
+    "editor": {
+      "title": "Senaryo",
+      "board": "Pozisyon düzenleyici",
+      "palette": "Taşlar",
+      "erase": "Sil",
+      "valid": "Pozisyon geçerli.",
+      "badFen": "Bu FEN okunamadı.",
+      "toMove": "Hamle sırası",
+      "whiteToMove": "Hamle Beyaz'da",
+      "blackToMove": "Hamle Siyah'ta",
+      "fullStrength": "Tam güç",
+      "clock": "Saatin",
+      "noClock": "Saat yok",
+      "minutes": "{n} dk",
+      "test": "Deneme oyunu",
+      "save": "Kaydet",
+      "share": "Kodu paylaş",
+      "start": "Başlangıç pozisyonu",
+      "kingsOnly": "Yalnızca şahlar"
+    }
+  },
+  "campaign": {
+    "title": "Kampanyalar",
+    "intro": "Kısa bölüm zincirleri. Sonrakinin kilidini açmak için birini bitirin.",
+    "chapterCount": "{total} bölümün {done} tanesi",
+    "locked": "Kilitli: önce önceki bölümü bitirin.",
+    "start": "Bölümü başlat",
+    "next": "Sonraki bölüm",
+    "back": "Tüm kampanyalar",
+    "chapter": "Bölüm {n}",
+    "goalHeader": "Görevin",
+    "lesson": "Akılda tutulacaklar",
+    "allDone": "Kampanya tamamlandı!",
+    "attempts": "{n} deneme"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "Oyunsonu Temelleri",
+      "summary": "Kazanılmış bir oyunsonunu gerçek bir galibiyete çeviren tekniği öğrenin.",
+      "chapters": {
+        "queen": {
+          "title": "Şah ve vezir",
+          "task": "Vezirle mat et",
+          "intro": "Rakip şahı kesmek için veziri kullanın, sonra kendi şahınızı yaklaştırın. Pata dikkat: mat değilse rakip şahı asla hamlesiz bırakmayın.",
+          "done": "Vezir ve şah matı: kısıtla, yaklaş, mat et, ve önce her zaman pat olup olmadığını kontrol et."
+        },
+        "rook": {
+          "title": "Şah ve kale",
+          "task": "Kaleyle mat et",
+          "intro": "Rakip şahı bir sıra boyunca kesin, sonra kendi şahınızla onu adım adım geri itin. Son şahı kale kenar boyunca çeker.",
+          "done": "Kale ve şah matı: kutuyu adım adım daralt; kale asla şahın saldırabileceği yerde durmaz."
+        },
+        "bishops": {
+          "title": "İki fil",
+          "task": "İki filla mat et",
+          "intro": "İki fil komşu çaprazları kontrol eder ve şahı köşeye süpürür. Onları yan yana tutun ve yardım için şahınızı getirin.",
+          "done": "İki fil zorunlu mat yapabilir, ama yalnızca doğru köşede, sabırlı ol."
+        },
+        "lucena": {
+          "title": "Lucena pozisyonu",
+          "task": "Köprüyü kur",
+          "intro": "Piyon yedinci sırada ve şahınız onun önünde. Dördüncü sırada kaleyle bir köprü kurarak şahı piyonun yolundan çıkarın.",
+          "done": "Lucena: kale dördüncü sıraya, sonra şahını şahlardan koru."
+        },
+        "pawn": {
+          "title": "Vezir piyona karşı",
+          "task": "Piyonu durdur",
+          "intro": "Terfi etmek üzere olan piyon tehlikelidir, ama vezirin şahlarla rakip şahı kendi piyonunun önüne çekebilir. Sonra şahın yetişir.",
+          "done": "Şahı rahatsız bir kareye zorlayan şahlar tempo kazandırır."
+        }
+      }
+    },
+    "tactics": {
+      "title": "Taktik Kalıpları",
+      "summary": "Klasik mat kalıplarını fark edin ve oyunu bitirin.",
+      "chapters": {
+        "backrank": {
+          "title": "Arka sıra matı",
+          "task": "Matı bul",
+          "intro": "Kendi piyonlarınca kuşatılmış bir şahın kaçacak karesi yoktur. Arka sıraya inen bir kale veya vezir mat verir.",
+          "done": "Arka sıra matı: rakip şahın luft'u olmadığında hep ara."
+        },
+        "scholar": {
+          "title": "Zayıf f7 karesi",
+          "task": "f7'ye vur",
+          "intro": "Oyunun başında f7'yi yalnızca şah korur. Ona nişan alan vezir ve fil oyunu çabucak bitirebilir.",
+          "done": "f7'yi (veya f2'yi) asla yalnızca şahın savunmasına bırakma."
+        },
+        "smothered": {
+          "title": "Boğulma matı",
+          "task": "Boğmak için feda et",
+          "intro": "Şah kendi taşlarıyla çevrilmiş. Bir at şahı yeter, ama önce kaleyi g8'e çekmek için vezir feda edilmelidir.",
+          "done": "Boğulma matı: şahın kendi taşları tuzağı kurar."
+        },
+        "sacrifice": {
+          "title": "Şaha saldırı",
+          "task": "Yarıp geç",
+          "intro": "Taşlarınız şahı gösterdiğinde, pozisyonu açan bir feda çoğu zaman zorla kazandırır. Saldıranları ve savunanları sayın.",
+          "done": "Şahın yakınındaki taşlar başka yerdeki materyali yener. önce zorlayıcı hamleleri hesapla."
+        }
+      }
+    },
+    "defence": {
+      "title": "Savunma ve Değerlendirme",
+      "summary": "Zor olanı tut, kolay olanı kazanca çevir.",
+      "chapters": {
+        "pawns": {
+          "title": "Sığınağı koru",
+          "task": "Piyonlarını güvende tut",
+          "intro": "Bu piyon oyunsonu dengeli. Şahınızı aktif tutun, zayıflık yaratmaktan kaçının ve acele etmeyin.",
+          "done": "Dengeli bir oyunsonunda en güvenli plan genellikle şahı aktif tutmaktır."
+        },
+        "opposition": {
+          "title": "Muhalefet için savaş",
+          "task": "Muhalefetle beraberliği sağla",
+          "intro": "Savunan sizsiniz ve şahınız piyonun önünde. Muhalefeti koruyun ve piyonun önünde kalın: saldıran ilerleyemez.",
+          "done": "Muhalefet piyon oyunsonlarını belirler: sırası OLMAYAN taraf kazanır."
+        },
+        "philidor": {
+          "title": "Philidor savunması",
+          "task": "Kale oyunsonunu tut",
+          "intro": "Piyon ilerleyene kadar kalenizi altıncı sırada tutun, sonra arkadan şahlara geçin.",
+          "done": "Philidor: kale altıncı sırada, piyon ilerleyince arkadan şahlar."
+        },
+        "convert": {
+          "title": "Avantajı değerlendir",
+          "task": "Fazladan veziri kullan",
+          "intro": "Tam bir vezir öndesiniz. Geliştirin, rok yapın ve taş değişin; ucuz hilelere düşmeyin.",
+          "done": "Öndeyken sadeleştir ve her şeyi korumalı tut."
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "Yerel turnuva",
+    "intro": "Gücü giderek artan ve farklı stillere sahip bilgisayar rakiplere karşı bir seri. Her biriyle bir oyun, renkler dönüşümlü, çevrimdışı. Sonuçlar kaydedilir, böylece sonra devam edebilirsiniz.",
+    "defaultName": "Turnuvam",
+    "opponents": "Rakip sayısı",
+    "eloStart": "İlk rakibin Elo'su",
+    "eloStep": "Rakip başına Elo artışı",
+    "firstColor": "1. turdaki rengin",
+    "engineRange": "Bu motor Elo {lo} ile {hi} arasında oynar; dışındaki değerler ayarlanır.",
+    "create": "Turnuva oluştur",
+    "none": "Henüz turnuva yok.",
+    "progress": "{total} oyunun {done} tanesi",
+    "finished": "bitti",
+    "resume": "Devam et",
+    "view": "Görüntüle",
+    "delete": "Turnuvayı sil",
+    "all": "Tüm turnuvalar",
+    "record": "{w} galibiyet · {d} beraberlik · {l} mağlubiyet",
+    "performance": "Performans derecesi: {elo}",
+    "complete": "Turnuva tamamlandı!",
+    "playRound": "{n}. turu oyna",
+    "starting": "Motor başlatılıyor…",
+    "resign": "Terk et",
+    "leave": "Ayrıl (oyun sayılmaz)",
+    "continue": "Devam",
+    "roundTitle": "{total} turun {n}. turu",
+    "youWhite": "Beyaz oynuyorsun.",
+    "youBlack": "Siyah oynuyorsun.",
+    "eloClamped": "Rakip Elo {elo} olarak ayarlandı (motorun sınırı).",
+    "result": {
+      "win": "Kazandın!",
+      "draw": "Beraberlik.",
+      "loss": "Kaybettin."
+    },
+    "why": {
+      "checkmate": "şah mat",
+      "stalemate": "pat",
+      "insufficient_material": "yetersiz materyal",
+      "threefold_repetition": "üç kez tekrar",
+      "fifty_move_rule": "elli hamle kuralı"
+    },
+    "col": {
+      "opponent": "Rakip",
+      "style": "Stil",
+      "color": "Renk",
+      "result": "Sonuç"
+    }
+  },
+  "spectate": {
+    "title": "Motor motora karşı",
+    "watch": "Motorların oynamasını izle",
+    "speed": "Hız",
+    "slow": "Yavaş",
+    "normal": "Normal",
+    "fast": "Hızlı",
+    "pause": "Duraklat",
+    "resume": "Devam et",
+    "restart": "Yeniden başlat",
+    "result": {
+      "white": "Şah mat: Beyaz kazandı.",
+      "black": "Şah mat: Siyah kazandı.",
+      "draw": "Berabere."
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "En yeni tema",
+      "bots": "En yeni bot paketi",
+      "botsText": "Bot paketleri yakında mağazada.",
+      "themeText": "Bot paketleri yakında mağazada.",
+      "open": "Ko-fi'de gör"
+    }
+  },
+  "bots": {
+    "subtitle": "Bot paketlerinden (.ccbot) rakipler: her birinin yüzü, seviyesi ve stili farklı.",
+    "empty": "Henüz bot paketi yok. Bir .ccbot dosyası içe aktarın.",
+    "import": "Bot paketini içe aktar",
+    "copyAi": "Biçimi bir yapay zeka için kopyala",
+    "copied": "Biçim kopyalandı. Botunu yapılandırması için bir yapay zekaya yapıştır.",
+    "aiHint": "Özel bot mu? Biçimi kopyala, bir yapay zekaya ver, istediğin oyuncuyu anlat ve sonucu .ccbot paketi olarak kaydet.",
+    "remove": "Kaldır",
+    "removeConfirm": "“{name}” kaldırılsın mı?",
+    "imported": "{name} içe aktarıldı: {n} bot.",
+    "importFailed": "Bot paketi içe aktarılamadı"
+  }
+}

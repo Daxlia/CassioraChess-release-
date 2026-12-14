@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "Français"
+  },
+  "app": {
+    "startFailed": "CaissoraChess n’a pas pu démarrer : {error}",
+    "viewFailed": "Cette section n’a pas pu être chargée : {error}",
+    "dbRecovered": "Votre fichier de données était endommagé. Il a été mis de côté sous le nom {name} et un nouveau a été créé.",
+    "dbTemporary": "Caissora ne peut pas écrire dans {name}. Vos modifications ne seront pas enregistrées pendant cette session.",
+    "dataNoticeTitle": "Vos données",
+    "gotIt": "Compris"
+  },
+  "nav": {
+    "label": "Navigation principale",
+    "play": "Jouer",
+    "training": "Entraînement",
+    "academy": "Académie",
+    "themes": "Thèmes",
+    "settings": "Réglages",
+    "archive": "Archives",
+    "bots": "Bots"
+  },
+  "common": {
+    "retry": "Réessayer",
+    "cancel": "Annuler"
+  },
+  "board": {
+    "flip": "Retourner l’échiquier",
+    "view": {
+      "label": "Caméra",
+      "reset": "Réinitialiser",
+      "top": "Dessus",
+      "low": "Bas",
+      "hint": "Faites glisser le cadre ou le fond pour pivoter et incliner · molette ou pincement pour zoomer · double-clic sur le fond pour réinitialiser",
+      "expand": "Agrandir",
+      "collapse": "Fermer"
+    }
+  },
+  "piece": {
+    "queen": "Dame",
+    "rook": "Tour",
+    "bishop": "Fou",
+    "knight": "Cavalier",
+    "pawn": "Pion"
+  },
+  "replay": {
+    "start": "Début",
+    "first": "Premier coup",
+    "prev": "Coup précédent",
+    "next": "Coup suivant",
+    "last": "Dernier coup"
+  },
+  "play": {
+    "tab": {
+      "game": "Partie",
+      "archive": "Mes parties",
+      "tournaments": "Tournois"
+    },
+    "moves": "Coups",
+    "vsEngine": "Jouer contre Stockfish",
+    "engine": "Moteur",
+    "you": "Vous",
+    "newGame": "Nouvelle partie",
+    "start": "Commencer la partie",
+    "resign": "Abandonner",
+    "offerDraw": "Proposer nulle",
+    "undo": "Annuler le coup",
+    "engineStarting": "Démarrage du moteur…",
+    "pressNew": "Appuyez sur « Nouvelle partie » pour commencer.",
+    "strength": "Force du moteur",
+    "strengthElo": "Limitée à Elo {elo}",
+    "fullStrength": "Pleine puissance",
+    "eloNote": "Plage déclarée par le moteur : {min}–{max}. Il s’agit d’un réglage du moteur, pas d’un classement officiel.",
+    "noEloSupport": "Cette version du moteur ne permet pas de limiter sa force.",
+    "color": "Votre couleur",
+    "white": "Blancs",
+    "black": "Noirs",
+    "random": "Aléatoire",
+    "timeControl": "Cadence",
+    "minutes": "Minutes",
+    "increment": "Incrément (s)",
+    "tc": {
+      "bullet": "Bullet",
+      "blitz": "Blitz",
+      "rapid": "Rapide",
+      "classical": "Classique",
+      "unlimited": "Sans pendule",
+      "custom": "Personnalisée"
+    },
+    "promoteTitle": "Promouvoir en",
+    "draw": "Nulle",
+    "youWon": "Vous avez gagné",
+    "youLost": "Vous avez perdu",
+    "result": {
+      "checkmate": "échec et mat",
+      "stalemate": "pat",
+      "insufficient": "matériel insuffisant",
+      "fifty": "règle des cinquante coups",
+      "threefold": "triple répétition",
+      "resigned": "abandon",
+      "timeout": "temps dépassé",
+      "agreed": "nulle par accord"
+    },
+    "drawDeclined": "Le moteur a refusé la nulle.",
+    "saveFailed": "La partie n’a pas pu être enregistrée : {error}",
+    "adaptive": "Adapter la force à mes résultats",
+    "adaptiveNote": "Suggestion d’après vos dernières parties : Elo {elo}",
+    "personality": {
+      "label": "Personnalité de l’adversaire",
+      "hint": "Le moteur ne choisit que parmi les coups qui coûtent peu ; la personnalité retient celui qui correspond à son caractère.",
+      "neutral": "Neutre (meilleur coup)",
+      "random": "Aléatoire à chaque partie",
+      "aggressive": "Agressif",
+      "defensive": "Défensif",
+      "positional": "Positionnel",
+      "tactical": "Tactique",
+      "unpredictable": "Imprévisible"
+    },
+    "reviewGame": "Analyser la partie",
+    "weakNote": "En dessous de 1320, le moteur joue volontairement comme un débutant (erreurs aléatoires). Ces niveaux sont une estimation, pas un classement mesuré.",
+    "bot": {
+      "label": "Bot adverse",
+      "none": "Moteur standard"
+    },
+    "level": {
+      "title": "Quel est votre niveau ?",
+      "intro": "Choisissez un niveau de départ. Vous pourrez le changer à tout moment dans les réglages de la partie. Si vous avez déjà un Elo, saisissez-le ci-dessous.",
+      "beginner": "Débutant",
+      "casual": "Joueur occasionnel",
+      "club": "Joueur de club",
+      "strong": "Joueur fort",
+      "custom": "J'ai déjà un Elo",
+      "customHint": "Entre {min} et {max}",
+      "skip": "Passer",
+      "useCustom": "Utiliser mon Elo"
+    }
+  },
+  "archive": {
+    "mine": "Mes parties",
+    "empty": "Aucune partie enregistrée pour le moment, terminez une partie dans Jouer et elle apparaîtra ici.",
+    "pick": "Sélectionnez une partie pour la rejouer.",
+    "win": "Victoire",
+    "loss": "Défaite",
+    "unfinished": "Inachevée",
+    "subtitle": "Parties célèbres et retransmissions de tournois, avec relecture, analyse du moteur et « et si ».",
+    "tab": {
+      "historical": "Parties historiques",
+      "mine": "Mes parties",
+      "dna": "ADN échiquéen"
+    },
+    "back": "Retour à la liste",
+    "matches": "{n} parties",
+    "noMatch": "Aucune partie ne correspond à ces filtres.",
+    "searchPlaceholder": "Joueur ou événement",
+    "yearMin": "À partir de l’année",
+    "yearMax": "Jusqu’à l’année",
+    "minElo": "Elo minimum (l’un des joueurs)",
+    "result": "Résultat",
+    "anyResult": "Tous les résultats",
+    "source": "Source",
+    "allSources": "Toutes les sources",
+    "licence": "Licence",
+    "round": "Ronde",
+    "original": "Partie originale sur Lichess",
+    "sources": "Collections de parties",
+    "aboutTitle": "De quoi s’agit-il ?",
+    "about": "De vraies parties jouées par des maîtres et dans les plus grands tournois. Cliquez sur une partie pour la rejouer coup par coup, la faire analyser par le moteur ou essayer un « et si » depuis n’importe quelle position.",
+    "aboutMore": "Seules quelques parties célèbres sont incluses. Pour en ajouter des milliers d’autres, utilisez « Ajouter des parties » à gauche (cela télécharge un mois de parties de tournoi à la fois).",
+    "whiteWins": "Les Blancs gagnent",
+    "blackWins": "Les Noirs gagnent",
+    "drawn": "Nulle",
+    "unknownResult": "Inachevée",
+    "moves": "coups",
+    "broadcasts": "Retransmissions de tournois Lichess",
+    "gamesCount": "{n} parties",
+    "manage": "Afficher les {n} fichiers installés",
+    "addMore": "Ajouter des parties",
+    "broadcastText": "Parties de tournoi issues des Lichess Broadcasts (CC BY-SA 4.0) : un fichier par mois, de 1 à 30 Mo. Les parties sont vérifiées coup par coup et le fichier d’origine est conservé intact.",
+    "month": "Mois",
+    "download": "Télécharger",
+    "imported": "{month} : {games} parties importées ({skipped} ignorées car invalides ou n’appartenant pas aux échecs standard)."
+  },
+  "training": {
+    "subtitle": "Travaillez vos ouvertures et résolvez des problèmes, tout fonctionne sur cet appareil.",
+    "openings": "Explorateur d’ouvertures",
+    "puzzles": "Problèmes",
+    "memory": "Mémoire d’ouvertures",
+    "help": {
+      "openings": "Parcourez des milliers d’ouvertures nommées, regardez les coups sur l’échiquier et travaillez-les vous-même.",
+      "memory": "Révision espacée des ouvertures enregistrées : l’application vous les redemande juste avant que vous ne les oubliiez.",
+      "puzzles": "Problèmes tactiques issus de vraies parties, filtrés par thème et par difficulté."
+    }
+  },
+  "openings": {
+    "preparing": "Préparation de la base d’ouvertures…",
+    "downloading": "Téléchargement des ouvertures… {kb} Ko",
+    "failed": "La base d’ouvertures n’a pas pu être préparée : {error}",
+    "searchPlaceholder": "Rechercher par nom ou code ECO",
+    "savedOnly": "Enregistrées uniquement",
+    "noResults": "Aucune ouverture ne correspond à votre recherche.",
+    "noSaved": "Vous n’avez aucune ouverture enregistrée.",
+    "pick": "Sélectionnez une ouverture pour voir sa ligne.",
+    "save": "Ajouter à la bibliothèque",
+    "remove": "Retirer de la bibliothèque",
+    "practice": {
+      "title": "S’entraîner sur cette ouverture",
+      "guided": "Entraînement guidé",
+      "recall": "Entraînement de mémoire",
+      "go": "À vous de jouer.",
+      "hint": "Afficher un indice",
+      "correct": "Correct: c’est le coup de la théorie.",
+      "illegal": "Ce coup n’est pas légal.",
+      "deviation": "Légal, mais ne fait pas partie de cette ligne. La ligne continue avec {move}.",
+      "complete": "Ligne terminée.",
+      "doneTitle": "Ouverture terminée !",
+      "doneText": "Vous avez joué toute la ligne {name} sans erreur.",
+      "again": "S’entraîner à nouveau",
+      "notBook": "Ce n’est pas le coup de la théorie"
+    }
+  },
+  "academy": {
+    "subtitle": "{done} leçons terminées sur {total}.",
+    "completed": "Terminée",
+    "steps": "{n} étapes",
+    "back": "Leçons",
+    "next": "Suivant",
+    "finish": "Terminer la leçon",
+    "correct": "Correct !",
+    "tryAgain": "Pas tout à fait, réessayez.",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "Bases du mat",
+        "summary": "Donnez mat avec une tour et une dame.",
+        "s1": "L’échec et mat met fin à la partie : le roi est attaqué et ne peut ni fuir, ni parer l’attaque, ni capturer la pièce qui l’attaque.",
+        "s2": "C’est un mat du couloir. La tour donne échec le long de la première rangée et le roi noir est piégé derrière ses propres pions.",
+        "s3": "À vous : le roi noir est enfermé par ses pions. Trouvez le mat en un coup.",
+        "s4": "Le roi et la dame travaillent ensemble. Trouvez le coup qui met le roi en échec sans que celui-ci puisse prendre la dame."
+      },
+      "forks": {
+        "title": "Fourchettes",
+        "summary": "Attaquez deux pièces à la fois avec un cavalier.",
+        "s1": "Une fourchette est un coup unique qui attaque au moins deux pièces adverses. Les cavaliers y excellent parce qu’ils sautent.",
+        "s2": "Le cavalier en f7 donne échec au roi et attaque la dame en même temps. Les Noirs doivent sauver leur roi, puis les Blancs prennent la dame.",
+        "s3": "Trouvez le coup de cavalier qui attaque à la fois le roi et la dame."
+      },
+      "opening-principles": {
+        "title": "Principes d’ouverture",
+        "summary": "Contrôlez le centre et développez vos pièces.",
+        "s1": "Dans l’ouverture, luttez pour le centre, développez vos cavaliers et vos fous, et mettez votre roi en sécurité.",
+        "s2": "Jouez un bon premier coup qui lutte pour le centre ou développe une pièce.",
+        "s3": "Les Noirs ont pris de l’espace au centre. Développez un cavalier vers le centre.",
+        "s4": "Bien joué. Retenez : centre, développement, sécurité du roi."
+      },
+      "pawns": {
+        "title": "Pawns",
+        "summary": "How pawns move, capture and promote.",
+        "s1": "Pawns move straight ahead one square, or two from their starting square. They capture one square diagonally forward. A pawn that reaches the last rank becomes a queen (or another piece).",
+        "s2": "Capture the black pawn with your pawn. Pawns capture diagonally.",
+        "s3": "Push the pawn to the last rank to promote it to a queen."
+      },
+      "rook-bishop": {
+        "title": "Rook and bishop",
+        "summary": "Straight lines and diagonals.",
+        "s1": "The rook moves in straight lines along ranks and files. The bishop moves along diagonals and always stays on the same colour of square. Neither can jump over pieces.",
+        "s2": "The black pawn is undefended. Capture it with the rook.",
+        "s3": "Capture the knight with your bishop along the diagonal."
+      },
+      "knight": {
+        "title": "The knight",
+        "summary": "The only piece that jumps.",
+        "s1": "The knight moves in an L shape: two squares in one direction and one to the side. It is the only piece that can jump over others.",
+        "s2": "Capture the pawn with your knight, and notice that it also gives check."
+      },
+      "queen": {
+        "title": "The queen",
+        "summary": "Rook and bishop in one.",
+        "s1": "The queen is the strongest piece. She moves like a rook and a bishop together: any number of squares in a straight line or along a diagonal.",
+        "s2": "Take the pawn on c3 with your queen, moving along the diagonal."
+      },
+      "castling": {
+        "title": "Castling",
+        "summary": "Safety for the king, activity for the rook.",
+        "s1": "Castling moves the king two squares toward a rook, and the rook jumps to the other side of the king. You can only castle if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "s2": "Castle kingside: move the king two squares toward the h1 rook."
+      },
+      "en-passant": {
+        "title": "En passant",
+        "summary": "The special pawn capture.",
+        "s1": "If a pawn moves two squares and lands next to an enemy pawn, that pawn may capture it as if it had moved only one square. You must do it right away or the chance is lost.",
+        "s2": "Black just played d7-d5. Capture the pawn en passant."
+      },
+      "hanging": {
+        "title": "Free pieces",
+        "summary": "Look for pieces nobody defends.",
+        "s1": "Before every move ask: what is attacked, and what is undefended? A piece that is attacked and not defended is free to take.",
+        "s2": "Black left the queen undefended. Take it."
+      },
+      "pins": {
+        "title": "Pins",
+        "summary": "A piece that cannot move.",
+        "s1": "A pin attacks a piece that has something more valuable behind it. If the piece behind is the king, the pinned piece cannot legally move at all.",
+        "s2": "Pin the knight to the black king with your bishop."
+      },
+      "discovered": {
+        "title": "Discovered attacks",
+        "summary": "Move one piece, attack with another.",
+        "s1": "A discovered attack happens when you move a piece out of the way and reveal an attack from the piece behind it. If the revealed attack is a check, the moving piece gets a free hand.",
+        "s2": "Capture the queen with the knight. The rook then gives check on the e-file."
+      },
+      "mate-in-one": {
+        "title": "Mate in one",
+        "summary": "Two rooks and the ladder.",
+        "s1": "Two rooks can drive a king to the edge. One rook cuts off a rank, the other delivers the check on the next one.",
+        "s2": "Find the checkmate in one move."
+      },
+      "stalemate": {
+        "title": "Stalemate",
+        "summary": "The draw you must avoid.",
+        "s1": "If the player to move has no legal move and is not in check, the game is a draw by stalemate. When you are winning, always make sure your opponent still has a move, unless you give checkmate.",
+        "s2": "Find the checkmate, and be careful: most queen moves here are stalemate."
+      },
+      "skewer": {
+        "title": "Skewer",
+        "summary": "Attack a valuable piece and win what hides behind it.",
+        "s1": "A skewer is a pin in reverse: you attack a valuable piece in a line, it has to move, and you capture the piece behind it. Rooks, bishops and queens skewer along lines.",
+        "s3": "Check the king along the file so the queen behind it falls."
+      },
+      "double-attack": {
+        "title": "Double attack",
+        "summary": "One move, two threats: the opponent can only answer one.",
+        "s1": "A double attack makes two threats at once. The queen is the classic piece for it because it attacks in every direction. Look for moves that check the king and attack another piece at the same time.",
+        "s2": "Check the king and attack the rook at the same time."
+      },
+      "back-rank": {
+        "title": "Back-rank mate",
+        "summary": "A king trapped behind its own pawns is easy prey for a rook.",
+        "s1": "If a king has no escape squares because its own pawns block the second rank, a rook or queen check on the first rank can be checkmate. Make a flight square (a luft) in your own games.",
+        "s2": "Deliver checkmate on the back rank.",
+        "s3": "Capture the rook with check. Is it checkmate?"
+      },
+      "smothered-mate": {
+        "title": "Smothered mate",
+        "summary": "A knight checkmates a king surrounded by its own pieces.",
+        "s1": "The knight is the only piece that jumps. When the king is boxed in by its own pieces, a knight check can be mate. This is called a smothered mate.",
+        "s2": "Find the smothered mate with the knight."
+      },
+      "ladder-mate": {
+        "title": "Two-rook mate",
+        "summary": "Two rooks push the king to the edge one rank at a time.",
+        "s1": "With two rooks you can checkmate by the ladder method: one rook cuts off a rank, the other gives check, and you climb up the board. Never put a rook where the king can take it.",
+        "s2": "Checkmate in one with the second rook.",
+        "s3": "Cut off the king by moving a rook to the next rank safely."
+      },
+      "queen-mate": {
+        "title": "King and queen mate",
+        "summary": "Win with a queen by shrinking the king's space.",
+        "s1": "With king and queen against a lone king, bring your own king close. A queen a knight's move away from the enemy king restricts it without risk of stalemate. Always check that the enemy has a legal move before you play.",
+        "s2": "Checkmate in one.",
+        "s3": "Do not stalemate. Which queen move restricts the king and keeps it moving?"
+      },
+      "opposition": {
+        "title": "Opposition",
+        "summary": "Kings face each other: the player who must move gives way.",
+        "s1": "Kings can never touch. When they face each other with one square between them, the player who has to move must step aside. This is the opposition, and it decides most king and pawn endings.",
+        "s2": "Bring the king beside the pawn so it can advance safely."
+      },
+      "square-rule": {
+        "title": "The rule of the square",
+        "summary": "Can the king catch the passed pawn? Draw a square.",
+        "s1": "To know whether a king can catch a passed pawn, imagine a square from the pawn to its promotion rank. If the king can step into that square, it catches the pawn. If not, the pawn promotes.",
+        "s2": "Black's king is outside the square. Push the pawn."
+      },
+      "pin-win": {
+        "title": "Winning a pinned piece",
+        "summary": "Attack a pinned piece again and again.",
+        "s1": "A pinned piece cannot move without exposing something more valuable. Add attackers to it and win it. The pawn is a great attacker because it is cheap.",
+        "s2": "The knight is pinned to its king. Attack it with a pawn."
+      },
+      "center-control": {
+        "title": "Control the center",
+        "summary": "Pawns and pieces in the center see more of the board.",
+        "s1": "The four central squares (d4, e4, d5, e5) give your pieces the most freedom. Begin with a central pawn move.",
+        "s2": "Play a good first move."
+      },
+      "develop": {
+        "title": "Develop your pieces",
+        "summary": "Bring pieces out before you attack.",
+        "s1": "Every move in the opening should add a piece to the game. Knights before bishops, and avoid moving the same piece twice or sending the queen out early.",
+        "s2": "Develop a piece."
+      },
+      "scholars-mate": {
+        "title": "Scholar's mate",
+        "summary": "The fastest trap, and how to avoid it.",
+        "s1": "The queen and bishop attack f7 (or f2) together. Against beginners it works. If you defend correctly it just loses time for the attacker. Defend f7 early.",
+        "s2": "Finish the Scholar's mate.",
+        "s3": "You are Black. Stop the threat on f7."
+      },
+      "fools-mate": {
+        "title": "Fool's mate",
+        "summary": "The shortest game in chess, and a lesson about the king's diagonal.",
+        "s1": "After 1.f3 e5 2.g4 the black queen finds checkmate on h4. Opening the diagonal to your own king is dangerous. Keep an eye on your king's diagonals.",
+        "s2": "Black to move: checkmate."
+      },
+      "safe-move": {
+        "title": "Check before you move",
+        "summary": "Checks, captures, threats: the habit that avoids blunders.",
+        "s1": "Before every move ask three things. What does my opponent threaten? Is my piece safe on the square I am moving to? Can I capture something for free? Most beginner losses are one unprotected piece.",
+        "s2": "The queen is unprotected. Capture it."
+      },
+      "piece-values": {
+        "title": "Piece values",
+        "summary": "Pawn 1, knight 3, bishop 3, rook 5, queen 9.",
+        "s1": "Use points to judge trades: pawn 1, knight 3, bishop 3, rook 5, queen 9. A rook for a knight and a pawn is a loss. Trade when you are ahead and avoid it when you are behind. Two bishops together are worth a bit more.",
+        "s2": "Capture the rook with your bishop. A bishop (3) for a rook (5) wins material."
+      },
+      "pawn-structure": {
+        "title": "Pawn structure",
+        "summary": "Doubled, isolated and passed pawns.",
+        "s1": "Pawns cannot move backwards, so their structure is a long-term fact. Doubled pawns (two on a file) and isolated pawns (no friendly pawn on adjacent files) are weak. A passed pawn (no enemy pawn in front or beside it) is a strength: push it.",
+        "s2": "The pawn is passed. Push it."
+      },
+      "draws": {
+        "title": "Ways a game can be drawn",
+        "summary": "Stalemate, repetition, fifty moves and dead positions.",
+        "s1": "A game is drawn by agreement, by stalemate (no legal move and not in check), by threefold repetition, by the fifty-move rule (fifty moves without a capture or pawn move), or when neither side can possibly win, like king against king. Learn to use these when you are worse.",
+        "s2": "This is stalemate: Black is not in check but has no legal move. It is a draw."
+      },
+      "discovered-check": {
+        "title": "Discovered check",
+        "summary": "Move one piece, and another one gives check.",
+        "s1": "In a discovered check you move a piece out of the way of a rook, bishop or queen behind it. The moving piece can attack something at the same time, so the opponent cannot answer both.",
+        "s2": "Move the knight with a discovered check that also wins the queen."
+      },
+      "mate-in-two": {
+        "title": "Mate in two",
+        "summary": "Plan two moves ahead: check, then finish.",
+        "s1": "A mate in two means you move, the opponent replies and then you checkmate, whatever they do. Look first at forcing moves: checks that leave few answers.",
+        "s2": "White mates in two. Find the first move, a check that leaves the king one escape."
+      }
+    },
+    "tab": {
+      "lessons": "Leçons",
+      "scenarios": "Scénarios",
+      "campaigns": "Campagnes"
+    },
+    "yourMove": "À vous de jouer ({side}). Touchez une pièce, puis la case d'arrivée.",
+    "hint": "Afficher un indice"
+  },
+  "themes": {
+    "subtitle": "Les échiquiers et les pièces sont indépendants : associez n’importe quel échiquier à n’importe quel jeu de pièces. Les thèmes sont de simples fichiers que vous pouvez importer.",
+    "tab": {
+      "gallery": "Galerie",
+      "create": "Créer"
+    },
+    "import": "Importer un thème",
+    "dropHint": "ou déposez un fichier .cctheme n’importe où sur cette page",
+    "installed": "Thème « {name} » installé",
+    "importFailed": "Ce thème ne peut pas être installé",
+    "nowUsing": "Actuellement utilisé",
+    "nowBoard": "Échiquier",
+    "nowPieces": "Pièces",
+    "demo": "Lancer la démo d’animation",
+    "demoHint": "Les coups, les captures et les effets suivent le thème sélectionné.",
+    "hoverHint": "Survolez une carte pour voir ses animations.",
+    "filter": {
+      "all": "Tous",
+      "complete": "Échiquier + pièces",
+      "boards": "Échiquiers",
+      "pieces": "Pièces",
+      "imported": "Importés"
+    },
+    "use": "Utiliser ce thème",
+    "useBoard": "Utiliser comme échiquier",
+    "usePieces": "Utiliser comme pièces",
+    "inUse": "Utilisé",
+    "boardInUse": "Échiquier utilisé",
+    "piecesInUse": "Pièces utilisées",
+    "remove": "Supprimer",
+    "removeTitle": "Supprimer le thème ?",
+    "removeBody": "« {name} » sera supprimé de cet appareil. Vos parties ne sont pas affectées.",
+    "removed": "Thème supprimé",
+    "by": "par {author}",
+    "license": "Licence : {license}",
+    "empty": "Aucun thème ne correspond à ce filtre.",
+    "badge": {
+      "board": "Échiquier",
+      "pieces": "Pièces",
+      "tilt": "Vue 3D",
+      "animated": "Animé",
+      "hd": "Textures HD",
+      "imported": "Importé"
+    },
+    "studio": {
+      "warnTitle": "Un outil volontairement basique",
+      "warnBody": "Ce studio crée des thèmes d’échiquier à partir de couleurs, de dégradés, de vos propres textures et des effets intégrés. Ce n’est pas la meilleure façon de créer des thèmes, et il ne peut pas produire de modèles de pièces 3D, de pièces animées ou de pièces en rendu : cela demande un éditeur de texte pour theme.json et des outils de création comme Blender. Utilisez-le pour débuter et pour découvrir le format.",
+      "previewNote": "L’aperçu utilise vos pièces actuelles.",
+      "identity": "Identité",
+      "name": "Nom",
+      "id": "Identifiant du thème",
+      "author": "Auteur",
+      "license": "Licence",
+      "description": "Description",
+      "squares": "Cases",
+      "light": "Cases claires",
+      "dark": "Cases foncées",
+      "lightTex": "Texture claire",
+      "darkTex": "Texture foncée",
+      "chooseImage": "Choisir une image",
+      "clearImage": "Retirer l’image",
+      "gloss": "Brillance",
+      "bevel": "Biseau",
+      "grid": "Lignes de grille lumineuses",
+      "gridColor": "Couleur de la grille",
+      "frame": "Cadre",
+      "frameWidth": "Largeur du cadre",
+      "frameColor": "Couleur du cadre",
+      "frameTex": "Texture du cadre",
+      "glow": "Cadre lumineux",
+      "glowColor": "Couleur de la lueur",
+      "scene": "Scène",
+      "bg1": "Centre de l’arrière-plan",
+      "bg2": "Bord de l’arrière-plan",
+      "tilt": "Inclinaison 3D",
+      "highlights": "Surbrillances",
+      "hlStyle": "Style",
+      "hlFill": "Remplissage",
+      "hlRing": "Anneau",
+      "hlGlow": "Lueur",
+      "hlLast": "Dernier coup",
+      "hlSel": "Case sélectionnée",
+      "effects": "Effets",
+      "particles": "Particules",
+      "pNone": "Aucune",
+      "pSnow": "Neige",
+      "pEmbers": "Braises",
+      "pSparkles": "Étincelles",
+      "sweep": "Balayage lumineux",
+      "vignette": "Vignettage",
+      "install": "Installer et utiliser comme échiquier",
+      "download": "Télécharger le .cctheme",
+      "needName": "Donnez d’abord un nom à votre thème et un identifiant valide (lettres minuscules, chiffres, tirets).",
+      "bigImage": "Cette image dépasse 6 Mo.",
+      "installedOk": "Installé et utilisé.",
+      "guideTitle": "Comment fonctionnent les thèmes",
+      "guideFormat": "Un thème est un fichier .cctheme : une archive ZIP contenant un theme.json à sa racine, ainsi que des images (png, webp, jpg, svg). Il est purement déclaratif : aucun code, d’aucune sorte. Tout est validé à l’importation : champs inconnus, valeurs hors limites, chemins dangereux, fausses images et fichiers trop volumineux sont rejetés avec un message précis.",
+      "guideFieldsTitle": "Principaux champs de theme.json (format 1)",
+      "guideFields": "format (doit valoir 1), id, name, version (1.0.0), author, license, description. Puis board et/ou pieces.\nboard.view.tilt : inclinaison de la caméra en degrés (0 = vue de dessus ; au-delà de 0, l’application affiche une vraie scène 3D). board.lighting : exposition, environment (reflets), couleurs de la lumière principale (key) et d’appoint (fill). board.scene : arrière-plan. board.frame : largeur en cases, peinture, biseau, lueur. board.squares.light / dark : couleur, dégradé ou texture, plus gloss, bevel, grid. board.highlights : style fill / ring / glow et couleurs. board.ambient : sweep, particles, vignette.\npieces.model : pièces Staunton 3D avec matériaux blanc et noir. Ou pieces.source : sprites d’images avec un modèle de chemin contenant {piece} (wK, bQ…) et éventuellement {res} (1x, 2x, 4x), plus baseSize, scale, anchor, offsetY, frames. Les deux types acceptent shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) et capture (fade / burst / shatter / dissolve).",
+      "guide3dTitle": "Comment créer un thème 3D (le studio en est incapable)",
+      "guide3d": "La vraie 3D est intégrée : quand un thème utilise pieces.model, ou que l’échiquier a une inclinaison supérieure à 0, l’application affiche une vraie scène WebGL avec caméra en perspective, lumières, ombres et reflets.\n1. Pièces procédurales. Dans theme.json, définissez pieces.model comme un objet avec le style staunton, un matériau blanc et un matériau noir, et une échelle facultative. Un matériau accepte color, metalness, roughness, clearcoat, transmission (verre), ior, emissive, emissiveIntensity et opacity. Or poli : metalness 1, roughness 0.2. Verre : transmission 0.9, roughness 0.05. Ivoire : roughness 0.3, clearcoat 0.6.\n2. Scène. board.view.tilt (de 0 à 65 degrés) règle l’inclinaison de la caméra par rapport à la vue de dessus. board.lighting règle l’exposition, les reflets et les couleurs de la lumière principale et d’appoint. Les cases, le cadre et la brillance viennent de ce que vous fournissez : peignez deux textures de cases sans raccord à 1024 px (cases claires et foncées) et une pour le cadre.\n3. Animation : pieces.idle, pieces.motion (slide, arc ou hop, avec traînée et anneaux d’impact), pieces.capture (fade, burst, shatter, dissolve), board.ambient (particules, balayage lumineux) et board.frame.glow.\n4. Vos propres pièces modélisées (Blender ou tout autre outil 3D) : rendez les 12 pièces en images transparentes depuis une seule caméra à 1024, 512 et 256 px dans pieces/4x, pieces/2x et pieces/1x, nommées wP, wN, wB, wR, wQ, wK, bP … bK. Définissez pieces.source sur pieces/{res}/{piece}.webp, resolutions sur [\"1x\",\"2x\",\"4x\"], baseSize sur 256 et anchor.y à l’endroit où le pied se trouve dans l’image. N’incorporez pas d’ombre. Elles se dressent comme des billboards dans la scène 3D avec une ombre douce. Pour des pièces animées, rendez une bande horizontale d’images par pièce et définissez pieces.frames et pieces.idle.style sur frames.\n5. Compressez le contenu du dossier en ZIP (theme.json à la racine de l’archive, pas dans un sous-dossier), renommez le fichier en .cctheme et importez-le. En cas de problème, l’importation vous indique exactement lequel.\nLimites : 64 Mo par archive, images jusqu’à 8192 px et 36 mégapixels, png / webp / jpg / svg uniquement. Les maillages 3D personnalisés (glTF) et les shaders ne font pas partie du format 1 : un chargeur de maillages nécessite sa propre revue de sécurité, c’est pourquoi seuls le modèle Staunton procédural et les sprites sont acceptés aujourd’hui."
+    }
+  },
+  "settings": {
+    "appearance": "Apparence",
+    "colorMode": "Mode de couleur",
+    "modeSystem": "Suivre le système",
+    "modeLight": "Clair",
+    "modeDark": "Sombre",
+    "accent": "Couleur d’accent",
+    "reduceMotion": "Réduire les animations et les effets",
+    "qualityLabel": "Qualité graphique",
+    "qualityAuto": "Automatique",
+    "qualityHigh": "Élevée",
+    "qualityLow": "Basse (économise mémoire et batterie)",
+    "qualityHint": "Limite la densité de pixels de l’échiquier.",
+    "language": "Langue",
+    "languageHint": "Actuelle : {current}. Langue du système : {system}. Les traductions ne sont pas encore installées ; l’anglais est utilisé.",
+    "game": "Partie",
+    "defaultTc": "Cadence par défaut",
+    "allowUndo": "Autoriser les reprises de coup",
+    "about": "À propos",
+    "aboutText": "CaissoraChess est gratuit, sans publicité, et conserve vos données sur cet appareil.",
+    "viewMode": "Vue de l’échiquier",
+    "viewAuto": "Suivre le thème (2D ou 3D)",
+    "view2d": "Toujours en 2D plate",
+    "viewHint": "La 2D plate ménage la batterie et les anciennes cartes graphiques. Les pièces uniquement 3D sont remplacées par le jeu classique.",
+    "languageOnline": "Les langues marquées « télécharger » sont récupérées une seule fois depuis le dépôt du projet, puis fonctionnent hors ligne.",
+    "languageOffline": "Vous êtes hors ligne : seules les langues installées sont listées.",
+    "data": {
+      "title": "Vos données",
+      "local": "Tout ce que vous créez reste sur cet appareil : parties, analyses, résultats de problèmes, réglages et thèmes importés. Pas de compte, pas de publicité, pas de suivi.",
+      "network": "L'application se connecte à internet uniquement quand vous le demandez : télécharger des problèmes, des ouvertures ou des langues. Rien sur vous n'est envoyé.",
+      "backup": "La sauvegarde permet de garder une copie ou de passer sur un autre appareil."
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "Résoudre",
+      "browse": "Parcourir",
+      "library": "Bibliothèque",
+      "stats": "Statistiques"
+    },
+    "noneTitle": "Aucun problème téléchargé pour le moment",
+    "noneText": "Les problèmes viennent de la base Lichess. Téléchargez-en quelques-uns dans la bibliothèque, ils fonctionnent hors ligne.",
+    "openLibrary": "Ouvrir la Bibliothèque",
+    "ratingMin": "Classement min.",
+    "ratingMax": "Classement max.",
+    "addTheme": "Ajouter un thème…",
+    "removeFilter": "Retirer ce filtre",
+    "openingTag": "Étiquette d’ouverture (ex. Sicilian_Defense)",
+    "savedOnly": "Enregistrés uniquement",
+    "unsolvedOnly": "Pas encore résolus",
+    "matches": "{n} problèmes correspondants",
+    "noMatch": "Aucun problème ne correspond à ces filtres dans les partitions téléchargées.",
+    "pick": "Appuyez sur « Problème suivant » pour commencer.",
+    "rating": "Classement {n}",
+    "opponentMoves": "L’adversaire joue…",
+    "yourMoveWhite": "À vous de jouer, trait aux Blancs.",
+    "yourMoveBlack": "À vous de jouer, trait aux Noirs.",
+    "correct": "Correct ! Continuez.",
+    "wrong": "Ce n’est pas le bon coup. Réessayez.",
+    "illegal": "Ce coup n’est pas légal.",
+    "solved": "Résolu ! 🎉",
+    "gaveUp": "Voici la solution.",
+    "next": "Problème suivant",
+    "hint": "Indice",
+    "giveUp": "Voir la solution",
+    "save": "Enregistrer le problème",
+    "unsave": "Retirer des enregistrés",
+    "loadMore": "Charger plus",
+    "libraryTitle": "Bibliothèque de problèmes",
+    "libraryText": "{total} problèmes sur cet appareil.",
+    "download": "Télécharger",
+    "imported": "{rows} problèmes ajoutés.",
+    "stat": {
+      "attempts": "Tentatives",
+      "solved": "Résolus",
+      "clean": "Résolus sans erreur",
+      "streak": "Série en cours",
+      "avgTime": "Temps moyen",
+      "recentRating": "Classement des problèmes récemment résolus",
+      "saved": "Problèmes enregistrés",
+      "byTheme": "Par thème",
+      "empty": "Résolvez quelques problèmes pour voir vos statistiques."
+    },
+    "theme": {
+      "advancedPawn": "Pion avancé",
+      "advantage": "Avantage",
+      "anastasiaMate": "Mat d’Anastasia",
+      "arabianMate": "Mat arabe",
+      "attackingF2F7": "Attaque sur f2/f7",
+      "attraction": "Attraction",
+      "backRankMate": "Mat du couloir",
+      "balestraMate": "Mat de Balestra",
+      "bishopEndgame": "Finale de fous",
+      "blindSwineMate": "Mat des cochons aveugles",
+      "bodenMate": "Mat de Boden",
+      "capturingDefender": "Capture du défenseur",
+      "castling": "Roque",
+      "clearance": "Dégagement",
+      "collinearMove": "Coup colinéaire",
+      "cornerMate": "Mat du coin",
+      "crushing": "Avantage écrasant",
+      "defensiveMove": "Coup défensif",
+      "deflection": "Déviation",
+      "discoveredAttack": "Attaque à la découverte",
+      "discoveredCheck": "Échec à la découverte",
+      "doubleBishopMate": "Mat des deux fous",
+      "doubleCheck": "Échec double",
+      "dovetailMate": "Mat en queue d’aronde",
+      "enPassant": "Prise en passant",
+      "endgame": "Finale",
+      "epauletteMate": "Mat des épaulettes",
+      "equality": "Égalité",
+      "exposedKing": "Roi exposé",
+      "fork": "Fourchette",
+      "hangingPiece": "Pièce en prise",
+      "hookMate": "Mat du crochet",
+      "interference": "Interception",
+      "intermezzo": "Coup intermédiaire",
+      "killBoxMate": "Mat de la boîte mortelle",
+      "kingsideAttack": "Attaque à l’aile roi",
+      "knightEndgame": "Finale de cavaliers",
+      "long": "Problème long",
+      "master": "Partie de maîtres",
+      "masterVsMaster": "Maître contre maître",
+      "mate": "Mat",
+      "mateIn1": "Mat en 1",
+      "mateIn2": "Mat en 2",
+      "mateIn3": "Mat en 3",
+      "mateIn4": "Mat en 4",
+      "mateIn5": "Mat en 5",
+      "middlegame": "Milieu de partie",
+      "morphysMate": "Mat de Morphy",
+      "oneMove": "Problème en un coup",
+      "opening": "Ouverture",
+      "operaMate": "Mat de l’Opéra",
+      "pawnEndgame": "Finale de pions",
+      "pillsburysMate": "Mat de Pillsbury",
+      "pin": "Clouage",
+      "promotion": "Promotion",
+      "queenEndgame": "Finale de dames",
+      "queenRookEndgame": "Finale dame et tour",
+      "queensideAttack": "Attaque à l’aile dame",
+      "quietMove": "Coup calme",
+      "rookEndgame": "Finale de tours",
+      "sacrifice": "Sacrifice",
+      "short": "Problème court",
+      "skewer": "Enfilade",
+      "smotheredMate": "Mat étouffé",
+      "superGM": "Partie de super-GM",
+      "swallowstailMate": "Mat en queue d’hirondelle",
+      "trappedPiece": "Pièce piégée",
+      "triangleMate": "Mat du triangle",
+      "underPromotion": "Sous-promotion",
+      "veryLong": "Problème très long",
+      "vukovicMate": "Mat de Vuković",
+      "xRayAttack": "Attaque aux rayons X",
+      "zugzwang": "Zugzwang"
+    },
+    "getTitle": "Télécharger pour jouer hors ligne",
+    "getText": "Choisissez combien. Chaque lot est un mélange aléatoire de difficultés et de thèmes.",
+    "amount": "{n} problèmes",
+    "browseTitle": "Ou choisissez un par un",
+    "browseText": "Prévisualisez de vrais problèmes et ne téléchargez que ceux qui vous plaisent.",
+    "browseLoad": "Afficher des problèmes",
+    "browseOthers": "En afficher d'autres",
+    "keepAll": "Tout télécharger",
+    "have": "Sur cet appareil",
+    "loading": "Chargement…",
+    "removeAll": "Supprimer tous les problèmes téléchargés",
+    "remove": "Supprimer"
+  },
+  "study": {
+    "white": "Blancs",
+    "black": "Noirs",
+    "thinking": "Le moteur réfléchit…",
+    "yourMove": "À vous de jouer.",
+    "mateWhite": "Échec et mat: les Blancs gagnent.",
+    "mateBlack": "Échec et mat: les Noirs gagnent.",
+    "drawn": "La partie est nulle.",
+    "playWhite": "Jouer à partir d’ici avec les Blancs",
+    "playBlack": "Jouer à partir d’ici avec les Noirs",
+    "hint": "Déplacez n’importe quelle pièce sur l’échiquier pour essayer un autre coup (« et si ») : le moteur répond et vous pouvez comparer avec la partie réelle.",
+    "variation": "Variante à partir du coup {move}",
+    "engineReplies": "Réponses du moteur",
+    "level": "Niveau du moteur",
+    "levelMax": "Maximum",
+    "compare": "Comparer avec la partie",
+    "backToGame": "Retour à la partie",
+    "compareNone": "La variante n’a pas encore atteint la même position que la partie. Jouez encore quelques coups.",
+    "compareBetter": "Après le coup {move} : votre ligne est meilleure que la partie (partie {orig}, vous {mine}).",
+    "compareWorse": "Après le coup {move} : votre ligne est moins bonne que la partie (partie {orig}, vous {mine}).",
+    "compareEqual": "Après le coup {move} : à peu près équivalent à la partie (partie {orig}, vous {mine}).",
+    "analyse": "Analyser la partie",
+    "cancel": "Arrêter",
+    "analysing": "Analyse de chaque position…",
+    "depth": "Vitesse d’analyse",
+    "fast": "Rapide",
+    "normal": "Normale",
+    "deep": "Approfondie",
+    "graph": "Courbe d’évaluation (Blancs au-dessus de la ligne)",
+    "decisive": "Moments décisifs",
+    "noDecisive": "Aucune erreur décisive : les deux camps ont joué proprement.",
+    "showBest": "Voir le meilleur coup",
+    "tryIt": "Le trouver soi-même",
+    "exercise": "Trouvez le meilleur coup pour les {side}.",
+    "exerciseOk": "Oui: c’est le choix du moteur.",
+    "exerciseNo": "Pas celui-là. Réessayez.",
+    "class": {
+      "brilliant": "Brillant",
+      "great": "Très bon coup",
+      "best": "Meilleur",
+      "excellent": "Excellent",
+      "good": "Bon",
+      "inaccuracy": "Imprécision",
+      "miss": "Occasion manquée",
+      "mistake": "Erreur",
+      "blunder": "Gaffe"
+    },
+    "comment": {
+      "inaccuracy": "{side} a joué {san} : une petite imprécision d’environ {pawns} pions. Le moteur préférait {best}.",
+      "mistake": "{side} a joué {san}, une erreur qui vaut environ {pawns} pions. Le moteur préférait {best}.",
+      "blunder": "{side} a joué {san}, une grosse gaffe qui vaut environ {pawns} pions. Le moteur préférait {best}.",
+      "good": "{san} est correct.",
+      "best": "{san} est le choix du moteur.",
+      "mateAhead": "{side} a joué {san} et un mat forcé en {mate} est désormais sur l’échiquier.",
+      "allowsMate": "{side} a joué {san}, ce qui permet un mat forcé en {mate}. Le moteur préférait {best}.",
+      "brilliant": "{san} est brillant : un sacrifice qui garde une position solide.",
+      "great": "{san} est un très bon coup : c’était le seul qui tenait la position.",
+      "excellent": "{san} est un excellent coup, presque aussi bon que le choix du moteur.",
+      "miss": "{san} manque une occasion : l’adversaire venait de se tromper et {best} était plus fort."
+    },
+    "summary": "Bilan de la partie",
+    "accuracyOf": "Précision des {side}",
+    "accuracyHelp": "La précision compare chaque coup au meilleur coup du moteur : 100 signifie que vous l’avez toujours trouvé. Les étiquettes indiquent combien de chances de gain un coup a fait perdre.",
+    "why": {
+      "hangsMoved": "Pourquoi : la pièce ({piece}) en {square} peut être prise sans problème.",
+      "leavesEnPrise": "Pourquoi : vous laissez la pièce ({piece}) en {square} en prise.",
+      "missedMateNow": "Pourquoi : il y avait mat en un coup.",
+      "missedCapture": "Pourquoi : vous pouviez prendre gratuitement la pièce ({piece}) en {square}.",
+      "missedFork": "Pourquoi : le coup de la pièce ({piece}) en {square} attaque deux pièces à la fois.",
+      "missedPromotion": "Pourquoi : vous pouviez promouvoir en {square}.",
+      "none": "Aucune tactique précise ne l'explique : la position s'est simplement dégradée (voir le meilleur coup)."
+    }
+  },
+  "memory": {
+    "title": "Votre mémoire d’ouvertures",
+    "intro": "Constituez un répertoire et Caissora vous représentera chaque ligne juste avant que vous ne l’oubliiez.",
+    "stat": {
+      "total": "Lignes au répertoire",
+      "due": "À réviser maintenant",
+      "learned": "Bien apprises",
+      "recognition": "Précision de reconnaissance"
+    },
+    "startReview": "Réviser les lignes à revoir ({n})",
+    "emptyHint": "Votre répertoire est vide. Recherchez une ouverture ci-dessous et ajoutez-la avec les Blancs ou les Noirs.",
+    "nothingDue": "Rien à réviser. Revenez plus tard, ou entraînez-vous à la reconnaissance.",
+    "white": "Blancs",
+    "black": "Noirs",
+    "lapses": "oubliée {n} fois en {a} révisions",
+    "dueNow": "à réviser maintenant",
+    "dueIn": "à réviser dans {d} j",
+    "remove": "Retirer du répertoire",
+    "added": "« {name} » a été ajoutée à votre répertoire.",
+    "weak": {
+      "title": "Lignes les moins connues",
+      "hint": "Les variantes que vous oubliez le plus souvent ou que vous laissez attendre depuis le plus longtemps.",
+      "none": "Aucune ligne faible pour le moment, révisez d’abord quelques lignes."
+    },
+    "repertoire": {
+      "title": "Répertoire",
+      "none": "Aucune ligne pour le moment."
+    },
+    "add": {
+      "title": "Ajouter au répertoire",
+      "hint": "Choisissez la couleur avec laquelle vous jouerez cette ligne."
+    },
+    "addWhite": "Avec les Blancs",
+    "addBlack": "Avec les Noirs",
+    "review": {
+      "go": "Jouez la ligne de mémoire.",
+      "as": "Vous jouez les {colour}.",
+      "progress": "{n} sur {total}",
+      "next": "Suivant",
+      "stop": "Retour",
+      "done": "Révision terminée."
+    },
+    "doneTitle": {
+      "clean": "Ouverture terminée, parfait !",
+      "hinted": "Ouverture terminée, avec des indices",
+      "failed": "Mauvais coup: cette ouverture reviendra demain"
+    },
+    "result": {
+      "clean": "Retenue. Prochaine révision dans {d} j.",
+      "hinted": "Retenue avec de l’aide. Prochaine révision dans {d} j.",
+      "failed": "Oubliée: elle reviendra demain."
+    },
+    "recognition": {
+      "start": "Reconnaître l’ouverture",
+      "title": "Quelle est cette ouverture ?",
+      "hint": "Nommez l’ouverture d’après les coups joués.",
+      "right": "Correct !",
+      "wrong": "C’était {name} ({eco})."
+    },
+    "stress": {
+      "title": "Test de résistance du répertoire",
+      "intro": "Stockfish joue l’adversaire : à chaque moment où il peut dévier, il trouve des réponses sensées que votre répertoire ne couvre pas.",
+      "run": "Lancer le test",
+      "running": "Stockfish sonde votre répertoire…",
+      "needRepertoire": "Ajoutez d’abord quelques lignes à votre répertoire.",
+      "none": "Aucune réponse non couverte trouvée, votre répertoire tient bon sur ce test.",
+      "summary": "{n} réponses non couvertes trouvées, dont {danger} dangereuses pour vous.",
+      "danger": "Dangereuse",
+      "playable": "Jouable",
+      "detail": "Évaluation du moteur pour vous : {eval}. Styles d’adversaire qui la choisiraient : {styles}.",
+      "noStyle": "aucun en particulier",
+      "train": "S’entraîner sur cette variante",
+      "more": "{n} autres non affichées.",
+      "trainAs": "Entraînement ciblé, vous jouez les {colour} : trouvez les meilleurs coups du moteur.",
+      "result": {
+        "clean": "Vous avez trouvé la meilleure ligne.",
+        "hinted": "Terminé, avec des indices.",
+        "failed": "Ce n’est pas le choix du moteur, réessayez depuis la liste."
+      }
+    },
+    "notReviewed": "pas encore révisée"
+  },
+  "dna": {
+    "title": "Votre ADN échiquéen",
+    "empty": "Jouez et enregistrez d’abord quelques parties, votre profil de style est construit à partir d’elles.",
+    "noData": "données insuffisantes",
+    "needMore": "il faut plus de parties ({n} pour l’instant)",
+    "dim": {
+      "aggression": "Agressivité",
+      "tactics": "Tactique",
+      "defence": "Défense",
+      "strategy": "Stratégie",
+      "endgames": "Finales"
+    },
+    "label": {
+      "attacker": "Vous jouez en attaquant : captures et échecs arrivent tôt et souvent.",
+      "positional": "Vous jouez en joueur positionnel : de la patience dans les manœuvres plutôt que des coups d’éclat.",
+      "resilient": "Vous êtes résilient : vous marquez bien des points même après avoir pris du retard au matériel.",
+      "endgame": "Vous êtes un spécialiste des finales : vous convertissez bien quand l’échiquier se vide.",
+      "balanced": "Votre style est équilibré entre l’attaque et la manœuvre.",
+      "unknown": "Pas encore assez de parties pour décrire votre style."
+    },
+    "record": "{w} victoires, {d} nulles, {l} défaites en {n} parties ; longueur moyenne {plies} coups.",
+    "evolution": {
+      "title": "Évolution",
+      "need": "Jouez au moins deux séries de parties pour voir comment votre style évolue.",
+      "hint": "Chaque point correspond à une série d’environ {n} parties."
+    },
+    "habits": {
+      "title": "Habitudes",
+      "first": "Avec les Blancs, vous ouvrez par {mv} dans {n} parties sur {of}.",
+      "e4": "Avec les Noirs contre 1.e4, vous répondez {mv} dans {n} parties sur {of}.",
+      "early": "Parties perdues en moins de 15 coups : {n}."
+    },
+    "method": "Les scores sont de simples heuristiques calculées sur cet appareil à partir de vos parties enregistrées et de vos résultats aux problèmes, pas de moteur, pas de supposition : une dimension reste vide tant qu’elle ne repose pas sur assez de parties.",
+    "privacy": "Votre ADN d'échecs est calculé sur cet appareil à partir des parties que vous enregistrez et de vos résultats aux problèmes. Il n'est jamais envoyé ni comparé à personne."
+  },
+  "language": {
+    "choose": "Choisissez votre langue",
+    "chooseHint": "Les langues sont téléchargées une seule fois, puis fonctionnent hors ligne.",
+    "offlineHint": "Vous êtes hors ligne : seuls l’anglais et les langues déjà installées sont listés.",
+    "download": "télécharger",
+    "downloading": "Téléchargement…",
+    "failed": "Impossible d’installer la langue : {error}"
+  },
+  "backup": {
+    "title": "Sauvegarde et restauration",
+    "intro": "Un fichier .caissora contient vos parties, réglages, répertoire, progression aux problèmes et thèmes installés. Les jeux de données téléchargés n’en font pas partie.",
+    "create": "Créer une sauvegarde",
+    "fromFile": "Restaurer depuis un fichier…",
+    "restore": "Restaurer",
+    "confirm": "Remplacer mes données ?",
+    "none": "Aucune sauvegarde pour le moment.",
+    "where": "Enregistrée dans : {path}",
+    "created": "Sauvegarde enregistrée : {name} ({size}).",
+    "restored": "{n} éléments et {themes} thèmes restaurés. Rechargement…",
+    "tooLarge": "Ce fichier est trop volumineux pour être une sauvegarde."
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "Ouverture : {name} ({eco})",
+    "tone": {
+      "label": "Compagnon",
+      "coach": "Coach: explique",
+      "friend": "Ami: décontracté",
+      "brief": "Bref: peu de mots",
+      "off": "Désactivé"
+    },
+    "hint": "Les commentaires viennent de règles et de l’évaluation de Stockfish, sur cet appareil. Aucune IA en ligne n’intervient.",
+    "coach": {
+      "best": {
+        "0": "Excellent: c’est le genre de coup que le moteur apprécie aussi.",
+        "1": "Précis. Vous avez gardé l’équilibre de la position en votre faveur.",
+        "2": "Bien joué : précis et plein d’intention."
+      },
+      "good": {
+        "0": "Bon coup. Il y avait un peu mieux, mais rien d’inquiétant.",
+        "1": "Choix solide. Vous gardez la position sous contrôle.",
+        "2": "Raisonnable. Une petite amélioration était possible, mais le plan tient."
+      },
+      "inaccuracy": {
+        "0": "Une petite imprécision : vérifiez s’il n’existait pas une option plus active.",
+        "1": "Pas le plus précis. Demandez-vous ce que menace votre adversaire avant de jouer.",
+        "2": "Légèrement imprécis, la position est devenue un peu plus difficile."
+      },
+      "mistake": {
+        "0": "C’était une erreur. Avant chaque coup, listez les échecs, les captures et les menaces.",
+        "1": "Une vraie faute : l’évaluation a nettement bougé. Revoyez cette position après la partie.",
+        "2": "Attention: ce coup a donné de vraies chances à votre adversaire."
+      },
+      "blunder": {
+        "0": "C’est une grosse gaffe. Respirez ; cherchez maintenant la meilleure défense.",
+        "1": "Une grosse erreur, mais une partie n’est jamais finie avant la fin. Trouvez le coup le plus résistant.",
+        "2": "Aïe. Gardez cette position pour votre Autopsie de coup plus tard."
+      },
+      "status": {
+        "winning": "Vous êtes maintenant nettement mieux. Convertissez avec soin : échangez les pièces, évitez tout contre-jeu.",
+        "losing": "Vous êtes en difficulté. Cherchez des pièges, gardez les pièces sur l’échiquier et compliquez la tâche de votre adversaire.",
+        "equal": "La position s’est rééquilibrée.",
+        "mating": "Il y a un mat forcé en {n}. Calculez-le jusqu’au bout !",
+        "mated": "Attention : votre adversaire a un mat forcé en {n}."
+      },
+      "start": "Bienvenue. Jouez avec un plan : développez, contrôlez le centre, roquez.",
+      "won": "Félicitations ! Revoyez la partie pour voir où la victoire s’est décidée.",
+      "lost": "Chaque défaite est une leçon. Les Archives peuvent analyser cette partie pour vous.",
+      "draw": "Nulle: un partage équitable des points."
+    },
+    "friend": {
+      "best": {
+        "0": "Joli coup ! Un vrai délice.",
+        "1": "Oui ! C’est exactement ça.",
+        "2": "Ooh, beau coup. Vous êtes en feu."
+      },
+      "good": {
+        "0": "Du bon boulot.",
+        "1": "Pas mal du tout !",
+        "2": "Ça me va."
+      },
+      "inaccuracy": {
+        "0": "Hmm, un petit flottement là.",
+        "1": "Bof, sans doute pas le meilleur, rien de grave.",
+        "2": "J’aurais cherché quelque chose de plus tranchant."
+      },
+      "mistake": {
+        "0": "Oups: celui-là a fait un peu mal.",
+        "1": "Aïe aïe. Ça leur a donné une chance.",
+        "2": "Ah, une petite faute. Secouez-vous !"
+      },
+      "blunder": {
+        "0": "Aïe aïe aïe !! Respirez un coup. Cherchez la meilleure défense.",
+        "1": "Oh non. Bon: ça arrive à tout le monde. Battez-vous !",
+        "2": "C’était dur. Mais continuez, tout peut arriver."
+      },
+      "status": {
+        "winning": "Vous êtes complètement gagnant maintenant ! Ne précipitez rien.",
+        "losing": "Ça devient dur… mais faites-les suer.",
+        "equal": "On est de nouveau à égalité. C’est reparti !",
+        "mating": "Mat en {n} ! Vous le voyez ?",
+        "mated": "Attention: il y a un mat en {n} contre vous !"
+      },
+      "start": "C’est parti ! Amusez-vous et jouez votre partie.",
+      "won": "Vous avez réussi ! Super partie !",
+      "lost": "Beau combat. On regarde ce qui n’a pas marché ?",
+      "draw": "Nulle. Serrez-vous la main !"
+    },
+    "brief": {
+      "best": {
+        "0": "Meilleur.",
+        "1": "Précis.",
+        "2": "Fort."
+      },
+      "good": {
+        "0": "Bon.",
+        "1": "Correct.",
+        "2": "OK."
+      },
+      "inaccuracy": {
+        "0": "Imprécision.",
+        "1": "Imprécis.",
+        "2": "Léger faux pas."
+      },
+      "mistake": {
+        "0": "Erreur.",
+        "1": "Faute.",
+        "2": "Ça fait mal."
+      },
+      "blunder": {
+        "0": "Gaffe.",
+        "1": "Grave erreur.",
+        "2": "Énorme erreur."
+      },
+      "status": {
+        "winning": "Gagnant.",
+        "losing": "Perdant.",
+        "equal": "Égal.",
+        "mating": "Mat en {n}.",
+        "mated": "Maté en {n}."
+      },
+      "start": "Bonne chance.",
+      "won": "Gagné.",
+      "lost": "Perdu.",
+      "draw": "Nulle."
+    }
+  },
+  "scenario": {
+    "title": "Scénarios",
+    "intro": "Installez n’importe quelle position, choisissez votre couleur, l’adversaire, une pendule et un objectif, puis jouez-la, enregistrez-la ou partagez-la sous forme de code.",
+    "new": "Nouveau scénario",
+    "none": "Aucun scénario enregistré pour le moment.",
+    "import": "Importer un code",
+    "imported": "« {name} » importé.",
+    "play": "Jouer",
+    "edit": "Modifier",
+    "delete": "Supprimer le scénario",
+    "back": "Retour",
+    "retry": "Réessayer",
+    "full": "pleine puissance",
+    "name": "Nom",
+    "yourColor": "Vous jouez",
+    "opponent": "Adversaire",
+    "goalLabel": "Objectif",
+    "noteLabel": "Note",
+    "saved": "Scénario enregistré.",
+    "code": "Code du scénario",
+    "copied": "Code copié dans le presse-papiers.",
+    "copyManually": "Sélectionnez le code et copiez-le.",
+    "go": "Préparez-vous…",
+    "thinking": "L’adversaire réfléchit…",
+    "yourTurn": "À vous de jouer.",
+    "moves": "Vos coups : {n}",
+    "success": "Objectif atteint !",
+    "engineError": "Le moteur n’est pas disponible : {error}",
+    "fail": {
+      "lost": "Vous avez perdu cette fois. Réessayez !",
+      "drawn": "C’était nulle: l’objectif exigeait une victoire.",
+      "too_slow": "Trop lent : l’objectif imposait une limite de coups.",
+      "timeout": "Votre temps est écoulé."
+    },
+    "goal": {
+      "win": "Mettez votre adversaire échec et mat.",
+      "winWithin": "Mat en {n} coup(s) maximum.",
+      "survive": "Ne perdez pas pendant {n} coup(s).",
+      "kindWin": "Gagner",
+      "kindWinWithin": "Gagner en N coups",
+      "kindSurvive": "Survivre N coups"
+    },
+    "editor": {
+      "title": "Scénario",
+      "board": "Éditeur de position",
+      "palette": "Pièces",
+      "erase": "Effacer",
+      "valid": "La position est valide.",
+      "badFen": "Ce FEN n’a pas pu être lu.",
+      "toMove": "Trait à",
+      "whiteToMove": "Trait aux Blancs",
+      "blackToMove": "Trait aux Noirs",
+      "fullStrength": "Pleine puissance",
+      "clock": "Votre pendule",
+      "noClock": "Sans pendule",
+      "minutes": "{n} min",
+      "test": "Tester",
+      "save": "Enregistrer",
+      "share": "Partager le code",
+      "start": "Position de départ",
+      "kingsOnly": "Rois seulement"
+    }
+  },
+  "campaign": {
+    "title": "Campagnes",
+    "intro": "De courtes séries de chapitres. Terminez-en un pour débloquer le suivant.",
+    "chapterCount": "{done} chapitres sur {total}",
+    "locked": "Verrouillé: terminez d’abord le chapitre précédent.",
+    "start": "Commencer le chapitre",
+    "next": "Chapitre suivant",
+    "back": "Toutes les campagnes",
+    "chapter": "Chapitre {n}",
+    "goalHeader": "Votre mission",
+    "lesson": "À retenir",
+    "allDone": "Campagne terminée !",
+    "attempts": "{n} tentatives"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "Finales essentielles",
+      "summary": "Apprenez la technique qui transforme une finale gagnante en vraie victoire.",
+      "chapters": {
+        "queen": {
+          "title": "Roi et dame",
+          "task": "Mater avec la dame",
+          "intro": "Utilisez la dame pour couper le roi adverse, puis rapprochez votre propre roi. Attention au pat : ne laissez jamais le roi adverse sans coup légal, sauf si c’est mat.",
+          "done": "Mat de roi et dame : restreindre, approcher, mater, et toujours vérifier le pat d’abord."
+        },
+        "rook": {
+          "title": "Roi et tour",
+          "task": "Mater avec la tour",
+          "intro": "Coupez le roi adverse le long d’une rangée, puis utilisez votre roi pour le repousser pas à pas. La tour donne l’échec final le long du bord.",
+          "done": "Mat de roi et tour : réduisez la boîte pas à pas ; la tour ne se place jamais là où le roi peut l’attaquer."
+        },
+        "bishops": {
+          "title": "Deux fous",
+          "task": "Mater avec deux fous",
+          "intro": "Deux fous couvrent des diagonales voisines et poussent le roi vers un coin. Gardez-les côte à côte et faites venir votre roi à la rescousse.",
+          "done": "Deux fous peuvent forcer le mat, mais seulement dans le bon coin, soyez patient."
+        },
+        "lucena": {
+          "title": "La position de Lucena",
+          "task": "Construire le pont",
+          "intro": "Le pion est en septième rangée et votre roi est devant lui. Dégagez le roi de la route du pion en construisant un pont avec la tour sur la quatrième rangée.",
+          "done": "Lucena : tour sur la quatrième rangée, puis protégez votre roi des échecs."
+        },
+        "pawn": {
+          "title": "Dame contre pion",
+          "task": "Arrêter le pion",
+          "intro": "Un pion sur le point de se promouvoir est dangereux, mais votre dame peut utiliser des échecs pour attirer le roi adverse devant son propre pion. Ensuite, votre roi rattrape son retard.",
+          "done": "Les échecs qui forcent le roi sur une case inconfortable font gagner des temps."
+        }
+      }
+    },
+    "tactics": {
+      "title": "Motifs tactiques",
+      "summary": "Repérez les mats classiques et terminez la partie.",
+      "chapters": {
+        "backrank": {
+          "title": "Mat du couloir",
+          "task": "Trouver le mat",
+          "intro": "Un roi enfermé par ses propres pions n’a aucune case de fuite. Une tour ou une dame qui arrive sur la dernière rangée donne mat.",
+          "done": "Mat du couloir : pensez-y dès que le roi adverse n’a pas de case de respiration."
+        },
+        "scholar": {
+          "title": "La case faible f7",
+          "task": "Frapper en f7",
+          "intro": "Au début de la partie, f7 n’est gardée que par le roi. Une dame et un fou qui la visent peuvent mettre fin à la partie très vite.",
+          "done": "Ne laissez jamais f7 (ou f2) défendue par le seul roi."
+        },
+        "smothered": {
+          "title": "Mat étouffé",
+          "task": "Sacrifier pour étouffer",
+          "intro": "Le roi est entouré de ses propres pièces. Un échec de cavalier suffit, mais il faut d’abord sacrifier la dame pour attirer la tour en g8.",
+          "done": "Mat étouffé : ce sont les propres pièces du roi qui forment le piège."
+        },
+        "sacrifice": {
+          "title": "Attaque sur le roi",
+          "task": "Percer",
+          "intro": "Quand vos pièces visent le roi, un sacrifice qui ouvre la position gagne souvent de force. Comptez les attaquants et les défenseurs.",
+          "done": "Des pièces près du roi valent mieux que du matériel ailleurs, calculez d’abord les coups forcés."
+        }
+      }
+    },
+    "defence": {
+      "title": "Défense et conversion",
+      "summary": "Tenez ce qui est difficile et convertissez ce qui est facile.",
+      "chapters": {
+        "pawns": {
+          "title": "Tenir la forteresse",
+          "task": "Protégez vos pions",
+          "intro": "Cette finale de pions est équilibrée. Gardez votre roi actif, évitez de créer des faiblesses et ne vous précipitez pas.",
+          "done": "Dans une finale équilibrée, le plan le plus sûr est généralement de garder son roi actif."
+        },
+        "opposition": {
+          "title": "Lutter pour l’opposition",
+          "task": "Faire nulle par l’opposition",
+          "intro": "Vous êtes le défenseur, avec le roi devant le pion. Gardez l’opposition et restez devant le pion : l’attaquant ne peut pas progresser.",
+          "done": "L’opposition décide des finales de pions : c’est le camp qui n’a PAS le trait qui l’emporte."
+        },
+        "philidor": {
+          "title": "La défense Philidor",
+          "task": "Tenir la finale de tours",
+          "intro": "Gardez votre tour sur la sixième rangée jusqu’à ce que le pion avance, puis passez aux échecs par derrière.",
+          "done": "Philidor : tour sur la sixième rangée, puis échecs par derrière dès que le pion avance."
+        },
+        "convert": {
+          "title": "Convertir l’avantage",
+          "task": "Exploiter votre dame supplémentaire",
+          "intro": "Vous avez une dame d’avance. Développez, roquez et échangez les pièces ; ne tombez pas dans des pièges faciles.",
+          "done": "Quand on mène, on simplifie et on garde tout protégé."
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "Tournoi local",
+    "intro": "Un parcours contre des adversaires informatiques de force croissante et de styles différents. Une partie chacun, couleurs alternées, hors ligne. Les résultats sont enregistrés pour que vous puissiez reprendre plus tard.",
+    "defaultName": "Mon tournoi",
+    "opponents": "Nombre d’adversaires",
+    "eloStart": "Elo du premier adversaire",
+    "eloStep": "Augmentation d’Elo par adversaire",
+    "firstColor": "Votre couleur à la ronde 1",
+    "engineRange": "Ce moteur joue entre Elo {lo} et {hi} ; les valeurs en dehors sont ajustées.",
+    "create": "Créer le tournoi",
+    "none": "Aucun tournoi pour le moment.",
+    "progress": "{done} parties sur {total}",
+    "finished": "terminé",
+    "resume": "Reprendre",
+    "view": "Voir",
+    "delete": "Supprimer le tournoi",
+    "all": "Tous les tournois",
+    "record": "{w} victoires · {d} nulles · {l} défaites",
+    "performance": "Performance : {elo}",
+    "complete": "Tournoi terminé !",
+    "playRound": "Jouer la ronde {n}",
+    "starting": "Démarrage du moteur…",
+    "resign": "Abandonner",
+    "leave": "Quitter (partie non comptée)",
+    "continue": "Continuer",
+    "roundTitle": "Ronde {n} sur {total}",
+    "youWhite": "Vous jouez les Blancs.",
+    "youBlack": "Vous jouez les Noirs.",
+    "eloClamped": "Adversaire ajusté à Elo {elo} (la limite du moteur).",
+    "result": {
+      "win": "Vous avez gagné !",
+      "draw": "Nulle.",
+      "loss": "Vous avez perdu."
+    },
+    "why": {
+      "checkmate": "échec et mat",
+      "stalemate": "pat",
+      "insufficient_material": "matériel insuffisant",
+      "threefold_repetition": "triple répétition",
+      "fifty_move_rule": "règle des cinquante coups"
+    },
+    "col": {
+      "opponent": "Adversaire",
+      "style": "Style",
+      "color": "Couleur",
+      "result": "Résultat"
+    }
+  },
+  "spectate": {
+    "title": "Moteur contre moteur",
+    "watch": "Regarder les moteurs jouer",
+    "speed": "Vitesse",
+    "slow": "Lente",
+    "normal": "Normale",
+    "fast": "Rapide",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "restart": "Recommencer",
+    "result": {
+      "white": "Échec et mat : les Blancs gagnent.",
+      "black": "Échec et mat : les Noirs gagnent.",
+      "draw": "Nulle."
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "Dernier thème",
+      "bots": "Dernier pack de bots",
+      "botsText": "Des packs de bots arrivent bientôt.",
+      "themeText": "Des packs de bots arrivent bientôt.",
+      "open": "Voir sur Ko-fi"
+    }
+  },
+  "bots": {
+    "subtitle": "Adversaires des packs de bots (.ccbot) : chacun avec son visage, son niveau et son style.",
+    "empty": "Aucun pack de bots. Importez un fichier .ccbot.",
+    "import": "Importer un pack de bots",
+    "copyAi": "Copier le format pour une IA",
+    "copied": "Format copié. Collez-le à une IA pour configurer votre bot.",
+    "aiHint": "Un bot sur mesure ? Copiez le format, donnez-le à une IA et décrivez le joueur voulu, puis enregistrez le résultat en pack .ccbot.",
+    "remove": "Supprimer",
+    "removeConfirm": "Supprimer « {name} » ?",
+    "imported": "{name} importé : {n} bots.",
+    "importFailed": "Échec de l'importation du pack"
+  }
+}

@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "Italiano"
+  },
+  "app": {
+    "startFailed": "Impossibile avviare CaissoraChess: {error}",
+    "viewFailed": "Impossibile caricare questa sezione: {error}",
+    "dbRecovered": "Il file dei tuoi dati era danneggiato. L'ho messo da parte come {name} e ne ho creato uno nuovo.",
+    "dbTemporary": "Caissora non riesce a scrivere in {name}. In questa sessione le modifiche non verranno salvate.",
+    "dataNoticeTitle": "I tuoi dati",
+    "gotIt": "Ho capito"
+  },
+  "nav": {
+    "label": "Navigazione principale",
+    "play": "Gioca",
+    "training": "Allenamento",
+    "academy": "Accademia",
+    "themes": "Temi",
+    "settings": "Impostazioni",
+    "archive": "Archivio",
+    "bots": "Bot"
+  },
+  "common": {
+    "retry": "Riprova",
+    "cancel": "Annulla"
+  },
+  "board": {
+    "flip": "Ruota la scacchiera",
+    "view": {
+      "label": "Telecamera",
+      "reset": "Ripristina",
+      "top": "Alto",
+      "low": "Basso",
+      "hint": "Trascina la cornice o lo sfondo per ruotare e inclinare · rotellina o pizzico per lo zoom · doppio clic sullo sfondo per ripristinare",
+      "expand": "Espandi",
+      "collapse": "Chiudi"
+    }
+  },
+  "piece": {
+    "queen": "Donna",
+    "rook": "Torre",
+    "bishop": "Alfiere",
+    "knight": "Cavallo",
+    "pawn": "Pedone"
+  },
+  "replay": {
+    "start": "Inizio",
+    "first": "Prima mossa",
+    "prev": "Mossa precedente",
+    "next": "Mossa successiva",
+    "last": "Ultima mossa"
+  },
+  "play": {
+    "tab": {
+      "game": "Partita",
+      "archive": "Le mie partite",
+      "tournaments": "Tornei"
+    },
+    "moves": "Mosse",
+    "vsEngine": "Gioca contro Stockfish",
+    "engine": "Motore",
+    "you": "Tu",
+    "newGame": "Nuova partita",
+    "start": "Inizia la partita",
+    "resign": "Abbandona",
+    "offerDraw": "Proponi patta",
+    "undo": "Annulla mossa",
+    "engineStarting": "Avvio del motore…",
+    "pressNew": "Premi “Nuova partita” per cominciare.",
+    "strength": "Forza del motore",
+    "strengthElo": "Limitato a Elo {elo}",
+    "fullStrength": "Forza massima",
+    "eloNote": "Intervallo dichiarato dal motore: {min}–{max}. È un’impostazione del motore, non un punteggio ufficiale.",
+    "noEloSupport": "Questa versione del motore non permette di limitarne la forza.",
+    "color": "Il tuo colore",
+    "white": "Bianco",
+    "black": "Nero",
+    "random": "Casuale",
+    "timeControl": "Cadenza di gioco",
+    "minutes": "Minuti",
+    "increment": "Incremento (s)",
+    "tc": {
+      "bullet": "Bullet",
+      "blitz": "Blitz",
+      "rapid": "Rapid",
+      "classical": "Classica",
+      "unlimited": "Senza tempo",
+      "custom": "Personalizzata"
+    },
+    "promoteTitle": "Promuovi a",
+    "draw": "Patta",
+    "youWon": "Hai vinto",
+    "youLost": "Hai perso",
+    "result": {
+      "checkmate": "scacco matto",
+      "stalemate": "stallo",
+      "insufficient": "materiale insufficiente",
+      "fifty": "regola delle cinquanta mosse",
+      "threefold": "triplice ripetizione",
+      "resigned": "abbandono",
+      "timeout": "caduta della bandierina",
+      "agreed": "patta concordata"
+    },
+    "drawDeclined": "Il motore ha rifiutato la patta.",
+    "saveFailed": "Impossibile salvare la partita: {error}",
+    "adaptive": "Adatta la forza ai miei risultati",
+    "adaptiveNote": "Consigliato in base alle tue ultime partite: Elo {elo}",
+    "personality": {
+      "label": "Personalità dell’avversario",
+      "hint": "Il motore sceglie solo tra mosse poco costose; la personalità sceglie quella più adatta al suo carattere.",
+      "neutral": "Neutra (mossa migliore)",
+      "random": "Casuale a ogni partita",
+      "aggressive": "Aggressiva",
+      "defensive": "Difensiva",
+      "positional": "Posizionale",
+      "tactical": "Tattica",
+      "unpredictable": "Imprevedibile"
+    },
+    "reviewGame": "Rivedi la partita",
+    "weakNote": "Sotto 1320 Stockfish non riesce a limitarsi, quindi Caissora usa il metodo di indebolimento di Stockfish stesso con più mosse candidate. I livelli sono misurati con partite contro Stockfish a 1320 (scala di Stockfish, non chess.com o Lichess) e salgono a gradini.",
+    "bot": {
+      "label": "Bot avversario",
+      "none": "Motore standard"
+    },
+    "level": {
+      "title": "Quanto sei forte?",
+      "intro": "Scegli un livello di partenza. Lo puoi cambiare quando vuoi nelle impostazioni della partita. Se hai già un Elo, scrivilo qui sotto.",
+      "beginner": "Principiante",
+      "casual": "Giocatore occasionale",
+      "club": "Giocatore di circolo",
+      "strong": "Giocatore forte",
+      "custom": "Ho già un Elo",
+      "customHint": "Tra {min} e {max}",
+      "skip": "Salta",
+      "useCustom": "Usa il mio Elo"
+    }
+  },
+  "archive": {
+    "mine": "Le mie partite",
+    "empty": "Nessuna partita salvata, termina una partita in Gioca e comparirà qui.",
+    "pick": "Seleziona una partita per rivederla.",
+    "win": "Vittoria",
+    "loss": "Sconfitta",
+    "unfinished": "Incompleta",
+    "subtitle": "Partite celebri e dirette di tornei, con replay, analisi del motore e “e se…”.",
+    "tab": {
+      "historical": "Partite storiche",
+      "mine": "Le mie partite",
+      "dna": "DNA scacchistico"
+    },
+    "back": "Torna all’elenco",
+    "matches": "{n} partite",
+    "noMatch": "Nessuna partita corrisponde a questi filtri.",
+    "searchPlaceholder": "Giocatore o torneo",
+    "yearMin": "Dall’anno",
+    "yearMax": "All’anno",
+    "minElo": "Elo minimo (di uno dei due giocatori)",
+    "result": "Risultato",
+    "anyResult": "Qualsiasi risultato",
+    "source": "Fonte",
+    "allSources": "Tutte le fonti",
+    "licence": "Licenza",
+    "round": "Turno",
+    "original": "Partita originale su Lichess",
+    "sources": "Raccolte di partite",
+    "aboutTitle": "Che cos’è?",
+    "about": "Partite vere giocate da maestri e nei tornei di vertice. Clicca su una partita per rivederla mossa per mossa, farla analizzare al motore o provare un “e se…” da qualsiasi posizione.",
+    "aboutMore": "Sono incluse solo poche partite celebri. Per aggiungerne migliaia, usa “Aggiungi altre partite” a sinistra (scarica le partite di torneo di un mese alla volta).",
+    "whiteWins": "Vince il Bianco",
+    "blackWins": "Vince il Nero",
+    "drawn": "Patta",
+    "unknownResult": "Incompleta",
+    "moves": "mosse",
+    "broadcasts": "Dirette dei tornei su Lichess",
+    "gamesCount": "{n} partite",
+    "manage": "Mostra i {n} file installati",
+    "addMore": "Aggiungi altre partite",
+    "broadcastText": "Partite di torneo da Lichess Broadcasts (CC BY-SA 4.0): un file al mese, da 1 a 30 MB. Le partite vengono verificate mossa per mossa e il file originale resta intatto.",
+    "month": "Mese",
+    "download": "Scarica",
+    "imported": "{month}: {games} partite importate ({skipped} scartate perché non valide o non di scacchi standard)."
+  },
+  "training": {
+    "subtitle": "Esercitati con le aperture e risolvi problemi: tutto funziona su questo dispositivo.",
+    "openings": "Esplora aperture",
+    "puzzles": "Problemi",
+    "memory": "Memoria delle aperture",
+    "help": {
+      "openings": "Sfoglia migliaia di aperture con il loro nome, guarda le mosse sulla scacchiera ed esercitati a giocarle.",
+      "memory": "Ripasso a intervalli ravvicinati delle aperture salvate: l’app te le richiede poco prima che tu le dimentichi.",
+      "puzzles": "Problemi tattici tratti da partite reali, filtrabili per tema e difficoltà."
+    }
+  },
+  "openings": {
+    "preparing": "Preparazione del database delle aperture…",
+    "downloading": "Download delle aperture… {kb} KB",
+    "failed": "Impossibile preparare il database delle aperture: {error}",
+    "searchPlaceholder": "Cerca per nome o codice ECO",
+    "savedOnly": "Solo salvate",
+    "noResults": "Nessuna apertura corrisponde alla ricerca.",
+    "noSaved": "Non hai aperture salvate.",
+    "pick": "Seleziona un’apertura per vederne la linea.",
+    "save": "Salva nella libreria",
+    "remove": "Rimuovi dalla libreria",
+    "practice": {
+      "title": "Esercitati su questa apertura",
+      "guided": "Esercizio guidato",
+      "recall": "Esercizio a memoria",
+      "go": "Tocca a te.",
+      "hint": "Mostra suggerimento",
+      "correct": "Esatto: è la mossa di teoria.",
+      "illegal": "Questa mossa non è legale.",
+      "deviation": "Mossa legale, ma fuori da questa linea. La linea prosegue con {move}.",
+      "complete": "Linea completata.",
+      "doneTitle": "Apertura completata!",
+      "doneText": "Hai giocato tutta la linea {name} senza errori.",
+      "again": "Ripeti l’esercizio",
+      "notBook": "Non è la mossa di teoria"
+    }
+  },
+  "academy": {
+    "subtitle": "{done} lezioni completate su {total}.",
+    "completed": "Completata",
+    "steps": "{n} passi",
+    "back": "Lezioni",
+    "next": "Avanti",
+    "finish": "Termina la lezione",
+    "correct": "Esatto!",
+    "tryAgain": "Non proprio: riprova.",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "Le basi dello scacco matto",
+        "summary": "Dai matto con una torre e con una donna.",
+        "s1": "Lo scacco matto pone fine alla partita: il re è sotto scacco e non può né fuggire, né ripararsi, né catturare il pezzo che attacca.",
+        "s2": "Questo è un matto di corridoio. La torre dà scacco lungo la prima traversa e il re nero è intrappolato dietro i suoi pedoni.",
+        "s3": "Tocca a te: il re nero è bloccato dai suoi pedoni. Trova lo scacco matto in una mossa.",
+        "s4": "Re e donna lavorano insieme. Trova la mossa che dà scacco al re senza che questo possa catturare la donna."
+      },
+      "forks": {
+        "title": "Le forchette",
+        "summary": "Attacca due pezzi contemporaneamente con un cavallo.",
+        "s1": "La forchetta è una mossa che attacca due o più pezzi avversari. I cavalli sono perfetti per questo, perché saltano.",
+        "s2": "Il cavallo in f7 dà scacco al re e attacca la donna nello stesso momento. Il Nero deve salvare il re, poi il Bianco cattura la donna.",
+        "s3": "Trova la mossa di cavallo che attacca sia il re sia la donna."
+      },
+      "opening-principles": {
+        "title": "I princìpi dell’apertura",
+        "summary": "Controlla il centro e sviluppa i tuoi pezzi.",
+        "s1": "Nell’apertura lotta per il centro, sviluppa cavalli e alfieri e metti il re al sicuro.",
+        "s2": "Gioca una buona prima mossa che lotti per il centro o sviluppi un pezzo.",
+        "s3": "Il Nero ha conquistato spazio al centro. Sviluppa un cavallo verso il centro.",
+        "s4": "Ben fatto. Ricorda: centro, sviluppo, sicurezza del re."
+      },
+      "pawns": {
+        "title": "I pedoni",
+        "summary": "Come muovono, catturano e promuovono i pedoni.",
+        "s1": "I pedoni avanzano di una casella, o di due dalla posizione iniziale. Catturano in diagonale, una casella avanti. Un pedone che arriva all'ultima traversa diventa donna (o un altro pezzo).",
+        "s2": "Cattura il pedone nero con il tuo pedone. I pedoni catturano in diagonale.",
+        "s3": "Porta il pedone sull'ultima traversa e promuovilo a donna."
+      },
+      "rook-bishop": {
+        "title": "Torre e alfiere",
+        "summary": "Linee rette e diagonali.",
+        "s1": "La torre si muove in linea retta sulle traverse e sulle colonne. L'alfiere si muove in diagonale e resta sempre sullo stesso colore di casella. Nessuno dei due può saltare altri pezzi.",
+        "s2": "Il pedone nero non è difeso. Catturalo con la torre.",
+        "s3": "Cattura il cavallo con l'alfiere lungo la diagonale."
+      },
+      "knight": {
+        "title": "Il cavallo",
+        "summary": "L'unico pezzo che salta.",
+        "s1": "Il cavallo si muove a L: due caselle in una direzione e una di lato. È l'unico pezzo che può saltare gli altri.",
+        "s2": "Cattura il pedone con il cavallo e nota che dà anche scacco."
+      },
+      "queen": {
+        "title": "La donna",
+        "summary": "Torre e alfiere insieme.",
+        "s1": "La donna è il pezzo più forte. Si muove come una torre e un alfiere insieme: quante caselle vuoi in linea retta o in diagonale.",
+        "s2": "Prendi il pedone in c3 con la donna, muovendola lungo la diagonale."
+      },
+      "castling": {
+        "title": "L'arrocco",
+        "summary": "Sicurezza per il re, attività per la torre.",
+        "s1": "L'arrocco sposta il re di due caselle verso una torre, e la torre salta dall'altra parte del re. Si può fare solo se né il re né la torre si sono mossi, le caselle tra loro sono libere e il re non è sotto scacco né attraversa una casella attaccata.",
+        "s2": "Arrocca corto: muovi il re di due caselle verso la torre in h1."
+      },
+      "en-passant": {
+        "title": "La presa en passant",
+        "summary": "La cattura speciale del pedone.",
+        "s1": "Se un pedone avanza di due caselle e si ferma accanto a un pedone avversario, quest'ultimo può catturarlo come se avesse mosso di una sola casella. Va fatto subito, altrimenti l'occasione sparisce.",
+        "s2": "Il Nero ha appena giocato d7-d5. Cattura il pedone en passant."
+      },
+      "hanging": {
+        "title": "Pezzi regalati",
+        "summary": "Cerca i pezzi che nessuno difende.",
+        "s1": "Prima di ogni mossa chiediti: cosa è attaccato e cosa non è difeso? Un pezzo attaccato e non difeso si prende gratis.",
+        "s2": "Il Nero ha lasciato la donna senza difesa. Prendila."
+      },
+      "pins": {
+        "title": "Le inchiodature",
+        "summary": "Un pezzo che non può muoversi.",
+        "s1": "L'inchiodatura attacca un pezzo che ha dietro qualcosa di più prezioso. Se dietro c'è il re, il pezzo inchiodato non può muoversi.",
+        "s2": "Inchioda il cavallo al re nero con il tuo alfiere."
+      },
+      "discovered": {
+        "title": "Gli attacchi di scoperta",
+        "summary": "Muovi un pezzo, attacca con un altro.",
+        "s1": "Un attacco di scoperta nasce quando sposti un pezzo e scopri l'attacco del pezzo che sta dietro. Se l'attacco scoperto è uno scacco, il pezzo che si muove ha le mani libere.",
+        "s2": "Cattura la donna con il cavallo. La torre darà scacco sulla colonna e."
+      },
+      "mate-in-one": {
+        "title": "Matto in una mossa",
+        "summary": "Due torri e la scala.",
+        "s1": "Due torri spingono il re al bordo. Una torre taglia una traversa, l'altra dà scacco sulla successiva.",
+        "s2": "Trova lo scacco matto in una mossa."
+      },
+      "stalemate": {
+        "title": "Lo stallo",
+        "summary": "La patta da evitare.",
+        "s1": "Se chi deve muovere non ha mosse legali e non è sotto scacco, la partita è patta per stallo. Quando stai vincendo, controlla sempre che l'avversario abbia ancora una mossa, a meno che tu non dia matto.",
+        "s2": "Trova lo scacco matto, ma attenzione: quasi tutte le mosse di donna qui sono stallo."
+      },
+      "skewer": {
+        "title": "Infilata",
+        "summary": "Attacca un pezzo di valore e vinci quello che c'è dietro.",
+        "s1": "Lo schiacciamento è una inchiodatura al contrario: attacchi un pezzo di valore su una linea, deve spostarsi, e catturi quello che gli stava dietro. Torri, alfieri e donne lo fanno lungo le linee.",
+        "s3": "Dai scacco al re lungo la colonna così che la donna dietro cada."
+      },
+      "double-attack": {
+        "title": "Doppio attacco",
+        "summary": "Una mossa, due minacce: l'avversario ne può parare una sola.",
+        "s1": "Un doppio attacco fa due minacce insieme. La donna è il pezzo ideale perché attacca in tutte le direzioni. Cerca mosse che danno scacco e attaccano un altro pezzo nello stesso momento.",
+        "s2": "Dai scacco al re e attacca la torre nello stesso momento."
+      },
+      "back-rank": {
+        "title": "Matto dell'ultima traversa",
+        "summary": "Un re chiuso dietro ai suoi pedoni è una facile preda per una torre.",
+        "s1": "Se un re non ha caselle di fuga perché i suoi pedoni bloccano la seconda traversa, uno scacco di torre o donna sull'ultima traversa può essere matto. Nelle tue partite crea una finestra (luft).",
+        "s2": "Dai matto sull'ultima traversa.",
+        "s3": "Cattura la torre dando scacco. È matto?"
+      },
+      "smothered-mate": {
+        "title": "Matto soffocato",
+        "summary": "Un cavallo dà matto a un re circondato dai suoi pezzi.",
+        "s1": "Il cavallo è l'unico pezzo che salta. Quando il re è chiuso dai suoi stessi pezzi, uno scacco di cavallo può essere matto. Si chiama matto soffocato.",
+        "s2": "Trova il matto soffocato col cavallo."
+      },
+      "ladder-mate": {
+        "title": "Matto con due torri",
+        "summary": "Due torri spingono il re al bordo una traversa alla volta.",
+        "s1": "Con due torri puoi dare matto a scala: una torre taglia una traversa, l'altra dà scacco, e si sale lungo la scacchiera. Non mettere mai una torre dove il re può catturarla.",
+        "s2": "Matto in una mossa con l'altra torre.",
+        "s3": "Taglia il re spostando una torre sulla traversa giusta, in sicurezza."
+      },
+      "queen-mate": {
+        "title": "Matto con re e donna",
+        "summary": "Vinci con la donna restringendo lo spazio del re.",
+        "s1": "Con re e donna contro il solo re, avvicina il tuo re. Una donna a distanza di cavallo dal re avversario lo limita senza rischio di stallo. Controlla sempre che l'avversario abbia una mossa legale prima di muovere.",
+        "s2": "Matto in una mossa.",
+        "s3": "Evita lo stallo. Quale mossa di donna limita il re e gli lascia una mossa?"
+      },
+      "opposition": {
+        "title": "Opposizione",
+        "summary": "I re si fronteggiano: chi deve muovere cede.",
+        "s1": "I re non possono mai toccarsi. Quando si fronteggiano con una casa in mezzo, chi deve muovere deve farsi da parte. È l'opposizione, e decide la maggior parte dei finali di re e pedoni.",
+        "s2": "Porta il re accanto al pedone così potrà avanzare in sicurezza."
+      },
+      "square-rule": {
+        "title": "Regola del quadrato",
+        "summary": "Il re riesce a fermare il pedone passato? Disegna un quadrato.",
+        "s1": "Per sapere se il re riesce a fermare un pedone passato, immagina un quadrato dal pedone alla traversa di promozione. Se il re può entrare nel quadrato, lo ferma. Se no, il pedone promuove.",
+        "s2": "Il re nero è fuori dal quadrato. Spingi il pedone."
+      },
+      "pin-win": {
+        "title": "Vincere un pezzo inchiodato",
+        "summary": "Attacca più volte un pezzo inchiodato.",
+        "s1": "Un pezzo inchiodato non può muoversi senza scoprire qualcosa di più prezioso. Aggiungi attaccanti e vincilo. Il pedone è un ottimo attaccante perché vale poco.",
+        "s2": "Il cavallo è inchiodato al re. Attaccalo con un pedone."
+      },
+      "center-control": {
+        "title": "Controlla il centro",
+        "summary": "Pedoni e pezzi al centro vedono più scacchiera.",
+        "s1": "Le quattro case centrali (d4, e4, d5, e5) danno ai pezzi la massima libertà. Comincia con una spinta di pedone centrale.",
+        "s2": "Gioca una buona prima mossa."
+      },
+      "develop": {
+        "title": "Sviluppa i pezzi",
+        "summary": "Porta fuori i pezzi prima di attaccare.",
+        "s1": "Ogni mossa dell'apertura dovrebbe portare in gioco un pezzo. Prima i cavalli, poi gli alfieri; evita di muovere due volte lo stesso pezzo o di uscire presto con la donna.",
+        "s2": "Sviluppa un pezzo."
+      },
+      "scholars-mate": {
+        "title": "Matto del barbiere",
+        "summary": "La trappola più veloce, e come evitarla.",
+        "s1": "Donna e alfiere attaccano f7 (o f2) insieme. Contro i principianti funziona. Se ci si difende bene l'attaccante perde tempo. Difendi f7 per tempo.",
+        "s2": "Concludi il matto del barbiere.",
+        "s3": "Sei il Nero. Ferma la minaccia su f7."
+      },
+      "fools-mate": {
+        "title": "Matto dell'imbecille",
+        "summary": "La partita più breve, e una lezione sulla diagonale del re.",
+        "s1": "Dopo 1.f3 e5 2.g4 la donna nera trova matto in h4. Aprire la diagonale del proprio re è pericoloso. Tieni d'occhio le diagonali del re.",
+        "s2": "Muove il Nero: matto."
+      },
+      "safe-move": {
+        "title": "Controlla prima di muovere",
+        "summary": "Scacchi, catture, minacce: l'abitudine che evita le sviste.",
+        "s1": "Prima di ogni mossa fatti tre domande. Cosa minaccia l'avversario? Il mio pezzo è al sicuro sulla casa dove lo porto? Posso catturare qualcosa gratis? La maggior parte delle sconfitte dei principianti è un pezzo lasciato in presa.",
+        "s2": "La donna non è difesa. Catturala."
+      },
+      "piece-values": {
+        "title": "Valore dei pezzi",
+        "summary": "Pedone 1, cavallo 3, alfiere 3, torre 5, donna 9.",
+        "s1": "Usa i punti per valutare gli scambi: pedone 1, cavallo 3, alfiere 3, torre 5, donna 9. Una torre per un cavallo e un pedone è una perdita. Scambia quando sei in vantaggio e evitalo quando sei sotto. Due alfieri insieme valgono un po' di più.",
+        "s2": "Cattura la torre con l'alfiere. Alfiere (3) per torre (5) guadagna materiale."
+      },
+      "pawn-structure": {
+        "title": "Struttura pedonale",
+        "summary": "Pedoni doppiati, isolati e passati.",
+        "s1": "I pedoni non tornano indietro, quindi la loro struttura è un fatto duraturo. Pedoni doppiati (due sulla stessa colonna) e isolati (nessun pedone amico sulle colonne vicine) sono deboli. Un pedone passato (nessun pedone avversario davanti o di fianco) è una forza: spingilo.",
+        "s2": "Il pedone è passato. Spingilo."
+      },
+      "draws": {
+        "title": "Come si pareggia",
+        "summary": "Stallo, ripetizione, cinquanta mosse e posizioni morte.",
+        "s1": "Una partita è patta per accordo, per stallo (nessuna mossa legale e non sotto scacco), per triplice ripetizione, per la regola delle cinquanta mosse (cinquanta mosse senza catture o mosse di pedone), o quando nessuno può più vincere, come re contro re. Imparali per usarli quando sei in svantaggio.",
+        "s2": "Questo è stallo: il Nero non è sotto scacco ma non ha mosse legali. È patta."
+      },
+      "discovered-check": {
+        "title": "Scacco di scoperta",
+        "summary": "Muovi un pezzo e un altro dà scacco.",
+        "s1": "In uno scacco di scoperta sposti un pezzo che bloccava una torre, un alfiere o una donna dietro di lui. Il pezzo mosso può attaccare qualcos'altro nello stesso momento, e l'avversario non può parare tutto.",
+        "s2": "Muovi il cavallo con uno scacco di scoperta che vince anche la donna."
+      },
+      "mate-in-two": {
+        "title": "Matto in due",
+        "summary": "Pianifica due mosse: scacco, poi matto.",
+        "s1": "Un matto in due significa che muovi, l'avversario risponde e poi dai matto, qualunque cosa faccia. Guarda prima le mosse forzanti: scacchi che lasciano poche risposte.",
+        "s2": "Il Bianco dà matto in due. Trova la prima mossa, uno scacco che lascia al re una sola via di fuga."
+      }
+    },
+    "tab": {
+      "lessons": "Lezioni",
+      "scenarios": "Scenari",
+      "campaigns": "Campagne"
+    },
+    "yourMove": "Tocca a te, giochi con il {side}. Tocca un pezzo, poi la casella dove vuoi muoverlo.",
+    "hint": "Mostra un suggerimento"
+  },
+  "themes": {
+    "subtitle": "Scacchiera e pezzi sono indipendenti: abbina qualsiasi scacchiera a qualsiasi set di pezzi. I temi sono semplici file che puoi importare.",
+    "tab": {
+      "gallery": "Galleria",
+      "create": "Crea"
+    },
+    "import": "Importa tema",
+    "dropHint": "oppure trascina un file .cctheme in un punto qualsiasi di questa pagina",
+    "installed": "Tema “{name}” installato",
+    "importFailed": "Impossibile installare questo tema",
+    "nowUsing": "In uso ora",
+    "nowBoard": "Scacchiera",
+    "nowPieces": "Pezzi",
+    "demo": "Avvia la demo delle animazioni",
+    "demoHint": "Mosse, catture ed effetti seguono il tema selezionato.",
+    "hoverHint": "Passa il cursore su una scheda per vederne le animazioni.",
+    "filter": {
+      "all": "Tutti",
+      "complete": "Scacchiera + pezzi",
+      "boards": "Scacchiere",
+      "pieces": "Pezzi",
+      "imported": "Importati"
+    },
+    "use": "Usa questo tema",
+    "useBoard": "Usa come scacchiera",
+    "usePieces": "Usa come pezzi",
+    "inUse": "In uso",
+    "boardInUse": "Scacchiera in uso",
+    "piecesInUse": "Pezzi in uso",
+    "remove": "Rimuovi",
+    "removeTitle": "Rimuovere il tema?",
+    "removeBody": "“{name}” verrà eliminato da questo dispositivo. Le tue partite non saranno toccate.",
+    "removed": "Tema rimosso",
+    "by": "di {author}",
+    "license": "Licenza: {license}",
+    "empty": "Nessun tema corrisponde a questo filtro.",
+    "badge": {
+      "board": "Scacchiera",
+      "pieces": "Pezzi",
+      "tilt": "Vista 3D",
+      "animated": "Animato",
+      "hd": "Texture HD",
+      "imported": "Importato"
+    },
+    "studio": {
+      "warnTitle": "Uno strumento semplice, di proposito",
+      "warnBody": "Questo studio crea temi di scacchiera a partire da colori, sfumature, texture personali ed effetti integrati. Non è il modo migliore per realizzare temi e non può creare modelli 3D dei pezzi, pezzi animati o pezzi renderizzati: per quelli servono un editor di testo per theme.json e programmi grafici come Blender. Usalo per iniziare e per imparare il formato.",
+      "previewNote": "L’anteprima usa i tuoi pezzi attuali.",
+      "identity": "Identità",
+      "name": "Nome",
+      "id": "ID del tema",
+      "author": "Autore",
+      "license": "Licenza",
+      "description": "Descrizione",
+      "squares": "Case",
+      "light": "Case chiare",
+      "dark": "Case scure",
+      "lightTex": "Texture case chiare",
+      "darkTex": "Texture case scure",
+      "chooseImage": "Scegli immagine",
+      "clearImage": "Rimuovi immagine",
+      "gloss": "Lucentezza",
+      "bevel": "Smussatura",
+      "grid": "Linee della griglia luminose",
+      "gridColor": "Colore della griglia",
+      "frame": "Cornice",
+      "frameWidth": "Larghezza della cornice",
+      "frameColor": "Colore della cornice",
+      "frameTex": "Texture della cornice",
+      "glow": "Cornice luminosa",
+      "glowColor": "Colore del bagliore",
+      "scene": "Scena",
+      "bg1": "Sfondo al centro",
+      "bg2": "Sfondo ai bordi",
+      "tilt": "Inclinazione 3D",
+      "highlights": "Evidenziazioni",
+      "hlStyle": "Stile",
+      "hlFill": "Riempimento",
+      "hlRing": "Anello",
+      "hlGlow": "Bagliore",
+      "hlLast": "Ultima mossa",
+      "hlSel": "Casa selezionata",
+      "effects": "Effetti",
+      "particles": "Particelle",
+      "pNone": "Nessuna",
+      "pSnow": "Neve",
+      "pEmbers": "Braci",
+      "pSparkles": "Scintille",
+      "sweep": "Riflesso di luce",
+      "vignette": "Vignettatura",
+      "install": "Installa e usa come scacchiera",
+      "download": "Scarica .cctheme",
+      "needName": "Prima dai un nome al tema e un ID valido (lettere minuscole, cifre, trattini).",
+      "bigImage": "Questa immagine supera i 6 MB.",
+      "installedOk": "Installato e in uso.",
+      "guideTitle": "Come funzionano i temi",
+      "guideFormat": "Un tema è un file .cctheme: un archivio ZIP con un theme.json nella radice e delle immagini (png, webp, jpg, svg). È puramente dichiarativo: nessun codice di alcun tipo. Tutto viene convalidato all’importazione: campi sconosciuti, valori fuori intervallo, percorsi non sicuri, immagini false e file troppo grandi vengono respinti con un messaggio preciso.",
+      "guideFieldsTitle": "Campi principali di theme.json (formato 1)",
+      "guideFields": "format (deve essere 1), id, name, version (1.0.0), author, license, description. Poi board e/o pieces.\nboard.view.tilt: inclinazione della camera in gradi (0 = vista dall’alto; sopra lo 0 l’app mostra una vera scena 3D). board.lighting: esposizione, environment (riflessi), colori della luce principale e di riempimento. board.scene: sfondo. board.frame: larghezza in case, vernice, smussatura, bagliore. board.squares.light / dark: colore, sfumatura o texture, più gloss, bevel, grid. board.highlights: stile fill / ring / glow e colori. board.ambient: sweep, particles, vignette.\npieces.model: pezzi Staunton 3D con materiali per il bianco e per il nero. Oppure pieces.source: sprite d’immagine con un modello di percorso contenente {piece} (wK, bQ…) e facoltativamente {res} (1x, 2x, 4x), più baseSize, scale, anchor, offsetY, frames. Entrambi i tipi accettano shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) e capture (fade / burst / shatter / dissolve).",
+      "guide3dTitle": "Come creare un tema 3D (lo studio non può)",
+      "guide3d": "Il vero 3D è integrato: quando un tema usa pieces.model, o la scacchiera ha un’inclinazione superiore a 0, l’app mostra una vera scena WebGL con camera prospettica, luci, ombre e riflessi.\n1. Pezzi procedurali. In theme.json imposta pieces.model su un oggetto con stile staunton, un materiale per il bianco e uno per il nero, e una scala facoltativa. Un materiale accetta color, metalness, roughness, clearcoat, transmission (vetro), ior, emissive, emissiveIntensity e opacity. Oro lucido: metalness 1, roughness 0.2. Vetro: transmission 0.9, roughness 0.05. Avorio: roughness 0.3, clearcoat 0.6.\n2. Scena. board.view.tilt (da 0 a 65 gradi) stabilisce quanto la camera si inclina rispetto alla vista dall’alto. board.lighting imposta esposizione, riflessi e colori della luce principale e di riempimento. Case, cornice e lucentezza dipendono da ciò che fornisci: disegna due texture di case senza giunzioni a 1024 px (case chiare e scure) e una per la cornice.\n3. Animazione: pieces.idle, pieces.motion (slide, arc o hop, con scia e anelli d’impatto), pieces.capture (fade, burst, shatter, dissolve), board.ambient (particelle, riflesso di luce) e board.frame.glow.\n4. I tuoi pezzi modellati (Blender o qualsiasi programma 3D): renderizza i 12 pezzi come immagini trasparenti da un’unica camera a 1024, 512 e 256 px in pieces/4x, pieces/2x e pieces/1x, chiamandoli wP, wN, wB, wR, wQ, wK, bP … bK. Imposta pieces.source su pieces/{res}/{piece}.webp, resolutions su [\"1x\",\"2x\",\"4x\"], baseSize su 256 e anchor.y sul punto in cui poggia la base nell’immagine. Non includere l’ombra nell’immagine. Nella scena 3D i pezzi stanno in piedi come cartelloni con un’ombra morbida. Per i pezzi animati renderizza una striscia orizzontale di fotogrammi per pezzo e imposta pieces.frames e pieces.idle.style su frames.\n5. Comprimi in ZIP il contenuto della cartella (theme.json nella radice dell’archivio, non dentro una sottocartella), rinomina il file in .cctheme e importalo. Se qualcosa non va, l’importazione ti dice esattamente cosa.\nLimiti: 64 MB per archivio, immagini fino a 8192 px e 36 megapixel, solo png / webp / jpg / svg. Le mesh 3D personalizzate (glTF) e gli shader non fanno parte del formato 1: un caricatore di mesh richiede una propria verifica di sicurezza, quindi oggi sono accettati solo il modello Staunton procedurale e gli sprite."
+    }
+  },
+  "settings": {
+    "appearance": "Aspetto",
+    "colorMode": "Modalità colore",
+    "modeSystem": "Segui il sistema",
+    "modeLight": "Chiara",
+    "modeDark": "Scura",
+    "accent": "Colore di risalto",
+    "reduceMotion": "Riduci movimento ed effetti",
+    "qualityLabel": "Qualità grafica",
+    "qualityAuto": "Automatica",
+    "qualityHigh": "Alta",
+    "qualityLow": "Bassa (risparmia memoria e batteria)",
+    "qualityHint": "Limita la densità di pixel della scacchiera.",
+    "language": "Lingua",
+    "languageHint": "Attuale: {current}. Lingua del sistema: {system}. Le traduzioni non sono ancora installate; viene usato l’inglese.",
+    "game": "Partita",
+    "defaultTc": "Cadenza di gioco predefinita",
+    "allowUndo": "Consenti di annullare le mosse",
+    "about": "Informazioni",
+    "aboutText": "CaissoraChess è gratuita, senza pubblicità e conserva i tuoi dati su questo dispositivo.",
+    "viewMode": "Vista della scacchiera",
+    "viewAuto": "Segui il tema (2D o 3D)",
+    "view2d": "Sempre 2D piatta",
+    "viewHint": "Il 2D piatto è più leggero per la batteria e per le schede grafiche datate. I pezzi solo 3D vengono sostituiti dal set classico.",
+    "languageOnline": "Le lingue contrassegnate da “scarica” vengono scaricate una sola volta dal repository del progetto, poi funzionano offline.",
+    "languageOffline": "Sei offline: sono elencate solo le lingue installate.",
+    "data": {
+      "title": "I tuoi dati",
+      "local": "Tutto ciò che crei resta su questo dispositivo: partite, analisi, risultati dei problemi, impostazioni e temi importati. Nessun account, nessuna pubblicità, nessun tracciamento.",
+      "network": "L'app si collega a internet solo quando lo chiedi: scaricare problemi, aperture o lingue. Non viene inviato nulla su di te.",
+      "backup": "Il backup ti permette di tenere una copia o passare a un altro dispositivo."
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "Risolvi",
+      "browse": "Sfoglia",
+      "library": "Libreria",
+      "stats": "Statistiche"
+    },
+    "noneTitle": "Nessun problema scaricato",
+    "noneText": "I puzzle arrivano dal database di Lichess. Scaricane alcuni dalla Libreria e funzionano offline.",
+    "openLibrary": "Apri la Libreria",
+    "ratingMin": "Punteggio min.",
+    "ratingMax": "Punteggio max.",
+    "addTheme": "Aggiungi un tema…",
+    "removeFilter": "Rimuovi questo filtro",
+    "openingTag": "Tag dell’apertura (es. Sicilian_Defense)",
+    "savedOnly": "Solo salvati",
+    "unsolvedOnly": "Non ancora risolti",
+    "matches": "{n} problemi corrispondenti",
+    "noMatch": "Nessun problema nei blocchi scaricati corrisponde a questi filtri.",
+    "pick": "Premi “Problema successivo” per cominciare.",
+    "rating": "Punteggio {n}",
+    "opponentMoves": "L’avversario gioca…",
+    "yourMoveWhite": "Tocca a te: muove il Bianco.",
+    "yourMoveBlack": "Tocca a te: muove il Nero.",
+    "correct": "Esatto! Continua così.",
+    "wrong": "Non è la mossa giusta. Riprova.",
+    "illegal": "Questa mossa non è legale.",
+    "solved": "Risolto! 🎉",
+    "gaveUp": "Ecco la soluzione.",
+    "next": "Problema successivo",
+    "hint": "Suggerimento",
+    "giveUp": "Mostra la soluzione",
+    "save": "Salva il problema",
+    "unsave": "Rimuovi dai salvati",
+    "loadMore": "Carica altri",
+    "libraryTitle": "Libreria dei problemi",
+    "libraryText": "{total} puzzle su questo dispositivo.",
+    "download": "Scarica",
+    "imported": "{rows} puzzle aggiunti.",
+    "stat": {
+      "attempts": "Tentativi",
+      "solved": "Risolti",
+      "clean": "Risolti senza errori",
+      "streak": "Serie attuale",
+      "avgTime": "Tempo medio",
+      "recentRating": "Punteggio dei problemi risolti di recente",
+      "saved": "Problemi salvati",
+      "byTheme": "Per tema",
+      "empty": "Risolvi qualche problema per vedere le tue statistiche."
+    },
+    "theme": {
+      "advancedPawn": "Pedone avanzato",
+      "advantage": "Vantaggio",
+      "anastasiaMate": "Matto di Anastasia",
+      "arabianMate": "Matto arabo",
+      "attackingF2F7": "Attacco su f2/f7",
+      "attraction": "Attrazione",
+      "backRankMate": "Matto di corridoio",
+      "balestraMate": "Matto di Balestra",
+      "bishopEndgame": "Finale di alfieri",
+      "blindSwineMate": "Matto dei porci ciechi",
+      "bodenMate": "Matto di Boden",
+      "capturingDefender": "Cattura del difensore",
+      "castling": "Arrocco",
+      "clearance": "Sgombero",
+      "collinearMove": "Mossa collineare",
+      "cornerMate": "Matto d’angolo",
+      "crushing": "Schiacciante",
+      "defensiveMove": "Mossa difensiva",
+      "deflection": "Deviazione",
+      "discoveredAttack": "Attacco di scoperta",
+      "discoveredCheck": "Scacco di scoperta",
+      "doubleBishopMate": "Matto dei due alfieri",
+      "doubleCheck": "Scacco doppio",
+      "dovetailMate": "Matto a incastro",
+      "enPassant": "Presa al varco",
+      "endgame": "Finale",
+      "epauletteMate": "Matto a spallina",
+      "equality": "Parità",
+      "exposedKing": "Re esposto",
+      "fork": "Forchetta",
+      "hangingPiece": "Pezzo indifeso",
+      "hookMate": "Matto a gancio",
+      "interference": "Interferenza",
+      "intermezzo": "Mossa intermedia",
+      "killBoxMate": "Matto della scatola",
+      "kingsideAttack": "Attacco sull’ala di re",
+      "knightEndgame": "Finale di cavalli",
+      "long": "Problema lungo",
+      "master": "Partita di maestri",
+      "masterVsMaster": "Maestro contro maestro",
+      "mate": "Matto",
+      "mateIn1": "Matto in 1",
+      "mateIn2": "Matto in 2",
+      "mateIn3": "Matto in 3",
+      "mateIn4": "Matto in 4",
+      "mateIn5": "Matto in 5",
+      "middlegame": "Mediogioco",
+      "morphysMate": "Matto di Morphy",
+      "oneMove": "Problema in una mossa",
+      "opening": "Apertura",
+      "operaMate": "Matto dell’Opera",
+      "pawnEndgame": "Finale di pedoni",
+      "pillsburysMate": "Matto di Pillsbury",
+      "pin": "Inchiodatura",
+      "promotion": "Promozione",
+      "queenEndgame": "Finale di donna",
+      "queenRookEndgame": "Finale di donna e torre",
+      "queensideAttack": "Attacco sull’ala di donna",
+      "quietMove": "Mossa tranquilla",
+      "rookEndgame": "Finale di torre",
+      "sacrifice": "Sacrificio",
+      "short": "Problema breve",
+      "skewer": "Infilata",
+      "smotheredMate": "Matto soffocato",
+      "superGM": "Partita di super GM",
+      "swallowstailMate": "Matto a coda di rondine",
+      "trappedPiece": "Pezzo intrappolato",
+      "triangleMate": "Matto del triangolo",
+      "underPromotion": "Sottopromozione",
+      "veryLong": "Problema molto lungo",
+      "vukovicMate": "Matto di Vuković",
+      "xRayAttack": "Attacco a raggi X",
+      "zugzwang": "Zugzwang"
+    },
+    "getTitle": "Scarica per giocare offline",
+    "getText": "Scegli quanti. Ogni gruppo è un mix casuale di difficoltà e temi.",
+    "amount": "{n} puzzle",
+    "browseTitle": "Oppure scegli uno per uno",
+    "browseText": "Guarda l'anteprima di puzzle veri e scarica solo quelli che ti piacciono.",
+    "browseLoad": "Mostra puzzle",
+    "browseOthers": "Mostrane altri",
+    "keepAll": "Scarica tutti quelli mostrati",
+    "have": "Già sul dispositivo",
+    "loading": "Caricamento…",
+    "removeAll": "Rimuovi tutti i puzzle scaricati",
+    "remove": "Rimuovi"
+  },
+  "study": {
+    "white": "Bianco",
+    "black": "Nero",
+    "thinking": "Il motore sta pensando…",
+    "yourMove": "Tocca a te.",
+    "mateWhite": "Scacco matto: vince il Bianco.",
+    "mateBlack": "Scacco matto: vince il Nero.",
+    "drawn": "La partita è patta.",
+    "playWhite": "Gioca da qui con il Bianco",
+    "playBlack": "Gioca da qui con il Nero",
+    "hint": "Sposta un pezzo qualsiasi sulla scacchiera per provare un’altra mossa (“e se…”): il motore risponde e puoi confrontare con la partita reale.",
+    "variation": "Variante dalla mossa {move}",
+    "engineReplies": "Risposte del motore",
+    "level": "Livello del motore",
+    "levelMax": "Massimo",
+    "compare": "Confronta con la partita",
+    "backToGame": "Torna alla partita",
+    "compareNone": "La variante non ha ancora raggiunto lo stesso punto della partita. Gioca qualche altra mossa.",
+    "compareBetter": "Dopo la mossa {move}: la tua linea è migliore della partita (partita {orig}, tua {mine}).",
+    "compareWorse": "Dopo la mossa {move}: la tua linea è peggiore della partita (partita {orig}, tua {mine}).",
+    "compareEqual": "Dopo la mossa {move}: più o meno come nella partita (partita {orig}, tua {mine}).",
+    "analyse": "Rivedi la partita",
+    "cancel": "Ferma",
+    "analysing": "Analisi di ogni posizione…",
+    "depth": "Velocità di analisi",
+    "fast": "Veloce",
+    "normal": "Normale",
+    "deep": "Profonda",
+    "graph": "Grafico di valutazione (Bianco sopra la linea)",
+    "decisive": "Momenti decisivi",
+    "noDecisive": "Nessun errore decisivo: entrambi hanno giocato in modo pulito.",
+    "showBest": "Mostra la mossa migliore",
+    "tryIt": "Trovala da solo",
+    "exercise": "Trova la mossa migliore per il {side}.",
+    "exerciseOk": "Sì: è la scelta del motore.",
+    "exerciseNo": "Non è questa. Riprova.",
+    "class": {
+      "brilliant": "Brillante",
+      "great": "Mossa ottima",
+      "best": "Migliore",
+      "excellent": "Eccellente",
+      "good": "Buona",
+      "inaccuracy": "Imprecisione",
+      "miss": "Occasione mancata",
+      "mistake": "Errore",
+      "blunder": "Svarione"
+    },
+    "comment": {
+      "inaccuracy": "{side} ha giocato {san}. Un po' impreciso, costa circa {pawns} pedoni. Meglio {best}.",
+      "mistake": "{side} ha giocato {san}, un errore da circa {pawns} pedoni. Meglio {best}.",
+      "blunder": "{side} ha giocato {san}, un grosso errore da circa {pawns} pedoni. Serviva {best}.",
+      "good": "{san} va bene.",
+      "best": "{san} è la mossa migliore.",
+      "mateAhead": "Dopo {san}, {side} ha un matto forzato in {mate}.",
+      "allowsMate": "{side} ha giocato {san}, che permette un matto forzato in {mate}. Con {best} lo evitava.",
+      "brilliant": "{san} è brillante. Un sacrificio che funziona davvero.",
+      "great": "{san} è una bella trovata. Era l'unica mossa che teneva la posizione.",
+      "excellent": "{san} è eccellente, quasi come la mossa migliore.",
+      "miss": "{san} spreca un'occasione. L'avversario aveva appena sbagliato e {best} era più forte."
+    },
+    "summary": "Revisione della partita",
+    "accuracyOf": "Precisione {side}",
+    "accuracyHelp": "La precisione confronta ogni mossa con la migliore del motore: 100 significa che l’hai sempre trovata. Le etichette mostrano quante probabilità di vittoria ha regalato una mossa.",
+    "why": {
+      "hangsMoved": "Perché: il pezzo ({piece}) in {square} può essere catturato senza problemi.",
+      "leavesEnPrise": "Perché: lasci in presa il pezzo ({piece}) in {square}.",
+      "missedMateNow": "Perché: c'era il matto in una mossa.",
+      "missedCapture": "Perché: potevi catturare gratis il pezzo ({piece}) in {square}.",
+      "missedFork": "Perché: la mossa del pezzo ({piece}) in {square} attacca due pezzi insieme.",
+      "missedPromotion": "Perché: potevi promuovere in {square}.",
+      "none": "Nessuna tattica singola lo spiega: la posizione è semplicemente peggiorata (vedi la mossa migliore)."
+    }
+  },
+  "memory": {
+    "title": "La tua memoria delle aperture",
+    "intro": "Costruisci un repertorio e Caissora ti riproporrà ogni linea poco prima che tu la dimentichi.",
+    "stat": {
+      "total": "Linee nel repertorio",
+      "due": "Da ripassare ora",
+      "learned": "Ben apprese",
+      "recognition": "Precisione di riconoscimento"
+    },
+    "startReview": "Ripassa le linee in scadenza ({n})",
+    "emptyHint": "Il tuo repertorio è vuoto. Cerca un’apertura qui sotto e aggiungila come Bianco o come Nero.",
+    "nothingDue": "Niente da ripassare. Torna più tardi, oppure esercitati nel riconoscimento.",
+    "white": "Bianco",
+    "black": "Nero",
+    "lapses": "dimenticata {n}× in {a} ripassi",
+    "dueNow": "da ripassare ora",
+    "dueIn": "tra {d} g",
+    "remove": "Rimuovi dal repertorio",
+    "added": "“{name}” aggiunta al tuo repertorio.",
+    "weak": {
+      "title": "Linee meno conosciute",
+      "hint": "Le varianti che dimentichi più spesso o che aspettano da più tempo.",
+      "none": "Ancora nessuna linea debole, ripassa prima qualche linea."
+    },
+    "repertoire": {
+      "title": "Repertorio",
+      "none": "Ancora nessuna linea."
+    },
+    "add": {
+      "title": "Aggiungi al repertorio",
+      "hint": "Scegli il colore con cui giocherai questa linea."
+    },
+    "addWhite": "Come Bianco",
+    "addBlack": "Come Nero",
+    "review": {
+      "go": "Gioca la linea a memoria.",
+      "as": "Giochi con il {colour}.",
+      "progress": "{n} di {total}",
+      "next": "Avanti",
+      "stop": "Indietro",
+      "done": "Ripasso completato."
+    },
+    "doneTitle": {
+      "clean": "Apertura completata, alla perfezione!",
+      "hinted": "Apertura completata, con suggerimenti",
+      "failed": "Mossa sbagliata, questa apertura tornerà domani"
+    },
+    "result": {
+      "clean": "Ricordata. Prossimo ripasso tra {d} g.",
+      "hinted": "Ricordata con un aiuto. Prossimo ripasso tra {d} g.",
+      "failed": "Dimenticata: tornerà domani."
+    },
+    "recognition": {
+      "start": "Riconosci l’apertura",
+      "title": "Di quale apertura si tratta?",
+      "hint": "Indica il nome dell’apertura dalle mosse giocate.",
+      "right": "Esatto!",
+      "wrong": "Era {name} ({eco})."
+    },
+    "stress": {
+      "title": "Test di stress del repertorio",
+      "intro": "Stockfish gioca l’avversario: in ogni punto in cui potrebbe deviare, trova risposte sensate che il tuo repertorio non copre.",
+      "run": "Avvia il test di stress",
+      "running": "Stockfish sta mettendo alla prova il tuo repertorio…",
+      "needRepertoire": "Aggiungi prima qualche linea al tuo repertorio.",
+      "none": "Nessuna risposta scoperta trovata, il tuo repertorio regge a questo controllo.",
+      "summary": "Trovate {n} risposte scoperte, {danger} delle quali pericolose per te.",
+      "danger": "Pericolosa",
+      "playable": "Giocabile",
+      "detail": "Valutazione del motore per te: {eval}. Stili di avversario che la sceglierebbero: {styles}.",
+      "noStyle": "nessuno in particolare",
+      "train": "Allena questa variante",
+      "more": "Altre {n} non mostrate.",
+      "trainAs": "Allenamento mirato, giochi con il {colour}: trova le mosse migliori del motore.",
+      "result": {
+        "clean": "Hai trovato la linea migliore.",
+        "hinted": "Fatto, con suggerimenti.",
+        "failed": "Non è la scelta del motore, riprova dall’elenco."
+      }
+    },
+    "notReviewed": "non ancora ripassata"
+  },
+  "dna": {
+    "title": "Il tuo DNA scacchistico",
+    "empty": "Prima gioca e salva qualche partita: il tuo profilo di stile si costruisce da quelle.",
+    "noData": "dati insufficienti",
+    "needMore": "servono più partite (finora {n})",
+    "dim": {
+      "aggression": "Aggressività",
+      "tactics": "Tattica",
+      "defence": "Difesa",
+      "strategy": "Strategia",
+      "endgames": "Finali"
+    },
+    "label": {
+      "attacker": "Giochi da attaccante: catture e scacchi arrivano presto e spesso.",
+      "positional": "Giochi da posizionale: manovre pazienti piuttosto che colpi rapidi.",
+      "resilient": "Sei resiliente: fai bene punti anche dopo essere rimasto indietro di materiale.",
+      "endgame": "Sei uno specialista dei finali: converti bene quando la scacchiera si svuota.",
+      "balanced": "Il tuo stile è equilibrato tra attacco e manovra.",
+      "unknown": "Ancora poche partite per descrivere il tuo stile."
+    },
+    "record": "{w} vittorie, {d} patte, {l} sconfitte in {n} partite; durata media {plies} mosse.",
+    "evolution": {
+      "title": "Evoluzione",
+      "need": "Gioca almeno due gruppi di partite per vedere come cambia il tuo stile.",
+      "hint": "Ogni punto è un gruppo di circa {n} partite."
+    },
+    "habits": {
+      "title": "Abitudini",
+      "first": "Con il Bianco apri con {mv} in {n} partite su {of}.",
+      "e4": "Con il Nero contro 1.e4 rispondi {mv} in {n} partite su {of}.",
+      "early": "Partite perse in meno di 15 mosse: {n}."
+    },
+    "method": "I punteggi sono semplici euristiche calcolate su questo dispositivo dalle tue partite salvate e dai risultati dei problemi, niente motore, niente congetture: una dimensione resta vuota finché non ha abbastanza partite alle spalle.",
+    "privacy": "Il tuo DNA scacchistico è calcolato su questo dispositivo dalle partite che salvi e dai risultati dei problemi. Non viene mai caricato né confrontato con nessuno."
+  },
+  "language": {
+    "choose": "Scegli la lingua",
+    "chooseHint": "Le lingue vengono scaricate una sola volta e poi funzionano offline.",
+    "offlineHint": "Sei offline: sono elencati solo l’inglese e le lingue già installate.",
+    "download": "scarica",
+    "downloading": "Download in corso…",
+    "failed": "Impossibile installare la lingua: {error}"
+  },
+  "backup": {
+    "title": "Backup e ripristino",
+    "intro": "Un file .caissora contiene le tue partite, le impostazioni, il repertorio, i progressi nei problemi e i temi installati. I dataset scaricati non sono inclusi.",
+    "create": "Crea backup",
+    "fromFile": "Ripristina da file…",
+    "restore": "Ripristina",
+    "confirm": "Sostituire i miei dati?",
+    "none": "Ancora nessun backup.",
+    "where": "Salvato in: {path}",
+    "created": "Backup salvato: {name} ({size}).",
+    "restored": "Ripristinati {n} elementi e {themes} temi. Ricaricamento…",
+    "tooLarge": "Questo file è troppo grande per essere un backup."
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "Apertura: {name} ({eco})",
+    "tone": {
+      "label": "Compagna",
+      "coach": "Allenatrice: spiega",
+      "friend": "Amica: informale",
+      "brief": "Sintetica: poche parole",
+      "off": "Disattivata"
+    },
+    "hint": "I commenti nascono da regole e dalla valutazione di Stockfish, su questo dispositivo. Nessuna IA online è coinvolta.",
+    "coach": {
+      "best": {
+        "0": "È la mossa che avrebbe scelto anche il motore.",
+        "1": "Perfetta. Hai tenuto la posizione dalla tua parte.",
+        "2": "Ben giocata, fa esattamente quello che chiede la posizione."
+      },
+      "good": {
+        "0": "Bella mossa. Si poteva fare un filo meglio, ma va benissimo.",
+        "1": "Solida. Hai ancora il controllo.",
+        "2": "Ragionevole. Si poteva spremere qualcosa in più, ma il piano funziona."
+      },
+      "inaccuracy": {
+        "0": "Una piccola imprecisione. C'era una mossa più attiva?",
+        "1": "Non la più precisa. Prima di muovere, chiediti cosa minaccia l'avversario.",
+        "2": "Un po' imprecisa. La posizione si è fatta leggermente più difficile."
+      },
+      "mistake": {
+        "0": "Questa è costata cara. Prima di ogni mossa controlla catture, scacchi e minacce.",
+        "1": "La valutazione è cambiata parecchio. Dopo la partita vale la pena riguardarla.",
+        "2": "Attenzione, hai dato all'avversario delle vere occasioni."
+      },
+      "blunder": {
+        "0": "Questo è un grosso errore. Respira e cerca la miglior difesa.",
+        "1": "Ahi, grossa. Ma la partita non è finita, cerca la risposta più ostica.",
+        "2": "Dolorosa. Salva questa posizione e studiala dopo."
+      },
+      "status": {
+        "winning": "Ora sei in chiaro vantaggio. Attenzione: scambia i pezzi e non lasciare controgioco.",
+        "losing": "Ora è dura. Tieni i pezzi sulla scacchiera e prova a tendere qualche trappola.",
+        "equal": "La posizione è di nuovo in equilibrio.",
+        "mating": "C'è un matto forzato in {n}. Calcolalo fino in fondo!",
+        "mated": "Attenzione, l'avversario ha un matto forzato in {n}."
+      },
+      "start": "In bocca al lupo! Sviluppa i pezzi, lotta per il centro e arrocca presto.",
+      "won": "Bravo! Rivedi la partita per capire dove si è decisa.",
+      "lost": "Ogni sconfitta insegna qualcosa. Apri la revisione per capire cos'è successo.",
+      "draw": "Patta. Risultato giusto."
+    },
+    "friend": {
+      "best": {
+        "0": "Bella.",
+        "1": "Sì, era quella.",
+        "2": "Ok, l'hai vista. Bene."
+      },
+      "good": {
+        "0": "Per me va bene.",
+        "1": "Abbastanza solida.",
+        "2": "Funziona."
+      },
+      "inaccuracy": {
+        "0": "Mah, su questa non sono sicuro.",
+        "1": "Così così. Giocabile.",
+        "2": "Io avrei fatto altro, ma ok."
+      },
+      "mistake": {
+        "0": "Ahia, questa farà male.",
+        "1": "Eh no, così li aiuti.",
+        "2": "Un po' di scivolone."
+      },
+      "blunder": {
+        "0": "Beh. Pezzo gratis.",
+        "1": "Eh... quello non se lo lasciano scappare.",
+        "2": "Ok. Respira, non è ancora finita."
+      },
+      "status": {
+        "winning": "Ora sei avanti. Non rovinare tutto.",
+        "losing": "Brutta. Fagliela sudare.",
+        "equal": "Di nuovo pari.",
+        "mating": "Matto in {n}. Vai a trovarlo.",
+        "mated": "Attento, ti arriva un matto in {n}."
+      },
+      "start": "In bocca al lupo. Divertiti.",
+      "won": "Bella vittoria.",
+      "lost": "Dura. Vuoi vedere dove è andata storta?",
+      "draw": "Patta. Giusto così."
+    },
+    "brief": {
+      "best": {
+        "0": "Migliore.",
+        "1": "Precisa.",
+        "2": "Forte."
+      },
+      "good": {
+        "0": "Buona.",
+        "1": "Bene.",
+        "2": "OK."
+      },
+      "inaccuracy": {
+        "0": "Imprecisione.",
+        "1": "Imprecisa.",
+        "2": "Lieve svista."
+      },
+      "mistake": {
+        "0": "Errore.",
+        "1": "Sbaglio.",
+        "2": "Fa male."
+      },
+      "blunder": {
+        "0": "Svarione.",
+        "1": "Errore grave.",
+        "2": "Grosso errore."
+      },
+      "status": {
+        "winning": "Vincente.",
+        "losing": "Perdente.",
+        "equal": "Parità.",
+        "mating": "Matto in {n}.",
+        "mated": "Matto subito in {n}."
+      },
+      "start": "Buona fortuna.",
+      "won": "Vinta.",
+      "lost": "Persa.",
+      "draw": "Patta."
+    }
+  },
+  "scenario": {
+    "title": "Scenari",
+    "intro": "Imposta una posizione qualsiasi, scegli il colore, l’avversario, un orologio e un obiettivo, poi giocala, salvala o condividila come codice.",
+    "new": "Nuovo scenario",
+    "none": "Ancora nessuno scenario salvato.",
+    "import": "Importa codice",
+    "imported": "“{name}” importato.",
+    "play": "Gioca",
+    "edit": "Modifica",
+    "delete": "Elimina scenario",
+    "back": "Indietro",
+    "retry": "Riprova",
+    "full": "forza massima",
+    "name": "Nome",
+    "yourColor": "Giochi con",
+    "opponent": "Avversario",
+    "goalLabel": "Obiettivo",
+    "noteLabel": "Nota",
+    "saved": "Scenario salvato.",
+    "code": "Codice dello scenario",
+    "copied": "Codice copiato negli appunti.",
+    "copyManually": "Seleziona il codice e copialo.",
+    "go": "Preparati…",
+    "thinking": "L’avversario sta pensando…",
+    "yourTurn": "Tocca a te.",
+    "moves": "Le tue mosse: {n}",
+    "success": "Obiettivo raggiunto!",
+    "engineError": "Il motore non è disponibile: {error}",
+    "fail": {
+      "lost": "Questa l’hai persa. Riprova!",
+      "drawn": "È finita patta: l’obiettivo richiedeva la vittoria.",
+      "too_slow": "Troppo lento: l’obiettivo aveva un limite di mosse.",
+      "timeout": "Il tuo tempo è scaduto."
+    },
+    "goal": {
+      "win": "Dai scacco matto all’avversario.",
+      "winWithin": "Dai scacco matto entro {n} mosse.",
+      "survive": "Non perdere per {n} mosse.",
+      "kindWin": "Vincere",
+      "kindWinWithin": "Vincere entro N mosse",
+      "kindSurvive": "Resistere N mosse"
+    },
+    "editor": {
+      "title": "Scenario",
+      "board": "Editor della posizione",
+      "palette": "Pezzi",
+      "erase": "Cancella",
+      "valid": "La posizione è valida.",
+      "badFen": "Impossibile leggere questa FEN.",
+      "toMove": "Tratto",
+      "whiteToMove": "Muove il Bianco",
+      "blackToMove": "Muove il Nero",
+      "fullStrength": "Forza massima",
+      "clock": "Il tuo orologio",
+      "noClock": "Senza orologio",
+      "minutes": "{n} min",
+      "test": "Prova",
+      "save": "Salva",
+      "share": "Condividi codice",
+      "start": "Posizione iniziale",
+      "kingsOnly": "Solo re"
+    }
+  },
+  "campaign": {
+    "title": "Campagne",
+    "intro": "Brevi serie di capitoli. Completane uno per sbloccare il successivo.",
+    "chapterCount": "{done} capitoli su {total}",
+    "locked": "Bloccato: completa prima il capitolo precedente.",
+    "start": "Inizia il capitolo",
+    "next": "Capitolo successivo",
+    "back": "Tutte le campagne",
+    "chapter": "Capitolo {n}",
+    "goalHeader": "Il tuo compito",
+    "lesson": "Da ricordare",
+    "allDone": "Campagna completata!",
+    "attempts": "{n} tentativi"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "Finali essenziali",
+      "summary": "Impara la tecnica che trasforma un finale vinto in una vittoria vera.",
+      "chapters": {
+        "queen": {
+          "title": "Re e donna",
+          "task": "Dai matto con la donna",
+          "intro": "Usa la donna per tagliare fuori il re, poi avvicina il tuo re. Attenzione allo stallo: non lasciare mai il re avversario senza mosse, a meno che non sia matto.",
+          "done": "Matto di donna e re: limita, avvicinati, dai matto, e controlla sempre prima lo stallo."
+        },
+        "rook": {
+          "title": "Re e torre",
+          "task": "Dai matto con la torre",
+          "intro": "Taglia fuori il re avversario lungo una traversa, poi usa il tuo re per respingerlo di un passo alla volta. La torre dà lo scacco finale lungo il bordo.",
+          "done": "Matto di torre e re: stringi la gabbia passo dopo passo; la torre non sta mai dove il re può attaccarla."
+        },
+        "bishops": {
+          "title": "Due alfieri",
+          "task": "Dai matto con due alfieri",
+          "intro": "Due alfieri controllano diagonali vicine e spingono il re verso l’angolo. Tienili affiancati e porta il tuo re in aiuto.",
+          "done": "Due alfieri possono forzare il matto, ma solo nell’angolo giusto, abbi pazienza."
+        },
+        "lucena": {
+          "title": "La posizione di Lucena",
+          "task": "Costruisci il ponte",
+          "intro": "Il pedone è in settima e il tuo re gli sta davanti. Libera il re dalla strada del pedone costruendo un ponte con la torre sulla quarta traversa.",
+          "done": "Lucena: torre sulla quarta traversa, poi ripara il tuo re dagli scacchi."
+        },
+        "pawn": {
+          "title": "Donna contro pedone",
+          "task": "Ferma il pedone",
+          "intro": "Un pedone sul punto di promuovere è pericoloso, ma la tua donna può usare gli scacchi per trascinare il re avversario davanti al suo stesso pedone. Poi il tuo re lo raggiunge.",
+          "done": "Gli scacchi che costringono il re su una casa scomoda fanno guadagnare tempi."
+        }
+      }
+    },
+    "tactics": {
+      "title": "Schemi tattici",
+      "summary": "Riconosci i classici schemi di matto e concludi la partita.",
+      "chapters": {
+        "backrank": {
+          "title": "Matto di corridoio",
+          "task": "Trova il matto",
+          "intro": "Un re bloccato dai suoi stessi pedoni non ha case di fuga. Una torre o una donna che arriva sull’ultima traversa dà matto.",
+          "done": "Matto di corridoio: cercalo ogni volta che il re avversario non ha una casa di fuga."
+        },
+        "scholar": {
+          "title": "La debole casa f7",
+          "task": "Colpisci f7",
+          "intro": "All’inizio della partita f7 è difesa solo dal re. Donna e alfiere puntati su di essa possono chiudere la partita in fretta.",
+          "done": "Non lasciare mai f7 (o f2) difesa soltanto dal re."
+        },
+        "smothered": {
+          "title": "Matto soffocato",
+          "task": "Sacrifica per soffocare",
+          "intro": "Il re è circondato dai suoi stessi pezzi. Basta uno scacco di cavallo, ma prima bisogna sacrificare la donna per attirare la torre in g8.",
+          "done": "Matto soffocato: sono i pezzi stessi del re a costruire la trappola."
+        },
+        "sacrifice": {
+          "title": "Attacco al re",
+          "task": "Sfonda",
+          "intro": "Quando i tuoi pezzi puntano al re, un sacrificio che apre la posizione spesso vince in modo forzato. Conta gli attaccanti e i difensori.",
+          "done": "I pezzi vicino al re valgono più del materiale altrove, calcola prima le mosse forzanti."
+        }
+      }
+    },
+    "defence": {
+      "title": "Difesa e conversione",
+      "summary": "Tieni ciò che è difficile e converti ciò che è facile.",
+      "chapters": {
+        "pawns": {
+          "title": "Tieni la fortezza",
+          "task": "Metti al sicuro i tuoi pedoni",
+          "intro": "Questo finale di pedoni è equilibrato. Tieni attivo il re, evita di creare debolezze e non avere fretta.",
+          "done": "In un finale equilibrato il piano più sicuro è di solito tenere attivo il re."
+        },
+        "opposition": {
+          "title": "Lotta per l’opposizione",
+          "task": "Patta per opposizione",
+          "intro": "Sei tu a difendere, con il re davanti al pedone. Mantieni l’opposizione e resta davanti al pedone: l’attaccante non può progredire.",
+          "done": "L’opposizione decide i finali di pedoni: la vince chi NON ha il tratto."
+        },
+        "philidor": {
+          "title": "La difesa Philidor",
+          "task": "Tieni il finale di torre",
+          "intro": "Tieni la torre sulla sesta traversa finché il pedone non avanza, poi passa agli scacchi da dietro.",
+          "done": "Philidor: torre sulla sesta traversa, poi scacchi da dietro quando il pedone avanza."
+        },
+        "convert": {
+          "title": "Converti il vantaggio",
+          "task": "Sfrutta la donna in più",
+          "intro": "Hai una donna intera in più. Sviluppa, arrocca e scambia i pezzi; non cadere in trappole banali.",
+          "done": "Quando sei in vantaggio, semplifica e tieni tutto protetto."
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "Torneo locale",
+    "intro": "Una serie di sfide contro avversari al computer di forza crescente e stili diversi. Una partita ciascuno, i colori si alternano, offline. I risultati vengono salvati, così puoi riprendere più tardi.",
+    "defaultName": "Il mio torneo",
+    "opponents": "Numero di avversari",
+    "eloStart": "Elo del primo avversario",
+    "eloStep": "Aumento di Elo per avversario",
+    "firstColor": "Il tuo colore nel turno 1",
+    "engineRange": "Questo motore gioca tra Elo {lo} e {hi}; i valori fuori da questo intervallo vengono adattati.",
+    "create": "Crea torneo",
+    "none": "Ancora nessun torneo.",
+    "progress": "{done} partite su {total}",
+    "finished": "concluso",
+    "resume": "Riprendi",
+    "view": "Vedi",
+    "delete": "Elimina torneo",
+    "all": "Tutti i tornei",
+    "record": "{w} vittorie · {d} patte · {l} sconfitte",
+    "performance": "Performance: {elo}",
+    "complete": "Torneo concluso!",
+    "playRound": "Gioca il turno {n}",
+    "starting": "Avvio del motore…",
+    "resign": "Abbandona",
+    "leave": "Esci (partita non conteggiata)",
+    "continue": "Continua",
+    "roundTitle": "Turno {n} di {total}",
+    "youWhite": "Giochi con il Bianco.",
+    "youBlack": "Giochi con il Nero.",
+    "eloClamped": "Avversario adattato a Elo {elo} (il limite del motore).",
+    "result": {
+      "win": "Hai vinto!",
+      "draw": "Patta.",
+      "loss": "Hai perso."
+    },
+    "why": {
+      "checkmate": "scacco matto",
+      "stalemate": "stallo",
+      "insufficient_material": "materiale insufficiente",
+      "threefold_repetition": "triplice ripetizione",
+      "fifty_move_rule": "regola delle cinquanta mosse"
+    },
+    "col": {
+      "opponent": "Avversario",
+      "style": "Stile",
+      "color": "Colore",
+      "result": "Risultato"
+    }
+  },
+  "spectate": {
+    "title": "Motore contro motore",
+    "watch": "Guarda giocare i motori",
+    "speed": "Velocità",
+    "slow": "Lenta",
+    "normal": "Normale",
+    "fast": "Veloce",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "restart": "Ricomincia",
+    "result": {
+      "white": "Scacco matto: vince il Bianco.",
+      "black": "Scacco matto: vince il Nero.",
+      "draw": "Patta."
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "Ultimo tema",
+      "bots": "Ultimo pacchetto di bot",
+      "botsText": "Presto nel negozio i pacchetti di bot.",
+      "themeText": "Presto nel negozio i pacchetti di bot.",
+      "open": "Vedi su Ko-fi"
+    }
+  },
+  "bots": {
+    "subtitle": "Avversari dai pacchetti bot (.ccbot): ognuno con il suo volto, livello e stile di gioco.",
+    "empty": "Nessun pacchetto bot. Importa un file .ccbot.",
+    "import": "Importa pacchetto bot",
+    "copyAi": "Copia il formato per un'AI",
+    "copied": "Formato copiato. Incollalo a un'AI e chiedile di configurare il tuo bot.",
+    "aiHint": "Vuoi un bot su misura? Copia il formato, daglielo a un'AI e descrivi il giocatore che vuoi, poi salva il risultato come pacchetto .ccbot.",
+    "remove": "Rimuovi",
+    "removeConfirm": "Rimuovere «{name}»?",
+    "imported": "Importato {name}: {n} bot.",
+    "importFailed": "Importazione del pacchetto bot non riuscita"
+  }
+}

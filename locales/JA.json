@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "name": "日本語"
+  },
+  "app": {
+    "startFailed": "CaissoraChess を起動できませんでした：{error}",
+    "viewFailed": "このセクションを読み込めませんでした：{error}",
+    "dbRecovered": "データファイルが破損していました。{name} として退避し、新しいファイルを作成しました。",
+    "dbTemporary": "Caissora は {name} に書き込めません。このセッションの変更は保存されません。",
+    "dataNoticeTitle": "データについて",
+    "gotIt": "了解"
+  },
+  "nav": {
+    "label": "メインナビゲーション",
+    "play": "対局",
+    "training": "トレーニング",
+    "academy": "アカデミー",
+    "themes": "テーマ",
+    "settings": "設定",
+    "archive": "棋譜庫",
+    "bots": "ボット"
+  },
+  "common": {
+    "retry": "再試行",
+    "cancel": "キャンセル"
+  },
+  "board": {
+    "flip": "盤を反転",
+    "view": {
+      "label": "カメラ",
+      "reset": "リセット",
+      "top": "真上",
+      "low": "低角度",
+      "hint": "枠や背景をドラッグして回転・傾斜 · ホイールやピンチでズーム · 背景をダブルクリックでリセット",
+      "expand": "拡大",
+      "collapse": "閉じる"
+    }
+  },
+  "piece": {
+    "queen": "クイーン",
+    "rook": "ルーク",
+    "bishop": "ビショップ",
+    "knight": "ナイト",
+    "pawn": "ポーン"
+  },
+  "replay": {
+    "start": "開始",
+    "first": "最初の手",
+    "prev": "前の手",
+    "next": "次の手",
+    "last": "最後の手"
+  },
+  "play": {
+    "tab": {
+      "game": "対局",
+      "archive": "マイゲーム",
+      "tournaments": "トーナメント"
+    },
+    "moves": "指し手",
+    "vsEngine": "Stockfish と対局",
+    "engine": "エンジン",
+    "you": "あなた",
+    "newGame": "新規対局",
+    "start": "対局開始",
+    "resign": "投了",
+    "offerDraw": "引き分けを提案",
+    "undo": "待った",
+    "engineStarting": "エンジンを起動しています…",
+    "pressNew": "「新規対局」を押して始めましょう。",
+    "strength": "エンジンの強さ",
+    "strengthElo": "Elo {elo} に制限",
+    "fullStrength": "最大の強さ",
+    "eloNote": "エンジンが申告する範囲は {min}～{max} です。これはエンジンの設定であり、公式のレーティングではありません。",
+    "noEloSupport": "このエンジンでは強さの制限に対応していません。",
+    "color": "あなたの色",
+    "white": "白",
+    "black": "黒",
+    "random": "ランダム",
+    "timeControl": "持ち時間",
+    "minutes": "分",
+    "increment": "加算（秒）",
+    "tc": {
+      "bullet": "ブレット",
+      "blitz": "ブリッツ",
+      "rapid": "ラピッド",
+      "classical": "クラシカル",
+      "unlimited": "時間無制限",
+      "custom": "カスタム"
+    },
+    "promoteTitle": "昇格先",
+    "draw": "引き分け",
+    "youWon": "あなたの勝ち",
+    "youLost": "あなたの負け",
+    "result": {
+      "checkmate": "チェックメイト",
+      "stalemate": "ステイルメイト",
+      "insufficient": "駒不足",
+      "fifty": "50手ルール",
+      "threefold": "三回同形反復",
+      "resigned": "投了",
+      "timeout": "時間切れ",
+      "agreed": "合意による引き分け"
+    },
+    "drawDeclined": "エンジンは引き分けを拒否しました。",
+    "saveFailed": "対局を保存できませんでした：{error}",
+    "adaptive": "成績に合わせて強さを調整",
+    "adaptiveNote": "最近の対局からの推奨値：Elo {elo}",
+    "personality": {
+      "label": "対戦相手の性格",
+      "hint": "エンジンは損失の小さい手の中からだけ選びます。その中から性格に合う手を選びます。",
+      "neutral": "中立（最善手）",
+      "random": "対局ごとにランダム",
+      "aggressive": "攻撃的",
+      "defensive": "守備的",
+      "positional": "ポジショナル",
+      "tactical": "戦術的",
+      "unpredictable": "予測不能"
+    },
+    "reviewGame": "対局を振り返る",
+    "weakNote": "1320 未満では、エンジンはあえて初心者のように指します（ランダムなミス）。これらのレベルは推定値で、実測のレーティングではありません。",
+    "bot": {
+      "label": "対戦ボット",
+      "none": "標準エンジン"
+    },
+    "level": {
+      "title": "あなたの強さは？",
+      "intro": "開始レベルを選んでください。対局設定でいつでも変更できます。すでにElo（レーティング）がある場合は下に入力してください。",
+      "beginner": "初心者",
+      "casual": "たまに指す",
+      "club": "クラブレベル",
+      "strong": "強豪",
+      "custom": "すでにEloがある",
+      "customHint": "{min} から {max} の間",
+      "skip": "スキップ",
+      "useCustom": "自分のEloを使う"
+    }
+  },
+  "archive": {
+    "mine": "マイゲーム",
+    "empty": "保存された対局はまだありません。対局で1局終えると、ここに表示されます。",
+    "pick": "対局を選ぶと再生できます。",
+    "win": "勝ち",
+    "loss": "負け",
+    "unfinished": "未完了",
+    "subtitle": "名局とトーナメント中継を、再生・エンジン解析・「もしも」付きで。",
+    "tab": {
+      "historical": "歴史的な名局",
+      "mine": "マイゲーム",
+      "dna": "チェス DNA"
+    },
+    "back": "一覧に戻る",
+    "matches": "{n} 局",
+    "noMatch": "条件に合う対局がありません。",
+    "searchPlaceholder": "棋士またはイベント",
+    "yearMin": "開始年",
+    "yearMax": "終了年",
+    "minElo": "最低 Elo（どちらかの棋士）",
+    "result": "結果",
+    "anyResult": "すべての結果",
+    "source": "ソース",
+    "allSources": "すべてのソース",
+    "licence": "ライセンス",
+    "round": "ラウンド",
+    "original": "Lichess の元の対局",
+    "sources": "対局コレクション",
+    "aboutTitle": "これは何？",
+    "about": "マスターや一流トーナメントで指された実戦譜です。対局をクリックすると一手ずつ再生でき、エンジンに解析させたり、任意の局面から「もしも」を試したりできます。",
+    "aboutMore": "収録されているのは有名な対局の一部だけです。さらに数千局を追加するには、左の「対局を追加」を使ってください（トーナメントの対局を1か月分ずつダウンロードします）。",
+    "whiteWins": "白の勝ち",
+    "blackWins": "黒の勝ち",
+    "drawn": "引き分け",
+    "unknownResult": "未完了",
+    "moves": "手",
+    "broadcasts": "Lichess トーナメント中継",
+    "gamesCount": "{n} 局",
+    "manage": "インストール済みの {n} ファイルを表示",
+    "addMore": "対局を追加",
+    "broadcastText": "Lichess Broadcasts のトーナメント対局（CC BY-SA 4.0）：1か月につき1ファイル、1～30 MB。対局は一手ずつ検証され、元のファイルはそのまま保存されます。",
+    "month": "月",
+    "download": "ダウンロード",
+    "imported": "{month}：{games} 局をインポートしました（無効または標準チェスでないため {skipped} 局をスキップ）。"
+  },
+  "training": {
+    "subtitle": "オープニングの練習とパズル: すべてこの端末内で動作します。",
+    "openings": "オープニング探索",
+    "puzzles": "パズル",
+    "memory": "オープニング記憶",
+    "help": {
+      "openings": "名前の付いた数千のオープニングを閲覧し、盤上で手順を確認して、自分で練習できます。",
+      "memory": "保存したオープニングを間隔反復で復習します。忘れる直前にもう一度出題します。",
+      "puzzles": "実戦から作ったタクティクスのパズルを、テーマと難易度で絞り込めます。"
+    }
+  },
+  "openings": {
+    "preparing": "オープニングデータベースを準備しています…",
+    "downloading": "オープニングをダウンロード中… {kb} KB",
+    "failed": "オープニングデータベースを準備できませんでした：{error}",
+    "searchPlaceholder": "名前または ECO コードで検索",
+    "savedOnly": "保存済みのみ",
+    "noResults": "検索に一致するオープニングがありません。",
+    "noSaved": "保存したオープニングはありません。",
+    "pick": "オープニングを選ぶと手順が表示されます。",
+    "save": "ライブラリに保存",
+    "remove": "ライブラリから削除",
+    "practice": {
+      "title": "このオープニングを練習",
+      "guided": "ガイド付き練習",
+      "recall": "暗記練習",
+      "go": "あなたの番です。",
+      "hint": "ヒントを表示",
+      "correct": "正解です: 定跡の手です。",
+      "illegal": "その手は指せません。",
+      "deviation": "指せる手ですが、この手順にはありません。手順は {move} と続きます。",
+      "complete": "手順を最後まで指しました。",
+      "doneTitle": "オープニング完了！",
+      "doneText": "{name} の手順をミスなく最後まで指しました。",
+      "again": "もう一度練習",
+      "notBook": "定跡の手ではありません"
+    }
+  },
+  "academy": {
+    "subtitle": "{total} レッスン中 {done} 完了。",
+    "completed": "完了",
+    "steps": "{n} ステップ",
+    "back": "レッスン",
+    "next": "次へ",
+    "finish": "レッスンを終了",
+    "correct": "正解です！",
+    "tryAgain": "惜しい: もう一度どうぞ。",
+    "lessons": {
+      "checkmate-basics": {
+        "title": "チェックメイトの基本",
+        "summary": "ルークとクイーンで詰ませましょう。",
+        "s1": "チェックメイトで対局は終わります。キングは攻撃を受けていて、逃げることも、遮ることも、攻撃している駒を取ることもできません。",
+        "s2": "これはバックランクメイトです。ルークが1段目に沿ってチェックをかけ、黒のキングは自分のポーンの後ろに閉じ込められています。",
+        "s3": "あなたの番です：黒のキングはポーンに囲まれて動けません。1手で詰ます手を見つけてください。",
+        "s4": "キングとクイーンは協力して働きます。キングがクイーンを取れないようにしながらチェックをかける手を見つけてください。"
+      },
+      "forks": {
+        "title": "フォーク",
+        "summary": "ナイトで2つの駒を同時に攻撃しましょう。",
+        "s1": "フォークとは、1手で敵の駒を2つ以上同時に攻撃する手のことです。ナイトは跳ぶ駒なので、フォークがとても得意です。",
+        "s2": "f7 のナイトはキングにチェックをかけると同時にクイーンを攻撃しています。黒はキングを守らなければならず、白はそのあとクイーンを取れます。",
+        "s3": "キングとクイーンの両方を攻撃するナイトの手を見つけてください。"
+      },
+      "opening-principles": {
+        "title": "オープニングの原則",
+        "summary": "センターを支配し、駒を展開しましょう。",
+        "s1": "オープニングでは、センターを争い、ナイトとビショップを展開し、キングを安全にしましょう。",
+        "s2": "センターを争う、または駒を展開する良い第一手を指してください。",
+        "s3": "黒はセンターに陣地を広げました。ナイトをセンターに向けて展開してください。",
+        "s4": "お見事です。覚えておきましょう：センター、展開、キングの安全。"
+      },
+      "pawns": {
+        "title": "Pawns",
+        "summary": "How pawns move, capture and promote.",
+        "s1": "Pawns move straight ahead one square, or two from their starting square. They capture one square diagonally forward. A pawn that reaches the last rank becomes a queen (or another piece).",
+        "s2": "Capture the black pawn with your pawn. Pawns capture diagonally.",
+        "s3": "Push the pawn to the last rank to promote it to a queen."
+      },
+      "rook-bishop": {
+        "title": "Rook and bishop",
+        "summary": "Straight lines and diagonals.",
+        "s1": "The rook moves in straight lines along ranks and files. The bishop moves along diagonals and always stays on the same colour of square. Neither can jump over pieces.",
+        "s2": "The black pawn is undefended. Capture it with the rook.",
+        "s3": "Capture the knight with your bishop along the diagonal."
+      },
+      "knight": {
+        "title": "The knight",
+        "summary": "The only piece that jumps.",
+        "s1": "The knight moves in an L shape: two squares in one direction and one to the side. It is the only piece that can jump over others.",
+        "s2": "Capture the pawn with your knight, and notice that it also gives check."
+      },
+      "queen": {
+        "title": "The queen",
+        "summary": "Rook and bishop in one.",
+        "s1": "The queen is the strongest piece. She moves like a rook and a bishop together: any number of squares in a straight line or along a diagonal.",
+        "s2": "Take the pawn on c3 with your queen, moving along the diagonal."
+      },
+      "castling": {
+        "title": "Castling",
+        "summary": "Safety for the king, activity for the rook.",
+        "s1": "Castling moves the king two squares toward a rook, and the rook jumps to the other side of the king. You can only castle if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "s2": "Castle kingside: move the king two squares toward the h1 rook."
+      },
+      "en-passant": {
+        "title": "En passant",
+        "summary": "The special pawn capture.",
+        "s1": "If a pawn moves two squares and lands next to an enemy pawn, that pawn may capture it as if it had moved only one square. You must do it right away or the chance is lost.",
+        "s2": "Black just played d7-d5. Capture the pawn en passant."
+      },
+      "hanging": {
+        "title": "Free pieces",
+        "summary": "Look for pieces nobody defends.",
+        "s1": "Before every move ask: what is attacked, and what is undefended? A piece that is attacked and not defended is free to take.",
+        "s2": "Black left the queen undefended. Take it."
+      },
+      "pins": {
+        "title": "Pins",
+        "summary": "A piece that cannot move.",
+        "s1": "A pin attacks a piece that has something more valuable behind it. If the piece behind is the king, the pinned piece cannot legally move at all.",
+        "s2": "Pin the knight to the black king with your bishop."
+      },
+      "discovered": {
+        "title": "Discovered attacks",
+        "summary": "Move one piece, attack with another.",
+        "s1": "A discovered attack happens when you move a piece out of the way and reveal an attack from the piece behind it. If the revealed attack is a check, the moving piece gets a free hand.",
+        "s2": "Capture the queen with the knight. The rook then gives check on the e-file."
+      },
+      "mate-in-one": {
+        "title": "Mate in one",
+        "summary": "Two rooks and the ladder.",
+        "s1": "Two rooks can drive a king to the edge. One rook cuts off a rank, the other delivers the check on the next one.",
+        "s2": "Find the checkmate in one move."
+      },
+      "stalemate": {
+        "title": "Stalemate",
+        "summary": "The draw you must avoid.",
+        "s1": "If the player to move has no legal move and is not in check, the game is a draw by stalemate. When you are winning, always make sure your opponent still has a move, unless you give checkmate.",
+        "s2": "Find the checkmate, and be careful: most queen moves here are stalemate."
+      },
+      "skewer": {
+        "title": "Skewer",
+        "summary": "Attack a valuable piece and win what hides behind it.",
+        "s1": "A skewer is a pin in reverse: you attack a valuable piece in a line, it has to move, and you capture the piece behind it. Rooks, bishops and queens skewer along lines.",
+        "s3": "Check the king along the file so the queen behind it falls."
+      },
+      "double-attack": {
+        "title": "Double attack",
+        "summary": "One move, two threats: the opponent can only answer one.",
+        "s1": "A double attack makes two threats at once. The queen is the classic piece for it because it attacks in every direction. Look for moves that check the king and attack another piece at the same time.",
+        "s2": "Check the king and attack the rook at the same time."
+      },
+      "back-rank": {
+        "title": "Back-rank mate",
+        "summary": "A king trapped behind its own pawns is easy prey for a rook.",
+        "s1": "If a king has no escape squares because its own pawns block the second rank, a rook or queen check on the first rank can be checkmate. Make a flight square (a luft) in your own games.",
+        "s2": "Deliver checkmate on the back rank.",
+        "s3": "Capture the rook with check. Is it checkmate?"
+      },
+      "smothered-mate": {
+        "title": "Smothered mate",
+        "summary": "A knight checkmates a king surrounded by its own pieces.",
+        "s1": "The knight is the only piece that jumps. When the king is boxed in by its own pieces, a knight check can be mate. This is called a smothered mate.",
+        "s2": "Find the smothered mate with the knight."
+      },
+      "ladder-mate": {
+        "title": "Two-rook mate",
+        "summary": "Two rooks push the king to the edge one rank at a time.",
+        "s1": "With two rooks you can checkmate by the ladder method: one rook cuts off a rank, the other gives check, and you climb up the board. Never put a rook where the king can take it.",
+        "s2": "Checkmate in one with the second rook.",
+        "s3": "Cut off the king by moving a rook to the next rank safely."
+      },
+      "queen-mate": {
+        "title": "King and queen mate",
+        "summary": "Win with a queen by shrinking the king's space.",
+        "s1": "With king and queen against a lone king, bring your own king close. A queen a knight's move away from the enemy king restricts it without risk of stalemate. Always check that the enemy has a legal move before you play.",
+        "s2": "Checkmate in one.",
+        "s3": "Do not stalemate. Which queen move restricts the king and keeps it moving?"
+      },
+      "opposition": {
+        "title": "Opposition",
+        "summary": "Kings face each other: the player who must move gives way.",
+        "s1": "Kings can never touch. When they face each other with one square between them, the player who has to move must step aside. This is the opposition, and it decides most king and pawn endings.",
+        "s2": "Bring the king beside the pawn so it can advance safely."
+      },
+      "square-rule": {
+        "title": "The rule of the square",
+        "summary": "Can the king catch the passed pawn? Draw a square.",
+        "s1": "To know whether a king can catch a passed pawn, imagine a square from the pawn to its promotion rank. If the king can step into that square, it catches the pawn. If not, the pawn promotes.",
+        "s2": "Black's king is outside the square. Push the pawn."
+      },
+      "pin-win": {
+        "title": "Winning a pinned piece",
+        "summary": "Attack a pinned piece again and again.",
+        "s1": "A pinned piece cannot move without exposing something more valuable. Add attackers to it and win it. The pawn is a great attacker because it is cheap.",
+        "s2": "The knight is pinned to its king. Attack it with a pawn."
+      },
+      "center-control": {
+        "title": "Control the center",
+        "summary": "Pawns and pieces in the center see more of the board.",
+        "s1": "The four central squares (d4, e4, d5, e5) give your pieces the most freedom. Begin with a central pawn move.",
+        "s2": "Play a good first move."
+      },
+      "develop": {
+        "title": "Develop your pieces",
+        "summary": "Bring pieces out before you attack.",
+        "s1": "Every move in the opening should add a piece to the game. Knights before bishops, and avoid moving the same piece twice or sending the queen out early.",
+        "s2": "Develop a piece."
+      },
+      "scholars-mate": {
+        "title": "Scholar's mate",
+        "summary": "The fastest trap, and how to avoid it.",
+        "s1": "The queen and bishop attack f7 (or f2) together. Against beginners it works. If you defend correctly it just loses time for the attacker. Defend f7 early.",
+        "s2": "Finish the Scholar's mate.",
+        "s3": "You are Black. Stop the threat on f7."
+      },
+      "fools-mate": {
+        "title": "Fool's mate",
+        "summary": "The shortest game in chess, and a lesson about the king's diagonal.",
+        "s1": "After 1.f3 e5 2.g4 the black queen finds checkmate on h4. Opening the diagonal to your own king is dangerous. Keep an eye on your king's diagonals.",
+        "s2": "Black to move: checkmate."
+      },
+      "safe-move": {
+        "title": "Check before you move",
+        "summary": "Checks, captures, threats: the habit that avoids blunders.",
+        "s1": "Before every move ask three things. What does my opponent threaten? Is my piece safe on the square I am moving to? Can I capture something for free? Most beginner losses are one unprotected piece.",
+        "s2": "The queen is unprotected. Capture it."
+      },
+      "piece-values": {
+        "title": "Piece values",
+        "summary": "Pawn 1, knight 3, bishop 3, rook 5, queen 9.",
+        "s1": "Use points to judge trades: pawn 1, knight 3, bishop 3, rook 5, queen 9. A rook for a knight and a pawn is a loss. Trade when you are ahead and avoid it when you are behind. Two bishops together are worth a bit more.",
+        "s2": "Capture the rook with your bishop. A bishop (3) for a rook (5) wins material."
+      },
+      "pawn-structure": {
+        "title": "Pawn structure",
+        "summary": "Doubled, isolated and passed pawns.",
+        "s1": "Pawns cannot move backwards, so their structure is a long-term fact. Doubled pawns (two on a file) and isolated pawns (no friendly pawn on adjacent files) are weak. A passed pawn (no enemy pawn in front or beside it) is a strength: push it.",
+        "s2": "The pawn is passed. Push it."
+      },
+      "draws": {
+        "title": "Ways a game can be drawn",
+        "summary": "Stalemate, repetition, fifty moves and dead positions.",
+        "s1": "A game is drawn by agreement, by stalemate (no legal move and not in check), by threefold repetition, by the fifty-move rule (fifty moves without a capture or pawn move), or when neither side can possibly win, like king against king. Learn to use these when you are worse.",
+        "s2": "This is stalemate: Black is not in check but has no legal move. It is a draw."
+      },
+      "discovered-check": {
+        "title": "Discovered check",
+        "summary": "Move one piece, and another one gives check.",
+        "s1": "In a discovered check you move a piece out of the way of a rook, bishop or queen behind it. The moving piece can attack something at the same time, so the opponent cannot answer both.",
+        "s2": "Move the knight with a discovered check that also wins the queen."
+      },
+      "mate-in-two": {
+        "title": "Mate in two",
+        "summary": "Plan two moves ahead: check, then finish.",
+        "s1": "A mate in two means you move, the opponent replies and then you checkmate, whatever they do. Look first at forcing moves: checks that leave few answers.",
+        "s2": "White mates in two. Find the first move, a check that leaves the king one escape."
+      }
+    },
+    "tab": {
+      "lessons": "レッスン",
+      "scenarios": "シナリオ",
+      "campaigns": "キャンペーン"
+    },
+    "yourMove": "あなたの番です（{side}）。駒をタップし、次に移動先をタップします。",
+    "hint": "ヒントを表示"
+  },
+  "themes": {
+    "subtitle": "盤と駒は独立しています。好きな盤と好きな駒セットを自由に組み合わせられます。テーマは取り込めるただのファイルです。",
+    "tab": {
+      "gallery": "ギャラリー",
+      "create": "作成"
+    },
+    "import": "テーマを取り込む",
+    "dropHint": "または .cctheme ファイルをこのページのどこかにドロップ",
+    "installed": "テーマ「{name}」をインストールしました",
+    "importFailed": "このテーマはインストールできません",
+    "nowUsing": "使用中",
+    "nowBoard": "盤",
+    "nowPieces": "駒",
+    "demo": "アニメーションをデモ再生",
+    "demoHint": "移動・駒取り・エフェクトは選択中のテーマに従います。",
+    "hoverHint": "カードにカーソルを合わせるとアニメーションを確認できます。",
+    "filter": {
+      "all": "すべて",
+      "complete": "盤＋駒",
+      "boards": "盤",
+      "pieces": "駒",
+      "imported": "取り込み済み"
+    },
+    "use": "このテーマを使う",
+    "useBoard": "盤として使う",
+    "usePieces": "駒として使う",
+    "inUse": "使用中",
+    "boardInUse": "盤を使用中",
+    "piecesInUse": "駒を使用中",
+    "remove": "削除",
+    "removeTitle": "テーマを削除しますか？",
+    "removeBody": "「{name}」はこの端末から削除されます。対局には影響しません。",
+    "removed": "テーマを削除しました",
+    "by": "作者：{author}",
+    "license": "ライセンス：{license}",
+    "empty": "この条件に合うテーマはありません。",
+    "badge": {
+      "board": "盤",
+      "pieces": "駒",
+      "tilt": "3D ビュー",
+      "animated": "アニメーション",
+      "hd": "HD テクスチャ",
+      "imported": "取り込み済み"
+    },
+    "studio": {
+      "warnTitle": "あえて基本的なツールです",
+      "warnBody": "このスタジオでは、色、グラデーション、自分のテクスチャ、内蔵エフェクトから盤のテーマを作れます。テーマ作成の最良の方法ではなく、3D の駒モデル、アニメーションする駒、レンダリングした駒は作れません。それらには theme.json 用のテキストエディタと Blender などの制作ツールが必要です。形式を学ぶ最初の一歩としてお使いください。",
+      "previewNote": "プレビューには現在の駒が使われます。",
+      "identity": "基本情報",
+      "name": "名前",
+      "id": "テーマ ID",
+      "author": "作者",
+      "license": "ライセンス",
+      "description": "説明",
+      "squares": "マス目",
+      "light": "明るいマス",
+      "dark": "暗いマス",
+      "lightTex": "明るいマスのテクスチャ",
+      "darkTex": "暗いマスのテクスチャ",
+      "chooseImage": "画像を選択",
+      "clearImage": "画像を削除",
+      "gloss": "光沢",
+      "bevel": "ベベル",
+      "grid": "光るグリッド線",
+      "gridColor": "グリッドの色",
+      "frame": "フレーム",
+      "frameWidth": "フレームの幅",
+      "frameColor": "フレームの色",
+      "frameTex": "フレームのテクスチャ",
+      "glow": "光るフレーム",
+      "glowColor": "光の色",
+      "scene": "シーン",
+      "bg1": "背景の中心",
+      "bg2": "背景の外縁",
+      "tilt": "3D の傾き",
+      "highlights": "ハイライト",
+      "hlStyle": "スタイル",
+      "hlFill": "塗りつぶし",
+      "hlRing": "リング",
+      "hlGlow": "グロー",
+      "hlLast": "直前の手",
+      "hlSel": "選択中のマス",
+      "effects": "エフェクト",
+      "particles": "パーティクル",
+      "pNone": "なし",
+      "pSnow": "雪",
+      "pEmbers": "火の粉",
+      "pSparkles": "きらめき",
+      "sweep": "光のスイープ",
+      "vignette": "ビネット",
+      "install": "インストールして盤として使う",
+      "download": ".cctheme をダウンロード",
+      "needName": "まずテーマに名前と有効な ID（小文字、数字、ハイフン）を付けてください。",
+      "bigImage": "この画像は 6 MB を超えています。",
+      "installedOk": "インストールして使用中です。",
+      "guideTitle": "テーマのしくみ",
+      "guideFormat": "テーマは .cctheme ファイルです。ルートに theme.json を置き、画像（png、webp、jpg、svg）を加えた ZIP アーカイブで、完全に宣言的でありコードは一切含みません。取り込み時にすべてが検証され、未知のフィールド、範囲外の値、安全でないパス、偽の画像、サイズ超過のファイルは、詳しいメッセージとともに拒否されます。",
+      "guideFieldsTitle": "theme.json の主なフィールド（形式 1）",
+      "guideFields": "format（1 であること）、id、name、version（1.0.0）、author、license、description。そのあとに board や pieces を記述します。\nboard.view.tilt：カメラの傾き（度）。0 が真上で、0 より大きいと本物の 3D シーンで描画されます。board.lighting：露出、environment（反射）、キーライトとフィルライトの色。board.scene：背景。board.frame：マス単位の幅、塗り、ベベル、グロー。board.squares.light / dark：色、グラデーションまたはテクスチャに加え、光沢、ベベル、グリッド。board.highlights：fill / ring / glow のスタイルと色。board.ambient：スイープ、パーティクル、ビネット。\npieces.model：白と黒のマテリアルを持つ 3D のスタントン型の駒。または pieces.source：{piece}（wK、bQ…）を含み、必要に応じて {res}（1x、2x、4x）も含むパスパターンで指定する画像スプライトと、baseSize、scale、anchor、offsetY、frames。どちらの形式も shadow、idle（float / breathe / glow / frames）、motion（slide / arc / hop、easing、lift、squash、trail、impact）、capture（fade / burst / shatter / dissolve）に対応します。",
+      "guide3dTitle": "3D テーマの作り方（スタジオでは作れません）",
+      "guide3d": "本物の 3D は組み込み済みです。テーマが pieces.model を使うか、盤の tilt が 0 より大きい場合、アプリは遠近カメラ、ライト、影、反射を備えた本物の WebGL シーンを描画します。\n1. プロシージャル駒。theme.json で pieces.model にオブジェクトを設定します。style は staunton、白と黒のマテリアル、必要なら scale を指定します。マテリアルには color、metalness、roughness、clearcoat、transmission（ガラス）、ior、emissive、emissiveIntensity、opacity を指定できます。磨いた金：metalness 1、roughness 0.2。ガラス：transmission 0.9、roughness 0.05。象牙：roughness 0.3、clearcoat 0.6。\n2. シーン。board.view.tilt（0～65 度）で、カメラが真上からどれだけ傾くかを決めます。board.lighting は露出、反射、キーライトとフィルライトの色を設定します。マス目、フレーム、光沢は用意したものから作られます。継ぎ目のないマスのテクスチャを 1024 px で2枚（明るいマスと暗いマス）、フレーム用に1枚描いてください。\n3. アニメーション：pieces.idle、pieces.motion（slide、arc、hop、トレイルとインパクトリング付き）、pieces.capture（fade、burst、shatter、dissolve）、board.ambient（パーティクル、光のスイープ）、board.frame.glow。\n4. 自作モデルの駒（Blender など任意の 3D ツール）：12 種類の駒を、同じカメラから透過画像として 1024、512、256 px でレンダリングし、pieces/4x、pieces/2x、pieces/1x に wP、wN、wB、wR、wQ、wK、bP … bK という名前で保存します。pieces.source を pieces/{res}/{piece}.webp に、resolutions を [\"1x\",\"2x\",\"4x\"] に、baseSize を 256 に設定し、anchor.y は画像内で駒の足元がある位置にします。影は焼き込まないでください。駒は 3D シーン内でビルボードとして立ち、やわらかい影が付きます。アニメーションする駒は、駒ごとにフレームを横一列に並べたストリップを1枚レンダリングし、pieces.frames を設定して pieces.idle.style を frames にします。\n5. フォルダの中身を ZIP にし（theme.json はサブフォルダの中ではなく、アーカイブのルートに置きます）、拡張子を .cctheme に変えて取り込みます。問題があれば、取り込み時に正確に知らせてくれます。\n制限：アーカイブは 1 つにつき 64 MB、画像は 8192 px・36 メガピクセルまで、png / webp / jpg / svg のみ。独自の 3D メッシュ（glTF）とシェーダーは形式 1 には含まれません。メッシュローダーには専用のセキュリティレビューが必要なため、現時点ではプロシージャルなスタントンモデルとスプライトのみ受け付けます。"
+    }
+  },
+  "settings": {
+    "appearance": "外観",
+    "colorMode": "カラーモード",
+    "modeSystem": "システムに合わせる",
+    "modeLight": "ライト",
+    "modeDark": "ダーク",
+    "accent": "アクセントカラー",
+    "reduceMotion": "動きとエフェクトを減らす",
+    "qualityLabel": "グラフィックス品質",
+    "qualityAuto": "自動",
+    "qualityHigh": "高",
+    "qualityLow": "低（メモリとバッテリーを節約）",
+    "qualityHint": "盤の画素密度を制限します。",
+    "language": "言語",
+    "languageHint": "現在：{current}。システム言語：{system}。翻訳はまだインストールされていないため、英語が使われます。",
+    "game": "対局",
+    "defaultTc": "既定の持ち時間",
+    "allowUndo": "待ったを許可",
+    "about": "このアプリについて",
+    "aboutText": "CaissoraChess は無料で、広告はなく、データはこの端末内に保存されます。",
+    "viewMode": "盤の表示",
+    "viewAuto": "テーマに従う（2D または 3D）",
+    "view2d": "常にフラット 2D",
+    "viewHint": "フラット 2D はバッテリーや古いグラフィックスカードへの負荷が軽くなります。3D 専用の駒はクラシックセットに置き換えられます。",
+    "languageOnline": "「ダウンロード」と表示された言語はプロジェクトのリポジトリから一度だけ取得され、その後はオフラインで使えます。",
+    "languageOffline": "オフラインです：インストール済みの言語のみ表示されます。",
+    "data": {
+      "title": "あなたのデータ",
+      "local": "作成したものはすべてこの端末に保存されます：対局、解析、問題の結果、設定、取り込んだテーマ。アカウントも広告も追跡もありません。",
+      "network": "アプリがネットに接続するのは、問題・オープニング・言語をダウンロードするなど、あなたが操作したときだけです。あなたに関する情報は送信されません。",
+      "backup": "バックアップで、コピーを保管したり別の端末へ移したりできます。"
+    }
+  },
+  "puzzles": {
+    "tab": {
+      "solve": "解く",
+      "browse": "探す",
+      "library": "ライブラリ",
+      "stats": "統計"
+    },
+    "noneTitle": "ダウンロード済みのパズルはまだありません",
+    "noneText": "問題は Lichess のデータベースから取得します。ライブラリでいくつかダウンロードすればオフラインで使えます。",
+    "openLibrary": "ライブラリを開く",
+    "ratingMin": "最低レーティング",
+    "ratingMax": "最高レーティング",
+    "addTheme": "テーマを追加…",
+    "removeFilter": "このフィルターを削除",
+    "openingTag": "オープニングタグ（例：Sicilian_Defense）",
+    "savedOnly": "保存済みのみ",
+    "unsolvedOnly": "未解決のみ",
+    "matches": "該当するパズル {n} 問",
+    "noMatch": "ダウンロード済みのパーティションに、この条件に合うパズルはありません。",
+    "pick": "「次のパズル」を押して始めましょう。",
+    "rating": "レーティング {n}",
+    "opponentMoves": "相手の指し手…",
+    "yourMoveWhite": "あなたの番です: 白番。",
+    "yourMoveBlack": "あなたの番です: 黒番。",
+    "correct": "正解です！その調子。",
+    "wrong": "その手ではありません。もう一度。",
+    "illegal": "その手は指せません。",
+    "solved": "正解！🎉",
+    "gaveUp": "解答はこちらです。",
+    "next": "次のパズル",
+    "hint": "ヒント",
+    "giveUp": "解答を表示",
+    "save": "パズルを保存",
+    "unsave": "保存を解除",
+    "loadMore": "さらに読み込む",
+    "libraryTitle": "パズルライブラリ",
+    "libraryText": "この端末に {total} 問あります。",
+    "download": "ダウンロード",
+    "imported": "{rows} 問を追加しました。",
+    "stat": {
+      "attempts": "挑戦回数",
+      "solved": "正解数",
+      "clean": "ミスなしで正解",
+      "streak": "現在の連続正解",
+      "avgTime": "平均時間",
+      "recentRating": "最近解いたレーティング",
+      "saved": "保存したパズル",
+      "byTheme": "テーマ別",
+      "empty": "パズルをいくつか解くと、統計が表示されます。"
+    },
+    "theme": {
+      "advancedPawn": "進んだポーン",
+      "advantage": "優勢",
+      "anastasiaMate": "アナスタシアのメイト",
+      "arabianMate": "アラビアンメイト",
+      "attackingF2F7": "f2/f7 への攻撃",
+      "attraction": "アトラクション",
+      "backRankMate": "バックランクメイト",
+      "balestraMate": "バレストラのメイト",
+      "bishopEndgame": "ビショップのエンドゲーム",
+      "blindSwineMate": "ブラインドスワインメイト",
+      "bodenMate": "ボーデンのメイト",
+      "capturingDefender": "守備駒の除去",
+      "castling": "キャスリング",
+      "clearance": "クリアランス",
+      "collinearMove": "同一線上の手",
+      "cornerMate": "コーナーメイト",
+      "crushing": "圧倒",
+      "defensiveMove": "守りの手",
+      "deflection": "デフレクション",
+      "discoveredAttack": "ディスカバードアタック",
+      "discoveredCheck": "ディスカバードチェック",
+      "doubleBishopMate": "ダブルビショップメイト",
+      "doubleCheck": "ダブルチェック",
+      "dovetailMate": "ダブテイルメイト",
+      "enPassant": "アンパッサン",
+      "endgame": "エンドゲーム",
+      "epauletteMate": "エポレットメイト",
+      "equality": "互角",
+      "exposedKing": "むき出しのキング",
+      "fork": "フォーク",
+      "hangingPiece": "守られていない駒",
+      "hookMate": "フックメイト",
+      "interference": "インターフェアレンス",
+      "intermezzo": "インテルメッツォ",
+      "killBoxMate": "キルボックスメイト",
+      "kingsideAttack": "キングサイドアタック",
+      "knightEndgame": "ナイトのエンドゲーム",
+      "long": "長手数パズル",
+      "master": "マスターの対局",
+      "masterVsMaster": "マスター対マスター",
+      "mate": "メイト",
+      "mateIn1": "1手詰め",
+      "mateIn2": "2手詰め",
+      "mateIn3": "3手詰め",
+      "mateIn4": "4手詰め",
+      "mateIn5": "5手詰め",
+      "middlegame": "ミドルゲーム",
+      "morphysMate": "モーフィーのメイト",
+      "oneMove": "1手パズル",
+      "opening": "オープニング",
+      "operaMate": "オペラメイト",
+      "pawnEndgame": "ポーンのエンドゲーム",
+      "pillsburysMate": "ピルズベリーのメイト",
+      "pin": "ピン",
+      "promotion": "プロモーション",
+      "queenEndgame": "クイーンのエンドゲーム",
+      "queenRookEndgame": "クイーンとルークのエンドゲーム",
+      "queensideAttack": "クイーンサイドアタック",
+      "quietMove": "静かな手",
+      "rookEndgame": "ルークのエンドゲーム",
+      "sacrifice": "サクリファイス",
+      "short": "短手数パズル",
+      "skewer": "スキュアー",
+      "smotheredMate": "スマザードメイト",
+      "superGM": "スーパーGMの対局",
+      "swallowstailMate": "スワローテイルメイト",
+      "trappedPiece": "閉じ込められた駒",
+      "triangleMate": "トライアングルメイト",
+      "underPromotion": "アンダープロモーション",
+      "veryLong": "超長手数パズル",
+      "vukovicMate": "ヴコヴィッチのメイト",
+      "xRayAttack": "Xレイアタック",
+      "zugzwang": "ツークツワンク"
+    },
+    "getTitle": "オフライン用にダウンロード",
+    "getText": "数を選んでください。各セットは難易度とテーマのランダムな組み合わせです。",
+    "amount": "{n} 問",
+    "browseTitle": "1問ずつ選ぶ",
+    "browseText": "実際の問題をプレビューして、気に入ったものだけダウンロードします。",
+    "browseLoad": "問題を表示",
+    "browseOthers": "別の問題を表示",
+    "keepAll": "表示中をすべてダウンロード",
+    "have": "端末にあります",
+    "loading": "読み込み中…",
+    "removeAll": "ダウンロード済みの問題をすべて削除",
+    "remove": "削除"
+  },
+  "study": {
+    "white": "白",
+    "black": "黒",
+    "thinking": "エンジンが考えています…",
+    "yourMove": "あなたの番です。",
+    "mateWhite": "チェックメイト: 白の勝ち。",
+    "mateBlack": "チェックメイト: 黒の勝ち。",
+    "drawn": "この対局は引き分けです。",
+    "playWhite": "ここから白で指す",
+    "playBlack": "ここから黒で指す",
+    "hint": "盤上の駒を動かすと別の手（「もしも」）を試せます。エンジンが応じるので、実際の対局と比べられます。",
+    "variation": "{move} 手目からの変化",
+    "engineReplies": "エンジンの応手",
+    "level": "エンジンのレベル",
+    "levelMax": "最大",
+    "compare": "対局と比較",
+    "backToGame": "対局に戻る",
+    "compareNone": "この変化はまだ対局と同じ局面に達していません。あと数手指してください。",
+    "compareBetter": "{move} 手目の後：あなたの変化は実際の対局より良い結果です（対局 {orig}、あなた {mine}）。",
+    "compareWorse": "{move} 手目の後：あなたの変化は実際の対局より悪い結果です（対局 {orig}、あなた {mine}）。",
+    "compareEqual": "{move} 手目の後：実際の対局とほぼ同じです（対局 {orig}、あなた {mine}）。",
+    "analyse": "対局を振り返る",
+    "cancel": "停止",
+    "analysing": "すべての局面を解析中…",
+    "depth": "解析速度",
+    "fast": "高速",
+    "normal": "標準",
+    "deep": "深く",
+    "graph": "評価グラフ（白が線の上）",
+    "decisive": "決定的な場面",
+    "noDecisive": "決定的なミスはありません。両者ともきれいに指しました。",
+    "showBest": "最善手を表示",
+    "tryIt": "自分で探す",
+    "exercise": "{side} のより良い手を見つけてください。",
+    "exerciseOk": "正解: エンジンの選択と同じです。",
+    "exerciseNo": "その手ではありません。もう一度。",
+    "class": {
+      "brilliant": "ブリリアント",
+      "great": "好手",
+      "best": "最善",
+      "excellent": "素晴らしい",
+      "good": "好手",
+      "inaccuracy": "疑問手",
+      "miss": "見逃し",
+      "mistake": "悪手",
+      "blunder": "大悪手"
+    },
+    "comment": {
+      "inaccuracy": "{side} は {san} を指しました。約 {pawns} ポーン分の小さなミスです。エンジンは {best} を推奨しました。",
+      "mistake": "{side} は {san} を指しました。約 {pawns} ポーン分の悪手です。エンジンは {best} を推奨しました。",
+      "blunder": "{side} は {san} を指しました。約 {pawns} ポーン分の重大な大悪手です。エンジンは {best} を推奨しました。",
+      "good": "{san} は問題ありません。",
+      "best": "{san} はエンジンの選択です。",
+      "mateAhead": "{side} が {san} を指し、{mate} 手で強制メイトとなる局面になりました。",
+      "allowsMate": "{side} は {san} を指しましたが、{mate} 手での強制メイトを許してしまいます。エンジンは {best} を推奨しました。",
+      "brilliant": "{san} はブリリアント：駒の犠牲で局面を強く保ちます。",
+      "great": "{san} は好手：局面を保てる唯一の手でした。",
+      "excellent": "{san} は素晴らしい手で、エンジンの選択にほぼ匹敵します。",
+      "miss": "{san} はチャンスを逃しました：相手がミスした直後で、{best} の方が強い手でした。"
+    },
+    "summary": "対局レビュー",
+    "accuracyOf": "{side}の正確度",
+    "accuracyHelp": "正確度は各手をエンジンの最善手と比較したものです。100 なら常に最善手を指したことになります。ラベルは、その手で失った勝率の大きさを示します。",
+    "why": {
+      "hangsMoved": "理由：{square} の{piece}をそのまま取られます。",
+      "leavesEnPrise": "理由：{square} の{piece}を取られる状態で放置しています。",
+      "missedMateNow": "理由：1手でチェックメイトがありました。",
+      "missedCapture": "理由：{square} の{piece}をただで取れました。",
+      "missedFork": "理由：{piece}を {square} に動かすと2つの駒を同時に攻撃できました。",
+      "missedPromotion": "理由：{square} でプロモーションできました。",
+      "none": "単独の戦術では説明できません。形勢が単に悪化しました（最善手を参照）。"
+    }
+  },
+  "memory": {
+    "title": "あなたのオープニング記憶",
+    "intro": "レパートリーを作れば、Caissora が忘れる直前に各手順を再び出題します。",
+    "stat": {
+      "total": "レパートリーの手順数",
+      "due": "今すぐ復習",
+      "learned": "よく覚えた",
+      "recognition": "認識の正解率"
+    },
+    "startReview": "復習する手順（{n}）",
+    "emptyHint": "レパートリーが空です。下でオープニングを検索し、白または黒として追加してください。",
+    "nothingDue": "復習するものはありません。あとでまた来るか、認識練習をしましょう。",
+    "white": "白",
+    "black": "黒",
+    "lapses": "{a} 回の復習中 {n} 回忘れた",
+    "dueNow": "今すぐ復習",
+    "dueIn": "あと {d} 日",
+    "remove": "レパートリーから削除",
+    "added": "「{name}」をレパートリーに追加しました。",
+    "weak": {
+      "title": "苦手な手順",
+      "hint": "最もよく忘れる、または最も長く放置している変化です。",
+      "none": "苦手な手順はまだありません。まず手順をいくつか復習してください。"
+    },
+    "repertoire": {
+      "title": "レパートリー",
+      "none": "手順はまだありません。"
+    },
+    "add": {
+      "title": "レパートリーに追加",
+      "hint": "この手順を指す色を選んでください。"
+    },
+    "addWhite": "白として",
+    "addBlack": "黒として",
+    "review": {
+      "go": "手順を記憶から指してください。",
+      "as": "あなたは{colour}です。",
+      "progress": "{n} / {total}",
+      "next": "次へ",
+      "stop": "戻る",
+      "done": "復習が完了しました。"
+    },
+    "doneTitle": {
+      "clean": "オープニング完了: 完璧です！",
+      "hinted": "オープニング完了（ヒントあり）",
+      "failed": "間違いです: このオープニングは明日また出題されます"
+    },
+    "result": {
+      "clean": "覚えていました。次の復習は {d} 日後です。",
+      "hinted": "ヒントありで覚えていました。次の復習は {d} 日後です。",
+      "failed": "忘れていました: 明日また出題されます。"
+    },
+    "recognition": {
+      "start": "オープニング認識",
+      "title": "このオープニングは何？",
+      "hint": "指された手からオープニングの名前を答えてください。",
+      "right": "正解です！",
+      "wrong": "正解は {name}（{eco}）でした。"
+    },
+    "stress": {
+      "title": "レパートリーのストレステスト",
+      "intro": "Stockfish が対戦相手を務めます。相手が外れられる各局面で、あなたのレパートリーがカバーしていない妥当な応手を探します。",
+      "run": "ストレステストを実行",
+      "running": "Stockfish がレパートリーを調べています…",
+      "needRepertoire": "まずレパートリーに手順を追加してください。",
+      "none": "カバーされていない応手は見つかりませんでした, このチェックではレパートリーは十分に機能しています。",
+      "summary": "カバーされていない応手が {n} 件見つかり、そのうち {danger} 件はあなたにとって危険です。",
+      "danger": "危険",
+      "playable": "指せる",
+      "detail": "あなたにとってのエンジン評価：{eval}。この手を選びそうな相手のスタイル：{styles}。",
+      "noStyle": "特になし",
+      "train": "この変化を練習",
+      "more": "ほか {n} 件は非表示です。",
+      "trainAs": "集中トレーニング: あなたは{colour}です：エンジンの最善手を見つけてください。",
+      "result": {
+        "clean": "最善の手順を見つけました。",
+        "hinted": "完了（ヒントあり）。",
+        "failed": "エンジンの選択ではありません: 一覧からやり直してください。"
+      }
+    },
+    "notReviewed": "未復習"
+  },
+  "dna": {
+    "title": "あなたのチェス DNA",
+    "empty": "まず対局をして保存してください。スタイルのプロフィールはそこから作られます。",
+    "noData": "データ不足",
+    "needMore": "対局数が足りません（現在 {n} 局）",
+    "dim": {
+      "aggression": "攻撃性",
+      "tactics": "戦術",
+      "defence": "守備",
+      "strategy": "戦略",
+      "endgames": "終盤"
+    },
+    "label": {
+      "attacker": "あなたは攻撃型です。駒取りやチェックが早い段階から頻繁に現れます。",
+      "positional": "あなたはポジショナルな棋風です。素早い攻撃よりも、辛抱強い駒の運びを好みます。",
+      "resilient": "あなたは粘り強いタイプです。駒損をしても、しっかり得点します。",
+      "endgame": "あなたは終盤の名手です。盤上の駒が減ってから、しっかり勝ちきります。",
+      "balanced": "あなたのスタイルは、攻撃と駒の運びのバランスが取れています。",
+      "unknown": "スタイルを説明するには、まだ対局数が足りません。"
+    },
+    "record": "{n} 局で {w} 勝 {d} 分 {l} 敗、平均 {plies} 手。",
+    "evolution": {
+      "title": "変遷",
+      "need": "スタイルの変化を見るには、少なくとも2ブロック分の対局が必要です。",
+      "hint": "各点は約 {n} 局のブロックです。"
+    },
+    "habits": {
+      "title": "習慣",
+      "first": "白番では {of} 局中 {n} 局で {mv} から始めています。",
+      "e4": "黒番で 1.e4 に対しては、{of} 局中 {n} 局で {mv} と応じています。",
+      "early": "15 手以内に負けた対局：{n} 局。"
+    },
+    "method": "スコアはこの端末内で、保存した対局とパズルの結果から計算する簡易的な指標です。エンジンも当て推量も使いません。十分な対局数がない項目は空欄のままになります。",
+    "privacy": "あなたのチェスDNAは、保存した対局と問題の結果からこの端末で計算されます。アップロードされず、他の人と比較されることもありません。"
+  },
+  "language": {
+    "choose": "言語を選択",
+    "chooseHint": "言語は一度ダウンロードすれば、その後はオフラインで使えます。",
+    "offlineHint": "オフラインです：英語とインストール済みの言語のみ表示されます。",
+    "download": "ダウンロード",
+    "downloading": "ダウンロード中…",
+    "failed": "言語をインストールできませんでした：{error}"
+  },
+  "backup": {
+    "title": "バックアップと復元",
+    "intro": ".caissora ファイルには、対局、設定、レパートリー、パズルの進捗、インストール済みのテーマが含まれます。ダウンロードしたデータセットは含まれません。",
+    "create": "バックアップを作成",
+    "fromFile": "ファイルから復元…",
+    "restore": "復元",
+    "confirm": "データを置き換えますか？",
+    "none": "バックアップはまだありません。",
+    "where": "保存先：{path}",
+    "created": "バックアップを保存しました：{name}（{size}）。",
+    "restored": "{n} 件の項目と {themes} 件のテーマを復元しました。再読み込みしています…",
+    "tooLarge": "このファイルはバックアップとしては大きすぎます。"
+  },
+  "companion": {
+    "name": "Caissora",
+    "opening": "オープニング：{name}（{eco}）",
+    "tone": {
+      "label": "コンパニオン",
+      "coach": "コーチ: 解説する",
+      "friend": "友達: 気軽に",
+      "brief": "簡潔: 一言だけ",
+      "off": "オフ"
+    },
+    "hint": "コメントはこの端末内で、ルールと Stockfish の評価から生成されます。オンライン AI は使っていません。",
+    "coach": {
+      "best": {
+        "0": "素晴らしい: エンジンも好むような手です。",
+        "1": "正確です。局面のバランスをあなたに有利に保てました。",
+        "2": "お見事：的確で、狙いのある手です。"
+      },
+      "good": {
+        "0": "良い手です。もう少し良い手もありましたが、気にするほどではありません。",
+        "1": "堅実な選択です。局面をしっかりコントロールできています。",
+        "2": "妥当です。わずかな改善の余地はありましたが、方針は保たれています。"
+      },
+      "inaccuracy": {
+        "0": "小さな疑問手です。より積極的な選択肢がなかったか確認しましょう。",
+        "1": "最も正確とは言えません。指す前に、相手の狙いを自問してみましょう。",
+        "2": "ややあいまいな手です: 局面が少し難しくなりました。"
+      },
+      "mistake": {
+        "0": "悪手でした。指す前に、チェック、駒取り、脅威を書き出してみましょう。",
+        "1": "はっきりしたミスです。評価が大きく動きました。あとでこの局面を見直しましょう。",
+        "2": "気をつけて: この手は相手に本当のチャンスを与えました。"
+      },
+      "blunder": {
+        "0": "重大な大悪手です。深呼吸して、今は最善の守りを探しましょう。",
+        "1": "大きなミスです: でも、終わるまで勝負は分かりません。最も粘り強い手を探しましょう。",
+        "2": "痛い一手です。この局面は、あとで「手の検証」用に保存しておきましょう。"
+      },
+      "status": {
+        "winning": "はっきり優勢になりました。慎重に勝ちきりましょう：駒を交換し、反撃を避けます。",
+        "losing": "苦しい局面です。罠を探し、駒を残して、相手に難しい手を指させましょう。",
+        "equal": "局面は互角に戻りました。",
+        "mating": "{n} 手で強制メイトがあります。最後まで読み切りましょう！",
+        "mated": "警告：相手に {n} 手での強制メイトがあります。"
+      },
+      "start": "ようこそ。方針を持って指しましょう：展開し、センターを押さえ、キャスリングを。",
+      "won": "おめでとうございます！対局を振り返って、勝敗が決まった場面を確認しましょう。",
+      "lost": "負けはすべて学びです。棋譜庫でこの対局を解析できます。",
+      "draw": "引き分けです: 妥当な分け合いです。"
+    },
+    "friend": {
+      "best": {
+        "0": "ナイス！最高の一手！",
+        "1": "いいね！まさにそれ！",
+        "2": "おお、いい手！絶好調だね。"
+      },
+      "good": {
+        "0": "いい感じ。",
+        "1": "なかなかやるね！",
+        "2": "いいと思うよ。"
+      },
+      "inaccuracy": {
+        "0": "うーん、ちょっとぐらついたね。",
+        "1": "あれ、たぶん最善じゃないけど、大したことないよ。",
+        "2": "私ならもっと鋭い手を探したかな。"
+      },
+      "mistake": {
+        "0": "おっと: ちょっと痛いね。",
+        "1": "あちゃー。相手にチャンスをあげちゃったね。",
+        "2": "あー、今のはミスだね。気にしない気にしない！"
+      },
+      "blunder": {
+        "0": "うわっ！！深呼吸して。最善の守りを探そう。",
+        "1": "あーあ。まあ、誰にでもあることだよ。頑張ろう！",
+        "2": "きつかったね。でも続けよう、何が起こるか分からないよ。"
+      },
+      "status": {
+        "winning": "もう完全に勝ってるよ！焦らないでね。",
+        "losing": "厳しそう… でも、簡単には勝たせないようにしよう。",
+        "equal": "また互角に戻ったね。勝負はこれから！",
+        "mating": "{n} 手でメイト！見えてる？",
+        "mated": "気をつけて: あなたに対して {n} 手でメイトがあるよ！"
+      },
+      "start": "さあ始めよう！楽しんで、自分のチェスを指そう。",
+      "won": "やったね！いい対局だった！",
+      "lost": "いい勝負だった。どこがまずかったか見てみる？",
+      "draw": "引き分けだね。握手しよう！"
+    },
+    "brief": {
+      "best": {
+        "0": "最善。",
+        "1": "的確。",
+        "2": "好手。"
+      },
+      "good": {
+        "0": "良。",
+        "1": "可。",
+        "2": "OK。"
+      },
+      "inaccuracy": {
+        "0": "疑問手。",
+        "1": "不正確。",
+        "2": "小さなミス。"
+      },
+      "mistake": {
+        "0": "悪手。",
+        "1": "ミス。",
+        "2": "痛い。"
+      },
+      "blunder": {
+        "0": "大悪手。",
+        "1": "重大なミス。",
+        "2": "大ミス。"
+      },
+      "status": {
+        "winning": "優勢。",
+        "losing": "劣勢。",
+        "equal": "互角。",
+        "mating": "{n} 手でメイト。",
+        "mated": "{n} 手でメイトされます。"
+      },
+      "start": "幸運を。",
+      "won": "勝ち。",
+      "lost": "負け。",
+      "draw": "引き分け。"
+    }
+  },
+  "scenario": {
+    "title": "シナリオ",
+    "intro": "好きな局面を作り、色、対戦相手、時計、目標を選んで、プレイ、保存、またはコードで共有できます。",
+    "new": "新規シナリオ",
+    "none": "保存されたシナリオはまだありません。",
+    "import": "コードを取り込む",
+    "imported": "「{name}」を取り込みました。",
+    "play": "プレイ",
+    "edit": "編集",
+    "delete": "シナリオを削除",
+    "back": "戻る",
+    "retry": "再挑戦",
+    "full": "最大の強さ",
+    "name": "名前",
+    "yourColor": "あなたの色",
+    "opponent": "対戦相手",
+    "goalLabel": "目標",
+    "noteLabel": "メモ",
+    "saved": "シナリオを保存しました。",
+    "code": "シナリオコード",
+    "copied": "コードをクリップボードにコピーしました。",
+    "copyManually": "コードを選択してコピーしてください。",
+    "go": "準備はいいですか…",
+    "thinking": "相手が考えています…",
+    "yourTurn": "あなたの番です。",
+    "moves": "あなたの手数：{n}",
+    "success": "目標達成！",
+    "engineError": "エンジンを利用できません：{error}",
+    "fail": {
+      "lost": "負けてしまいました。もう一度挑戦しましょう！",
+      "drawn": "引き分けでした: 目標は勝利でした。",
+      "too_slow": "遅すぎました。目標には手数の制限がありました。",
+      "timeout": "時間切れです。"
+    },
+    "goal": {
+      "win": "相手をチェックメイトする。",
+      "winWithin": "{n} 手以内にチェックメイトする。",
+      "survive": "{n} 手の間、負けない。",
+      "kindWin": "勝利",
+      "kindWinWithin": "N 手以内に勝利",
+      "kindSurvive": "N 手生き残る"
+    },
+    "editor": {
+      "title": "シナリオ",
+      "board": "局面エディタ",
+      "palette": "駒",
+      "erase": "消去",
+      "valid": "有効な局面です。",
+      "badFen": "その FEN を読み取れませんでした。",
+      "toMove": "手番",
+      "whiteToMove": "白番",
+      "blackToMove": "黒番",
+      "fullStrength": "最大の強さ",
+      "clock": "あなたの時計",
+      "noClock": "時計なし",
+      "minutes": "{n} 分",
+      "test": "テストプレイ",
+      "save": "保存",
+      "share": "コードを共有",
+      "start": "初期配置",
+      "kingsOnly": "キングのみ"
+    }
+  },
+  "campaign": {
+    "title": "キャンペーン",
+    "intro": "短い章のつながりです。1つ終えると次が解放されます。",
+    "chapterCount": "{total} 章中 {done} 章",
+    "locked": "ロック中: 先に前の章を終えてください。",
+    "start": "章を開始",
+    "next": "次の章",
+    "back": "すべてのキャンペーン",
+    "chapter": "第 {n} 章",
+    "goalHeader": "あなたの課題",
+    "lesson": "覚えておくこと",
+    "allDone": "キャンペーン完了！",
+    "attempts": "{n} 回挑戦"
+  },
+  "campaigns": {
+    "endgames": {
+      "title": "エンドゲームの基本",
+      "summary": "勝ちのエンドゲームを本当の勝ちに変える技術を学びましょう。",
+      "chapters": {
+        "queen": {
+          "title": "キングとクイーン",
+          "task": "クイーンで詰ます",
+          "intro": "クイーンで相手のキングを遮断し、そのあと自分のキングを近づけます。ステイルメイトに注意：チェックメイトでない限り、相手のキングを指す手がない状態にしてはいけません。",
+          "done": "クイーンとキングのメイト：追い詰め、近づき、詰ます, そして必ず先にステイルメイトを確認しましょう。"
+        },
+        "rook": {
+          "title": "キングとルーク",
+          "task": "ルークで詰ます",
+          "intro": "相手のキングを段に沿って遮断し、自分のキングで一歩ずつ押し戻します。最後のチェックは、ルークが端に沿ってかけます。",
+          "done": "ルークとキングのメイト：囲いを一歩ずつ縮める。ルークはキングに攻撃される場所に置かない。"
+        },
+        "bishops": {
+          "title": "2つのビショップ",
+          "task": "2つのビショップで詰ます",
+          "intro": "2つのビショップは隣り合う斜めの筋を押さえ、キングを隅へ追い込みます。2つを並べたまま保ち、自分のキングも助けに向かわせましょう。",
+          "done": "2つのビショップで強制メイトはできますが、正しい隅でのみです, 焦らず進めましょう。"
+        },
+        "lucena": {
+          "title": "ルセナ・ポジション",
+          "task": "ブリッジを作る",
+          "intro": "ポーンは7段目にあり、あなたのキングはその前にいます。ルークで4段目にブリッジを作り、キングをポーンの進路から出してあげましょう。",
+          "done": "ルセナ：ルークを4段目へ、そしてチェックからキングを守る。"
+        },
+        "pawn": {
+          "title": "クイーン対ポーン",
+          "task": "ポーンを止める",
+          "intro": "昇格直前のポーンは危険ですが、クイーンのチェックを使えば、相手のキングを自分のポーンの前に引きずり込めます。そのあとあなたのキングが追いつきます。",
+          "done": "キングを不都合なマスに追いやるチェックは、テンポを稼ぎます。"
+        }
+      }
+    },
+    "tactics": {
+      "title": "タクティクスのパターン",
+      "summary": "定番の詰みのパターンを見抜いて、対局を締めくくりましょう。",
+      "chapters": {
+        "backrank": {
+          "title": "バックランクメイト",
+          "task": "詰みを見つける",
+          "intro": "自分のポーンに囲まれたキングには逃げ場がありません。ルークやクイーンが1段目に入れば詰みです。",
+          "done": "バックランクメイト：相手のキングに逃げ道（ルフト）がないときは、いつも狙いましょう。"
+        },
+        "scholar": {
+          "title": "弱点のf7マス",
+          "task": "f7 を突く",
+          "intro": "序盤、f7 を守っているのはキングだけです。クイーンとビショップが狙えば、対局はすぐに終わります。",
+          "done": "f7（または f2）をキングだけで守らせたままにしないこと。"
+        },
+        "smothered": {
+          "title": "スマザードメイト",
+          "task": "犠牲で窒息させる",
+          "intro": "キングは自分の駒に囲まれています。ナイトのチェックだけで十分ですが、その前にクイーンを捨てて、ルークを g8 に引き寄せなければなりません。",
+          "done": "スマザードメイト：キング自身の駒が罠を作ります。"
+        },
+        "sacrifice": {
+          "title": "キングへの攻撃",
+          "task": "突破する",
+          "intro": "駒がキングを狙っているとき、局面を開くサクリファイスが強制的に勝つことがよくあります。攻める駒と守る駒を数えましょう。",
+          "done": "キング付近の駒は、他の場所の駒得に勝る, まず強制的な手を読みましょう。"
+        }
+      }
+    },
+    "defence": {
+      "title": "守りと勝ちきり",
+      "summary": "難しいところは守り、易しいところは勝ちきりましょう。",
+      "chapters": {
+        "pawns": {
+          "title": "要塞を守る",
+          "task": "ポーンを守り抜く",
+          "intro": "このポーンエンディングは互角です。キングを活動的に保ち、弱点を作らず、焦らないでください。",
+          "done": "互角のエンディングでは、キングを活動的に保つのが通常いちばん安全な方針です。"
+        },
+        "opposition": {
+          "title": "オポジションを争う",
+          "task": "オポジションで引き分ける",
+          "intro": "あなたは守る側で、キングがポーンの前にいます。オポジションを保ち、ポーンの前にとどまれば、攻める側は前進できません。",
+          "done": "オポジションがポーンエンディングを決める：手番でない側が得をする。"
+        },
+        "philidor": {
+          "title": "フィリドールの防御",
+          "task": "ルークエンディングを守る",
+          "intro": "ポーンが進むまでルークを6段目に置き、進んだら後ろからのチェックに切り替えます。",
+          "done": "フィリドール：ルークを6段目に、ポーンが動いたら後ろからチェック。"
+        },
+        "convert": {
+          "title": "優勢を勝ちに変える",
+          "task": "余分なクイーンを活かす",
+          "intro": "あなたはクイーン1枚分リードしています。展開し、キャスリングし、駒を交換しましょう。安易な罠にはまらないように。",
+          "done": "リードしているときは、局面を単純にして、すべての駒を守っておく。"
+        }
+      }
+    }
+  },
+  "tournament": {
+    "title": "ローカルトーナメント",
+    "intro": "強さと棋風が異なるコンピュータ相手との勝ち抜き戦です。各1局、色は交互、オフラインで行います。結果は保存されるので、あとで再開できます。",
+    "defaultName": "マイトーナメント",
+    "opponents": "対戦相手の数",
+    "eloStart": "最初の相手の Elo",
+    "eloStep": "相手ごとの Elo の上昇幅",
+    "firstColor": "第1ラウンドのあなたの色",
+    "engineRange": "このエンジンは Elo {lo}～{hi} の範囲で指します。範囲外の値は調整されます。",
+    "create": "トーナメントを作成",
+    "none": "トーナメントはまだありません。",
+    "progress": "{total} 局中 {done} 局",
+    "finished": "終了",
+    "resume": "再開",
+    "view": "表示",
+    "delete": "トーナメントを削除",
+    "all": "すべてのトーナメント",
+    "record": "{w} 勝 · {d} 分 · {l} 敗",
+    "performance": "パフォーマンスレーティング：{elo}",
+    "complete": "トーナメント完了！",
+    "playRound": "第 {n} ラウンドを指す",
+    "starting": "エンジンを起動しています…",
+    "resign": "投了",
+    "leave": "退出（この対局は無効）",
+    "continue": "続ける",
+    "roundTitle": "第 {n} ラウンド / 全 {total}",
+    "youWhite": "あなたは白です。",
+    "youBlack": "あなたは黒です。",
+    "eloClamped": "対戦相手を Elo {elo} に調整しました（エンジンの上限）。",
+    "result": {
+      "win": "あなたの勝ち！",
+      "draw": "引き分け。",
+      "loss": "あなたの負け。"
+    },
+    "why": {
+      "checkmate": "チェックメイト",
+      "stalemate": "ステイルメイト",
+      "insufficient_material": "駒不足",
+      "threefold_repetition": "三回同形反復",
+      "fifty_move_rule": "50手ルール"
+    },
+    "col": {
+      "opponent": "対戦相手",
+      "style": "スタイル",
+      "color": "色",
+      "result": "結果"
+    }
+  },
+  "spectate": {
+    "title": "エンジン対エンジン",
+    "watch": "エンジン同士の対局を見る",
+    "speed": "速度",
+    "slow": "遅い",
+    "normal": "普通",
+    "fast": "速い",
+    "pause": "一時停止",
+    "resume": "再開",
+    "restart": "最初から",
+    "result": {
+      "white": "チェックメイト：白の勝ち。",
+      "black": "チェックメイト：黒の勝ち。",
+      "draw": "引き分け。"
+    }
+  },
+  "store": {
+    "latest": {
+      "theme": "最新テーマ",
+      "bots": "最新ボットパック",
+      "botsText": "ボットパックは近日登場。",
+      "themeText": "ボットパックは近日登場。",
+      "open": "Ko-fiで見る"
+    }
+  },
+  "bots": {
+    "subtitle": "ボットパック（.ccbot）の対戦相手。顔・強さ・棋風はそれぞれ異なります。",
+    "empty": "ボットパックはまだありません。.ccbotファイルを読み込んでください。",
+    "import": "ボットパックを読み込む",
+    "copyAi": "AI用にフォーマットをコピー",
+    "copied": "フォーマットをコピーしました。AIに渡してボットを設定してもらいましょう。",
+    "aiHint": "専用ボットがほしい場合は、フォーマットをAIに渡して希望の棋士を説明し、結果を.ccbotパックとして保存します。",
+    "remove": "削除",
+    "removeConfirm": "「{name}」を削除しますか？",
+    "imported": "{name} を読み込みました：{n}体。",
+    "importFailed": "ボットパックを読み込めませんでした"
+  }
+}
