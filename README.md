@@ -27,7 +27,7 @@ The app only reads from `main` of this repository over HTTPS. Without a connecti
 | Other Rust crates and npm packages | their own permissive licences, see `Cargo.lock` and `package-lock.json` in the source |
 | Piece set "cburnett" (classic theme) | GPL-2.0-or-later |
 | Built-in themes (other than classic pieces) | CC0-1.0 |
-| Bot avatars of the built-in pack | created for this project, shipped under GPL-3.0 with the app |
+| Bot avatars of the built-in pack | created for this project, CC0-1.0 |
 | [Lichess puzzle database](https://database.lichess.org/#puzzles) | CC0 |
 | [Lichess chess-openings](https://github.com/lichess-org/chess-openings) | CC0 |
 | Lichess Broadcast games (Archive section) | CC BY-SA 4.0, attribution and source are stored with each imported game |
