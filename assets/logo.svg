@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="CaissoraChess">
+  <rect width="512" height="512" rx="112" fill="#2f5d46"/>
+  <path d="M374.2 348.3A150 150 0 1 1 374.2 163.7" fill="none" stroke="#f1efe0" stroke-width="58" stroke-linecap="round"/>
+  <g fill="#f1efe0">
+    <path d="M186 304l-12-92 54 44 28-64 28 64 54-44-12 92z"/>
+    <rect x="186" y="318" width="140" height="26" rx="10"/>
+    <circle cx="174" cy="204" r="13"/><circle cx="256" cy="184" r="13"/><circle cx="338" cy="204" r="13"/>
+  </g>
+</svg>

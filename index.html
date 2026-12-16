@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="it" data-lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaissoraChess</title>
+<meta name="description" content="Scacchi gratis, offline e senza pubblicità. Bot con personalità, lezioni, puzzle, scacchiera 3D. Windows, Linux e Android.">
+<meta name="theme-color" content="#0b0d0c">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
+
+<header class="island-wrap">
+  <nav class="island" id="island" aria-label="Principale">
+    <a class="brand" href="#top" aria-label="CaissoraChess"><img src="assets/logo.svg" alt="" width="26" height="26"><span>CaissoraChess</span></a>
+    <div class="links">
+      <a href="#features" data-i="nav.features">Cosa c'è dentro</a>
+      <a href="#tour" data-i="nav.tour">Tour</a>
+      <a href="#pace" data-i="nav.pace">Bot umani</a>
+      <a href="#download" data-i="nav.download">Scarica</a>
+    </div>
+    <button class="lang" id="lang" type="button" aria-label="Language"><span data-l="it">IT</span><span data-l="en">EN</span></button>
+    <i class="progress" id="progress"></i>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="tag mono"><span class="dot"></span><span data-i="hero.tag">Gratis. Offline. Nessuna pubblicità.</span></p>
+    <h1 data-i="hero.h1">Scacchi che restano tuoi.</h1>
+    <p class="lead" data-i="hero.lead">Un'app per giocare, studiare e allenarti senza account, senza abbonamenti e senza che i contenuti importanti stiano dietro un paywall. Funziona anche senza rete.</p>
+    <div class="cta">
+      <a class="btn primary magnetic" href="#download"><span data-i="hero.cta">Scarica</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg></a>
+      <a class="btn ghost magnetic" href="#tour"><span data-i="hero.cta2">Guarda l'app</span></a>
+    </div>
+    <ul class="plat mono"><li>Windows</li><li>Linux</li><li>Android</li></ul>
+  </div>
+  <div class="hero-art" id="art" aria-hidden="true">
+    <div class="shot s3"><img src="assets/shots/themes.webp" alt="" width="1600" height="1000"></div>
+    <div class="shot s2"><img src="assets/shots/academy.webp" alt="" width="1600" height="1000"></div>
+    <div class="shot s1"><img src="assets/shots/play.webp" alt="" width="1600" height="1000"></div>
+    <div class="orbit">
+      <img class="av a1" src="assets/avatars/leo.webp" alt="">
+      <img class="av a2" src="assets/avatars/ruth.webp" alt="">
+      <img class="av a3" src="assets/avatars/amara.webp" alt="">
+      <img class="av a4" src="assets/avatars/yuki.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section id="features" class="section">
+  <header class="sec-head">
+    <p class="mono kick" data-i="f.kick">Cosa c'è dentro</p>
+    <h2 data-i="f.h2">Tutto quello che di solito si paga, già qui.</h2>
+  </header>
+  <div class="bento">
+    <article class="tile t-bots">
+      <div class="viz"><ol class="bot-list" id="botList"></ol></div>
+      <h3 data-i="f.bots.t">Bot con una personalità</h3>
+      <p data-i="f.bots.p">Tredici avversari da 400 a 2600 Elo, ognuno con il suo stile. Filtri per pacchetto, stile e livello. Importi i pacchetti di altri con un file.</p>
+    </article>
+    <article class="tile t-why">
+      <div class="viz cmd"><div class="cmd-bar mono"><span class="dot"></span><span id="cmdState">analisi</span></div><p class="cmd-line mono" id="cmdLine"></p><i class="shimmer"></i></div>
+      <h3 data-i="f.why.t">Capisci perché hai sbagliato</h3>
+      <p data-i="f.why.p">Non solo un voto alla mossa: l'analisi dice cosa hai lasciato in presa, quale matto hai perso, quale forchetta non hai visto.</p>
+    </article>
+    <article class="tile t-off">
+      <div class="viz off"><span class="badge" id="badge"></span><div class="pulse"><i></i><i></i><i></i></div></div>
+      <h3 data-i="f.off.t">Nessun account, nessun tracciamento</h3>
+      <p data-i="f.off.p">Partite, statistiche e impostazioni stanno sul tuo dispositivo. Le basi di dati si scaricano a richiesta, una volta.</p>
+    </article>
+    <article class="tile t-acad">
+      <div class="viz"><div class="rail" id="rail"></div></div>
+      <h3 data-i="f.acad.t">Trentatré lezioni e le scacchiera in 3D</h3>
+      <p data-i="f.acad.p">Dalle regole al matto in due, con esercizi verificati da Stockfish. I puzzle vengono dal database aperto di Lichess. Scacchiere e pezzi sono temi: li cambi, li importi, li crei.</p>
+    </article>
+    <article class="tile t-lang">
+      <div class="viz langs mono" id="langs"></div>
+      <h3 data-i="f.lang.t">Tredici lingue</h3>
+      <p data-i="f.lang.p">Interfaccia completa, scelta al primo avvio.</p>
+    </article>
+  </div>
+</section>
+
+<section id="tour" class="tour">
+  <div class="tour-pin" id="tourPin">
+    <header class="sec-head tour-head">
+      <p class="mono kick" data-i="t.kick">Tour</p>
+      <h2 data-i="t.h2">Quattro schermate, nessun trucco.</h2>
+    </header>
+    <div class="tour-track" id="tourTrack">
+      <figure class="frame"><img src="assets/shots/play.webp" alt="" loading="lazy" width="1600" height="1000"><figcaption><b data-i="t.1.t">Gioca</b><span data-i="t.1.p">Scegli il bot, la cadenza, il colore. Arrocchi toccando re e torre.</span></figcaption></figure>
+      <figure class="frame"><img src="assets/shots/academy.webp" alt="" loading="lazy" width="1600" height="1000"><figcaption><b data-i="t.2.t">Accademia</b><span data-i="t.2.p">Lezioni a passi con esercizi sulla scacchiera.</span></figcaption></figure>
+      <figure class="frame"><img src="assets/shots/bots.webp" alt="" loading="lazy" width="1600" height="1000"><figcaption><b data-i="t.3.t">Bot</b><span data-i="t.3.p">Libreria con filtri per pacchetto, stile e Elo.</span></figcaption></figure>
+      <figure class="frame"><img src="assets/shots/themes.webp" alt="" loading="lazy" width="1600" height="1000"><figcaption><b data-i="t.4.t">Temi</b><span data-i="t.4.p">Scacchiere e pezzi indipendenti, anche in 3D.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="pace" class="section pace">
+  <div class="pace-copy">
+    <p class="mono kick" data-i="p.kick">Bot umani</p>
+    <h2 data-i="p.h2">Il bot pensa quanto servirebbe a una persona.</h2>
+    <p data-i="p.p1">Le mosse ovvie arrivano subito, le posizioni complicate richiedono calma. Il tempo dipende dalla difficoltà della posizione e dall'orologio, non dalla velocità del tuo telefono.</p>
+    <p data-i="p.p2">In blitz non aspetti dodici secondi. In partita lunga non ti risponde in un lampo. E nessun pacchetto bot può cambiare questo ritmo.</p>
+  </div>
+  <figure class="chart">
+    <svg viewBox="0 0 480 300" role="img" aria-label="Tempo di pensiero in base alla difficoltà">
+      <g class="grid"><path d="M40 20V260H460"/><path d="M40 200H460M40 140H460M40 80H460" class="faint"/></g>
+      <path id="curveL" class="curve slow" d="M40 250C140 248 230 220 300 150S420 40 460 30"/>
+      <path id="curveB" class="curve fast" d="M40 256C140 255 230 245 300 222S420 180 460 172"/>
+      <text x="44" y="282" class="mono" data-i="p.easy">facile</text><text x="460" y="282" text-anchor="end" class="mono" data-i="p.hard">difficile</text>
+      <text x="64" y="48" class="mono lab slowL" data-i="p.long">classica</text><path d="M44 44h14" class="curve slow" style="stroke-width:3"/>
+      <text x="64" y="70" class="mono lab fastL" data-i="p.blitz">blitz</text><path d="M44 66h14" class="curve fast" style="stroke-width:3"/>
+    </svg>
+  </figure>
+</section>
+
+<section id="download" class="section dl">
+  <header class="sec-head">
+    <p class="mono kick" data-i="d.kick">Scarica</p>
+    <h2 data-i="d.h2">Un installer per sistema.</h2>
+    <p class="sub" data-i="d.sub">Nessuna registrazione. Ogni file ha il suo codice SHA256 per verificarlo.</p>
+  </header>
+  <ul class="dl-list" id="dlList">
+    <li class="dl-row skeleton"></li><li class="dl-row skeleton"></li><li class="dl-row skeleton"></li><li class="dl-row skeleton"></li>
+  </ul>
+  <p class="note mono" id="dlNote"></p>
+</section>
+
+<section class="section lic">
+  <header class="sec-head">
+    <p class="mono kick" data-i="l.kick">Trasparenza</p>
+    <h2 data-i="l.h2">Cosa c'è sotto il cofano.</h2>
+  </header>
+  <dl class="lic-grid mono">
+    <div><dt>CaissoraChess</dt><dd>GPL-3.0</dd></div>
+    <div><dt>Stockfish 19</dt><dd>GPL-3.0</dd></div>
+    <div><dt>shakmaty</dt><dd>GPL-3.0+</dd></div>
+    <div><dt>three.js</dt><dd>MIT</dd></div>
+    <div><dt>Tauri</dt><dd>MIT / Apache-2.0</dd></div>
+    <div><dt>Pezzi cburnett</dt><dd>GPL-2.0+</dd></div>
+    <div><dt>Puzzle e aperture Lichess</dt><dd>CC0</dd></div>
+    <div><dt>Avatar dei bot</dt><dd>CC0-1.0</dd></div>
+  </dl>
+  <p class="note" data-i="l.note">Il codice sorgente è disponibile su richiesta aprendo una issue nel repository.</p>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="assets/logo.svg" alt="" width="28" height="28">
+  <p><b>CaissoraChess</b> <span class="dim" data-i="foot">Fatto per giocare, non per vendere attenzione.</span></p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
