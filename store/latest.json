@@ -1,4 +1,14 @@
 {
-  "theme": { "name": "Noël", "tagline": "Christmas in 3D: tree rook with LED lights, reindeer, sleigh flyby on queen capture.", "url": "https://ko-fi.com/daxlia", "image": "banner-theme.webp" },
-  "bots": { "name": "", "tagline": "", "url": "https://ko-fi.com/daxlia" }
+  "theme": {
+    "name": "",
+    "tagline": "",
+    "url": "https://ko-fi.com/daxlia",
+    "image": ""
+  },
+  "bots": {
+    "name": "",
+    "tagline": "",
+    "url": "https://ko-fi.com/daxlia",
+    "image": ""
+  }
 }
