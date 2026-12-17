@@ -70,7 +70,7 @@
     "strength": "Fuerza del motor",
     "strengthElo": "Limitado a Elo {elo}",
     "fullStrength": "Fuerza máxima",
-    "eloNote": "Rango declarado por el motor: {min}–{max}. Es un ajuste del motor, no una puntuación oficial.",
+    "eloNote": "Rango declarado por el motor: {min}-{max}. Es un ajuste del motor, no una puntuación oficial.",
     "noEloSupport": "Esta versión del motor no permite limitar su fuerza.",
     "color": "Tu color",
     "white": "Blancas",

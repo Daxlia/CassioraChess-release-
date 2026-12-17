@@ -70,7 +70,7 @@
     "strength": "Engine strength",
     "strengthElo": "Limited to Elo {elo}",
     "fullStrength": "Full strength",
-    "eloNote": "Engine-declared range {min}–{max}. This is the engine’s setting, not an official rating.",
+    "eloNote": "Engine-declared range {min}-{max}. This is the engine’s setting, not an official rating.",
     "noEloSupport": "This engine build does not support limiting its strength.",
     "color": "Your color",
     "white": "White",
@@ -175,7 +175,7 @@
     "gamesCount": "{n} games",
     "manage": "Show the {n} installed files",
     "addMore": "Add more games",
-    "broadcastText": "Tournament games from Lichess Broadcasts (CC BY-SA 4.0): one file per month, 1–30 MB. Games are checked move by move and the original file is kept untouched.",
+    "broadcastText": "Tournament games from Lichess Broadcasts (CC BY-SA 4.0): one file per month, 1-30 MB. Games are checked move by move and the original file is kept untouched.",
     "month": "Month",
     "download": "Download",
     "imported": "{month}: {games} games imported ({skipped} skipped because invalid or not standard chess)."

@@ -70,7 +70,7 @@
     "strength": "Force du moteur",
     "strengthElo": "Limitée à Elo {elo}",
     "fullStrength": "Pleine puissance",
-    "eloNote": "Plage déclarée par le moteur : {min}–{max}. Il s’agit d’un réglage du moteur, pas d’un classement officiel.",
+    "eloNote": "Plage déclarée par le moteur : {min}-{max}. Il s’agit d’un réglage du moteur, pas d’un classement officiel.",
     "noEloSupport": "Cette version du moteur ne permet pas de limiter sa force.",
     "color": "Votre couleur",
     "white": "Blancs",

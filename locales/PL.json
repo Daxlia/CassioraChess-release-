@@ -70,7 +70,7 @@
     "strength": "Siła silnika",
     "strengthElo": "Ograniczona do Elo {elo}",
     "fullStrength": "Pełna siła",
-    "eloNote": "Zakres zadeklarowany przez silnik: {min}–{max}. To ustawienie silnika, a nie oficjalny ranking.",
+    "eloNote": "Zakres zadeklarowany przez silnik: {min}-{max}. To ustawienie silnika, a nie oficjalny ranking.",
     "noEloSupport": "Ta wersja silnika nie obsługuje ograniczania siły.",
     "color": "Twój kolor",
     "white": "Białe",
@@ -175,7 +175,7 @@
     "gamesCount": "Partie: {n}",
     "manage": "Pokaż zainstalowane pliki ({n})",
     "addMore": "Dodaj więcej partii",
-    "broadcastText": "Partie turniejowe z Lichess Broadcasts (CC BY-SA 4.0): jeden plik na miesiąc, 1–30 MB. Partie są sprawdzane ruch po ruchu, a oryginalny plik pozostaje nietknięty.",
+    "broadcastText": "Partie turniejowe z Lichess Broadcasts (CC BY-SA 4.0): jeden plik na miesiąc, 1-30 MB. Partie są sprawdzane ruch po ruchu, a oryginalny plik pozostaje nietknięty.",
     "month": "Miesiąc",
     "download": "Pobierz",
     "imported": "{month}: zaimportowano partie: {games} (pominięto: {skipped}, nieprawidłowe lub nie standardowe szachy)."

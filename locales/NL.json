@@ -70,7 +70,7 @@
     "strength": "Sterkte van de engine",
     "strengthElo": "Beperkt tot Elo {elo}",
     "fullStrength": "Volle sterkte",
-    "eloNote": "Door de engine opgegeven bereik {min}–{max}. Dit is een instelling van de engine, geen officiële rating.",
+    "eloNote": "Door de engine opgegeven bereik {min}-{max}. Dit is een instelling van de engine, geen officiële rating.",
     "noEloSupport": "Deze versie van de engine kan haar sterkte niet beperken.",
     "color": "Jouw kleur",
     "white": "Wit",
@@ -175,7 +175,7 @@
     "gamesCount": "{n} partijen",
     "manage": "Toon de {n} geïnstalleerde bestanden",
     "addMore": "Meer partijen toevoegen",
-    "broadcastText": "Toernooipartijen van Lichess Broadcasts (CC BY-SA 4.0): één bestand per maand, 1–30 MB. Partijen worden zet voor zet gecontroleerd en het originele bestand blijft onaangetast.",
+    "broadcastText": "Toernooipartijen van Lichess Broadcasts (CC BY-SA 4.0): één bestand per maand, 1-30 MB. Partijen worden zet voor zet gecontroleerd en het originele bestand blijft onaangetast.",
     "month": "Maand",
     "download": "Downloaden",
     "imported": "{month}: {games} partijen geïmporteerd ({skipped} overgeslagen omdat ze ongeldig zijn of geen standaardschaak betreffen)."

@@ -70,7 +70,7 @@
     "strength": "엔진 강도",
     "strengthElo": "Elo {elo}(으)로 제한",
     "fullStrength": "최대 강도",
-    "eloNote": "엔진이 지원하는 범위는 {min}–{max}입니다. 공식 레이팅이 아니라 엔진의 설정값입니다.",
+    "eloNote": "엔진이 지원하는 범위는 {min}-{max}입니다. 공식 레이팅이 아니라 엔진의 설정값입니다.",
     "noEloSupport": "이 엔진 빌드는 강도 제한을 지원하지 않습니다.",
     "color": "내 색",
     "white": "백",
@@ -175,7 +175,7 @@
     "gamesCount": "{n}개 대국",
     "manage": "설치된 파일 {n}개 보기",
     "addMore": "대국 더 추가",
-    "broadcastText": "Lichess 중계(CC BY-SA 4.0)의 토너먼트 대국입니다. 월별 파일 하나당 1–30MB이며, 대국은 수마다 검증되고 원본 파일은 그대로 보관됩니다.",
+    "broadcastText": "Lichess 중계(CC BY-SA 4.0)의 토너먼트 대국입니다. 월별 파일 하나당 1-30MB이며, 대국은 수마다 검증되고 원본 파일은 그대로 보관됩니다.",
     "month": "월",
     "download": "다운로드",
     "imported": "{month}: {games}개 대국을 가져왔습니다(유효하지 않거나 표준 체스가 아니어서 {skipped}개 제외)."

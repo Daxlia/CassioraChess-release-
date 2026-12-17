@@ -70,7 +70,7 @@
     "strength": "引擎强度",
     "strengthElo": "限制为 Elo {elo}",
     "fullStrength": "全力",
-    "eloNote": "引擎声明的范围为 {min}–{max}。这是引擎的设定，并非官方等级分。",
+    "eloNote": "引擎声明的范围为 {min}-{max}。这是引擎的设定，并非官方等级分。",
     "noEloSupport": "此引擎版本不支持限制强度。",
     "color": "你的执子颜色",
     "white": "白方",
@@ -175,7 +175,7 @@
     "gamesCount": "{n} 局",
     "manage": "显示已安装的 {n} 个文件",
     "addMore": "添加更多对局",
-    "broadcastText": "来自 Lichess Broadcasts 的赛事对局（CC BY-SA 4.0）：每月一个文件，1–30 MB。对局会逐步校验，原始文件保持不变。",
+    "broadcastText": "来自 Lichess Broadcasts 的赛事对局（CC BY-SA 4.0）：每月一个文件，1-30 MB。对局会逐步校验，原始文件保持不变。",
     "month": "月份",
     "download": "下载",
     "imported": "{month}：已导入 {games} 局（{skipped} 局因无效或非标准国际象棋而被跳过）。"

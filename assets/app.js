@@ -74,7 +74,7 @@
   $("#lang").addEventListener("click", () => { lang = lang === "it" ? "en" : "it"; try { localStorage.setItem("cc-lang", lang); } catch { /* ok */ } applyLang(); });
 
   /* ---------- marquee ---------- */
-  const words = ["Stockfish 19", "400 \u2013 2600 Elo", "13 bot", "33 lezioni", "Scacchiera 3D", "Puzzle Lichess", "13 lingue", "Windows", "Linux", "Android", "Offline", "Nessuna pubblicità"];
+  const words = ["Stockfish 19", "400 a 2600 Elo", "13 bot", "33 lezioni", "Scacchiera 3D", "Puzzle Lichess", "13 lingue", "Windows", "Linux", "Android", "Offline", "Nessuna pubblicità"];
   const track = $("#track"); const seg = words.map((w) => `<span>${w}</span>`).join(""); track.innerHTML = seg + seg + seg + seg;
 
   /* ---------- bento: lista bot che si riordina da sola ---------- */

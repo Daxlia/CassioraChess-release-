@@ -70,7 +70,7 @@
     "strength": "Motor gücü",
     "strengthElo": "Elo {elo} ile sınırlı",
     "fullStrength": "Tam güç",
-    "eloNote": "Motorun bildirdiği aralık {min}–{max}. Bu, motorun bir ayarıdır; resmî bir derece değildir.",
+    "eloNote": "Motorun bildirdiği aralık {min}-{max}. Bu, motorun bir ayarıdır; resmî bir derece değildir.",
     "noEloSupport": "Bu motor sürümü gücünün sınırlandırılmasını desteklemiyor.",
     "color": "Rengin",
     "white": "Beyaz",
@@ -175,7 +175,7 @@
     "gamesCount": "{n} oyun",
     "manage": "Yüklü {n} dosyayı göster",
     "addMore": "Daha fazla oyun ekle",
-    "broadcastText": "Lichess Yayınları'ndan turnuva oyunları (CC BY-SA 4.0): ayda bir dosya, 1–30 MB. Oyunlar hamle hamle denetlenir ve özgün dosya değiştirilmeden saklanır.",
+    "broadcastText": "Lichess Yayınları'ndan turnuva oyunları (CC BY-SA 4.0): ayda bir dosya, 1-30 MB. Oyunlar hamle hamle denetlenir ve özgün dosya değiştirilmeden saklanır.",
     "month": "Ay",
     "download": "İndir",
     "imported": "{month}: {games} oyun içe aktarıldı ({skipped} oyun geçersiz veya standart satranç olmadığı için atlandı)."

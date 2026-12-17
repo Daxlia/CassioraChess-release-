@@ -70,7 +70,7 @@
     "strength": "Forza del motore",
     "strengthElo": "Limitato a Elo {elo}",
     "fullStrength": "Forza massima",
-    "eloNote": "Intervallo dichiarato dal motore: {min}–{max}. È un’impostazione del motore, non un punteggio ufficiale.",
+    "eloNote": "Intervallo dichiarato dal motore: {min}-{max}. È un’impostazione del motore, non un punteggio ufficiale.",
     "noEloSupport": "Questa versione del motore non permette di limitarne la forza.",
     "color": "Il tuo colore",
     "white": "Bianco",

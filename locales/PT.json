@@ -70,7 +70,7 @@
     "strength": "Força do motor",
     "strengthElo": "Limitado a Elo {elo}",
     "fullStrength": "Força máxima",
-    "eloNote": "Faixa declarada pelo motor: {min}–{max}. É uma configuração do motor, não uma classificação oficial.",
+    "eloNote": "Faixa declarada pelo motor: {min}-{max}. É uma configuração do motor, não uma classificação oficial.",
     "noEloSupport": "Esta versão do motor não permite limitar a força.",
     "color": "Sua cor",
     "white": "Brancas",

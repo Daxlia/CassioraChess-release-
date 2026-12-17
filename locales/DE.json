@@ -70,7 +70,7 @@
     "strength": "Engine-Stärke",
     "strengthElo": "Begrenzt auf Elo {elo}",
     "fullStrength": "Volle Stärke",
-    "eloNote": "Von der Engine angegebener Bereich {min}–{max}. Das ist eine Einstellung der Engine, keine offizielle Wertung.",
+    "eloNote": "Von der Engine angegebener Bereich {min}-{max}. Das ist eine Einstellung der Engine, keine offizielle Wertung.",
     "noEloSupport": "Diese Engine-Version unterstützt keine Begrenzung der Spielstärke.",
     "color": "Deine Farbe",
     "white": "Weiß",
@@ -137,7 +137,7 @@
   },
   "archive": {
     "mine": "Meine Partien",
-    "empty": "Noch keine gespeicherten Partien – beende eine Partie unter „Spielen“, dann erscheint sie hier.",
+    "empty": "Noch keine gespeicherten Partien, beende eine Partie unter „Spielen“, dann erscheint sie hier.",
     "pick": "Wähle eine Partie zum Nachspielen aus.",
     "win": "Sieg",
     "loss": "Niederlage",
@@ -175,13 +175,13 @@
     "gamesCount": "{n} Partien",
     "manage": "Die {n} installierten Dateien anzeigen",
     "addMore": "Weitere Partien hinzufügen",
-    "broadcastText": "Turnierpartien von Lichess Broadcasts (CC BY-SA 4.0): eine Datei pro Monat, 1–30 MB. Die Partien werden Zug für Zug geprüft, die Originaldatei bleibt unverändert erhalten.",
+    "broadcastText": "Turnierpartien von Lichess Broadcasts (CC BY-SA 4.0): eine Datei pro Monat, 1-30 MB. Die Partien werden Zug für Zug geprüft, die Originaldatei bleibt unverändert erhalten.",
     "month": "Monat",
     "download": "Herunterladen",
     "imported": "{month}: {games} Partien importiert ({skipped} übersprungen, da ungültig oder kein Standardschach)."
   },
   "training": {
-    "subtitle": "Übe Eröffnungen und löse Aufgaben – alles läuft auf diesem Gerät.",
+    "subtitle": "Übe Eröffnungen und löse Aufgaben, alles läuft auf diesem Gerät.",
     "openings": "Eröffnungsexplorer",
     "puzzles": "Aufgaben",
     "memory": "Eröffnungsgedächtnis",
@@ -208,7 +208,7 @@
       "recall": "Aus dem Gedächtnis üben",
       "go": "Du bist am Zug.",
       "hint": "Tipp anzeigen",
-      "correct": "Richtig – das ist der Buchzug.",
+      "correct": "Richtig, das ist der Buchzug.",
       "illegal": "Dieser Zug ist nicht erlaubt.",
       "deviation": "Erlaubt, aber nicht Teil dieser Variante. Die Variante geht mit {move} weiter.",
       "complete": "Variante abgeschlossen.",
@@ -226,7 +226,7 @@
     "next": "Weiter",
     "finish": "Lektion beenden",
     "correct": "Richtig!",
-    "tryAgain": "Nicht ganz – versuche es noch einmal.",
+    "tryAgain": "Nicht ganz, versuche es noch einmal.",
     "lessons": {
       "checkmate-basics": {
         "title": "Grundlagen des Schachmatts",
@@ -604,8 +604,8 @@
     "pick": "Tippe auf „Nächste Aufgabe“, um zu beginnen.",
     "rating": "Wertung {n}",
     "opponentMoves": "Der Gegner spielt …",
-    "yourMoveWhite": "Du bist am Zug – Weiß zieht.",
-    "yourMoveBlack": "Du bist am Zug – Schwarz zieht.",
+    "yourMoveWhite": "Du bist am Zug, Weiß zieht.",
+    "yourMoveBlack": "Du bist am Zug, Schwarz zieht.",
     "correct": "Richtig! Weiter so.",
     "wrong": "Nicht der richtige Zug. Versuche es noch einmal.",
     "illegal": "Dieser Zug ist nicht erlaubt.",
@@ -725,8 +725,8 @@
     "black": "Schwarz",
     "thinking": "Die Engine denkt nach …",
     "yourMove": "Du bist am Zug.",
-    "mateWhite": "Schachmatt – Weiß gewinnt.",
-    "mateBlack": "Schachmatt – Schwarz gewinnt.",
+    "mateWhite": "Schachmatt, Weiß gewinnt.",
+    "mateBlack": "Schachmatt, Schwarz gewinnt.",
     "drawn": "Die Partie ist remis.",
     "playWhite": "Ab hier als Weiß weiterspielen",
     "playBlack": "Ab hier als Schwarz weiterspielen",
@@ -754,7 +754,7 @@
     "showBest": "Besten Zug zeigen",
     "tryIt": "Selbst finden",
     "exercise": "Finde den besseren Zug für {side}.",
-    "exerciseOk": "Ja – das ist die Wahl der Engine.",
+    "exerciseOk": "Ja, das ist die Wahl der Engine.",
     "exerciseNo": "Das nicht. Versuche es noch einmal.",
     "class": {
       "brilliant": "Brillant",
@@ -804,7 +804,7 @@
     },
     "startReview": "Fällige Varianten wiederholen ({n})",
     "emptyHint": "Dein Repertoire ist leer. Suche unten nach einer Eröffnung und füge sie als Weiß oder Schwarz hinzu.",
-    "nothingDue": "Nichts ist fällig. Komm später wieder – oder übe das Erkennen.",
+    "nothingDue": "Nichts ist fällig. Komm später wieder, oder übe das Erkennen.",
     "white": "Weiß",
     "black": "Schwarz",
     "lapses": "{n}× vergessen in {a} Wiederholungen",
@@ -815,7 +815,7 @@
     "weak": {
       "title": "Am wenigsten bekannte Varianten",
       "hint": "Die Varianten, die du am häufigsten vergisst oder am längsten liegen gelassen hast.",
-      "none": "Noch keine schwachen Varianten – wiederhole zuerst einige Varianten."
+      "none": "Noch keine schwachen Varianten, wiederhole zuerst einige Varianten."
     },
     "repertoire": {
       "title": "Repertoire",
@@ -836,14 +836,14 @@
       "done": "Wiederholung abgeschlossen."
     },
     "doneTitle": {
-      "clean": "Eröffnung abgeschlossen – perfekt!",
+      "clean": "Eröffnung abgeschlossen, perfekt!",
       "hinted": "Eröffnung abgeschlossen, mit Tipps",
-      "failed": "Falscher Zug – diese Eröffnung kommt morgen wieder"
+      "failed": "Falscher Zug, diese Eröffnung kommt morgen wieder"
     },
     "result": {
       "clean": "Gemerkt. Nächste Wiederholung in {d} T.",
       "hinted": "Mit Hilfe gemerkt. Nächste Wiederholung in {d} T.",
-      "failed": "Vergessen – sie kommt morgen wieder."
+      "failed": "Vergessen, sie kommt morgen wieder."
     },
     "recognition": {
       "start": "Eröffnung erkennen",
@@ -858,7 +858,7 @@
       "run": "Stresstest starten",
       "running": "Stockfish prüft dein Repertoire …",
       "needRepertoire": "Füge zuerst einige Varianten zu deinem Repertoire hinzu.",
-      "none": "Keine nicht abgedeckten Antworten gefunden – dein Repertoire besteht diesen Test.",
+      "none": "Keine nicht abgedeckten Antworten gefunden, dein Repertoire besteht diesen Test.",
       "summary": "{n} nicht abgedeckte Antworten gefunden, davon {danger} gefährlich für dich.",
       "danger": "Gefährlich",
       "playable": "Spielbar",
@@ -866,18 +866,18 @@
       "noStyle": "keine bestimmten",
       "train": "Diese Variante trainieren",
       "more": "{n} weitere nicht angezeigt.",
-      "trainAs": "Gezieltes Training – du spielst {colour}: Finde die besten Züge der Engine.",
+      "trainAs": "Gezieltes Training, du spielst {colour}: Finde die besten Züge der Engine.",
       "result": {
         "clean": "Du hast die beste Variante gefunden.",
         "hinted": "Geschafft, mit Tipps.",
-        "failed": "Nicht die Wahl der Engine – versuche es aus der Liste erneut."
+        "failed": "Nicht die Wahl der Engine, versuche es aus der Liste erneut."
       }
     },
     "notReviewed": "noch nicht wiederholt"
   },
   "dna": {
     "title": "Deine Schach-DNA",
-    "empty": "Spiele und speichere zuerst einige Partien – dein Stilprofil wird daraus erstellt.",
+    "empty": "Spiele und speichere zuerst einige Partien, dein Stilprofil wird daraus erstellt.",
     "noData": "nicht genug Daten",
     "needMore": "braucht mehr Partien (bisher {n})",
     "dim": {
@@ -907,7 +907,7 @@
       "e4": "Als Schwarz antwortest du auf 1.e4 in {n} von {of} Partien mit {mv}.",
       "early": "In weniger als 15 Zügen verlorene Partien: {n}."
     },
-    "method": "Die Werte sind einfache Heuristiken, die auf diesem Gerät aus deinen gespeicherten Partien und Aufgabenergebnissen berechnet werden – keine Engine, kein Raten: Eine Dimension bleibt leer, bis genug Partien dahinterstehen.",
+    "method": "Die Werte sind einfache Heuristiken, die auf diesem Gerät aus deinen gespeicherten Partien und Aufgabenergebnissen berechnet werden, keine Engine, kein Raten: Eine Dimension bleibt leer, bis genug Partien dahinterstehen.",
     "privacy": "Deine Schach-DNA wird auf diesem Gerät aus deinen gespeicherten Partien und Aufgabenergebnissen berechnet. Sie wird nie hochgeladen oder mit jemandem verglichen."
   },
   "language": {
@@ -936,15 +936,15 @@
     "opening": "Eröffnung: {name} ({eco})",
     "tone": {
       "label": "Begleiterin",
-      "coach": "Trainerin – erklärt",
-      "friend": "Freundin – locker",
-      "brief": "Kurz – wenige Worte",
+      "coach": "Trainerin, erklärt",
+      "friend": "Freundin, locker",
+      "brief": "Kurz, wenige Worte",
       "off": "Aus"
     },
     "hint": "Die Kommentare stammen aus Regeln und der Stockfish-Bewertung, auf diesem Gerät. Es ist keine Online-KI beteiligt.",
     "coach": {
       "best": {
-        "0": "Ausgezeichnet – genau so einen Zug mag auch die Engine.",
+        "0": "Ausgezeichnet, genau so einen Zug mag auch die Engine.",
         "1": "Präzise. Du hast das Gleichgewicht der Stellung zu deinen Gunsten gehalten.",
         "2": "Gut gespielt: genau und zielstrebig."
       },
@@ -956,16 +956,16 @@
       "inaccuracy": {
         "0": "Eine kleine Ungenauigkeit: Prüfe, ob es eine aktivere Möglichkeit gab.",
         "1": "Nicht der genaueste Zug. Frage dich vor dem Ziehen, was dein Gegner droht.",
-        "2": "Etwas ungenau – die Stellung wurde ein wenig schwieriger."
+        "2": "Etwas ungenau, die Stellung wurde ein wenig schwieriger."
       },
       "mistake": {
         "0": "Das war ein Fehler. Liste vor jedem Zug Schachgebote, Schlagzüge und Drohungen auf.",
         "1": "Ein echter Ausrutscher: Die Bewertung hat sich deutlich verschoben. Sieh dir diese Stellung später noch einmal an.",
-        "2": "Vorsicht – dieser Zug hat deinem Gegner echte Chancen gegeben."
+        "2": "Vorsicht, dieser Zug hat deinem Gegner echte Chancen gegeben."
       },
       "blunder": {
         "0": "Das ist ein schwerer Patzer. Atme durch und suche jetzt die beste Verteidigung.",
-        "1": "Ein großer Fehler – aber eine Partie ist erst vorbei, wenn sie vorbei ist. Finde den zähesten Zug.",
+        "1": "Ein großer Fehler, aber eine Partie ist erst vorbei, wenn sie vorbei ist. Finde den zähesten Zug.",
         "2": "Autsch. Speichere diese Stellung für deine spätere Zugautopsie."
       },
       "status": {
@@ -978,7 +978,7 @@
       "start": "Willkommen. Spiele mit Plan: entwickeln, das Zentrum kontrollieren, rochieren.",
       "won": "Glückwunsch! Sieh dir die Partie noch einmal an, um zu erkennen, wo der Sieg entschieden wurde.",
       "lost": "Jede Niederlage ist eine Lektion. Das Archiv kann diese Partie für dich analysieren.",
-      "draw": "Remis – ein fairer Punkteanteil."
+      "draw": "Remis, ein fairer Punkteanteil."
     },
     "friend": {
       "best": {
@@ -993,17 +993,17 @@
       },
       "inaccuracy": {
         "0": "Hmm, da hat es kurz gewackelt.",
-        "1": "Na ja, wohl nicht der beste – kein Drama.",
+        "1": "Na ja, wohl nicht der beste, kein Drama.",
         "2": "Ich hätte etwas Schärferes gesucht."
       },
       "mistake": {
-        "0": "Hoppla – das hat ein bisschen wehgetan.",
+        "0": "Hoppla, das hat ein bisschen wehgetan.",
         "1": "Oje. Damit hast du ihm eine Chance gegeben.",
         "2": "Ah, ein Ausrutscher. Schüttel es ab!"
       },
       "blunder": {
         "0": "Autsch!! Tief durchatmen. Such die beste Verteidigung.",
-        "1": "Oh nein. Okay – das passiert jedem. Kämpf weiter!",
+        "1": "Oh nein. Okay, das passiert jedem. Kämpf weiter!",
         "2": "Das war hart. Aber mach weiter, alles ist möglich."
       },
       "status": {
@@ -1011,7 +1011,7 @@
         "losing": "Es sieht schwierig aus … aber lass es sie sich verdienen.",
         "equal": "Wieder ausgeglichen. Weiter geht's!",
         "mating": "Matt in {n}! Siehst du es?",
-        "mated": "Vorsicht – gegen dich droht ein Matt in {n}!"
+        "mated": "Vorsicht, gegen dich droht ein Matt in {n}!"
       },
       "start": "Los geht's! Hab Spaß und spiel dein Spiel.",
       "won": "Geschafft! Tolle Partie!",
@@ -1059,7 +1059,7 @@
   },
   "scenario": {
     "title": "Szenarien",
-    "intro": "Baue eine beliebige Stellung auf, wähle Farbe, Gegner, Uhr und Ziel – und spiele sie, speichere sie oder teile sie als Code.",
+    "intro": "Baue eine beliebige Stellung auf, wähle Farbe, Gegner, Uhr und Ziel, und spiele sie, speichere sie oder teile sie als Code.",
     "new": "Neues Szenario",
     "none": "Noch keine gespeicherten Szenarien.",
     "import": "Code importieren",
@@ -1087,7 +1087,7 @@
     "engineError": "Die Engine ist nicht verfügbar: {error}",
     "fail": {
       "lost": "Diese hast du verloren. Versuche es noch einmal!",
-      "drawn": "Es war Remis – das Ziel verlangte einen Sieg.",
+      "drawn": "Es war Remis, das Ziel verlangte einen Sieg.",
       "too_slow": "Zu langsam: Das Ziel hatte ein Zuglimit.",
       "timeout": "Deine Zeit ist abgelaufen."
     },
@@ -1124,7 +1124,7 @@
     "title": "Kampagnen",
     "intro": "Kurze Kapitelketten. Schließe eine ab, um die nächste freizuschalten.",
     "chapterCount": "{done} von {total} Kapiteln",
-    "locked": "Gesperrt – schließe zuerst das vorherige Kapitel ab.",
+    "locked": "Gesperrt, schließe zuerst das vorherige Kapitel ab.",
     "start": "Kapitel starten",
     "next": "Nächstes Kapitel",
     "back": "Alle Kampagnen",
@@ -1143,7 +1143,7 @@
           "title": "König und Dame",
           "task": "Mit der Dame mattsetzen",
           "intro": "Schneide mit der Dame den König ab und führe dann deinen eigenen König heran. Vorsicht vor Patt: Lasse den gegnerischen König nie ohne Zug, außer es ist Matt.",
-          "done": "Matt mit Dame und König: einengen, annähern, mattsetzen – und immer zuerst auf Patt prüfen."
+          "done": "Matt mit Dame und König: einengen, annähern, mattsetzen, und immer zuerst auf Patt prüfen."
         },
         "rook": {
           "title": "König und Turm",
@@ -1155,7 +1155,7 @@
           "title": "Zwei Läufer",
           "task": "Mit zwei Läufern mattsetzen",
           "intro": "Zwei Läufer decken benachbarte Diagonalen und fegen den König in eine Ecke. Halte sie nebeneinander und bringe deinen König zu Hilfe.",
-          "done": "Zwei Läufer können Matt erzwingen, aber nur in der richtigen Ecke – sei geduldig."
+          "done": "Zwei Läufer können Matt erzwingen, aber nur in der richtigen Ecke, sei geduldig."
         },
         "lucena": {
           "title": "Die Lucena-Stellung",
@@ -1190,14 +1190,14 @@
         "smothered": {
           "title": "Erstickungsmatt",
           "task": "Opfern, um zu ersticken",
-          "intro": "Der König ist von eigenen Figuren umringt. Ein Springerschach genügt – doch zuerst muss die Dame geopfert werden, um den Turm nach g8 zu lenken.",
+          "intro": "Der König ist von eigenen Figuren umringt. Ein Springerschach genügt, doch zuerst muss die Dame geopfert werden, um den Turm nach g8 zu lenken.",
           "done": "Erstickungsmatt: Die eigenen Figuren des Königs bauen die Falle."
         },
         "sacrifice": {
           "title": "Angriff auf den König",
           "task": "Durchbrechen",
           "intro": "Wenn deine Figuren auf den König zielen, gewinnt oft ein Opfer, das die Stellung öffnet, mit Gewalt. Zähle die Angreifer und die Verteidiger.",
-          "done": "Figuren in Königsnähe schlagen Material anderswo – berechne zuerst die forcierten Züge."
+          "done": "Figuren in Königsnähe schlagen Material anderswo, berechne zuerst die forcierten Züge."
         }
       }
     },
