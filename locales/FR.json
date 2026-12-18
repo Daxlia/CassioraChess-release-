@@ -17,8 +17,7 @@
     "academy": "Académie",
     "themes": "Thèmes",
     "settings": "Réglages",
-    "archive": "Archives",
-    "bots": "Bots"
+    "archive": "Archives"
   },
   "common": {
     "retry": "Réessayer",
@@ -48,7 +47,9 @@
     "first": "Premier coup",
     "prev": "Coup précédent",
     "next": "Coup suivant",
-    "last": "Dernier coup"
+    "last": "Dernier coup",
+    "play": "Lecture",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "Tournois"
     },
     "moves": "Coups",
-    "vsEngine": "Jouer contre Stockfish",
+    "vsEngine": "Jouer contre un bot",
     "engine": "Moteur",
     "you": "Vous",
     "newGame": "Nouvelle partie",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "Bot adverse",
       "none": "Moteur standard"
-    },
-    "level": {
-      "title": "Quel est votre niveau ?",
-      "intro": "Choisissez un niveau de départ. Vous pourrez le changer à tout moment dans les réglages de la partie. Si vous avez déjà un Elo, saisissez-le ci-dessous.",
-      "beginner": "Débutant",
-      "casual": "Joueur occasionnel",
-      "club": "Joueur de club",
-      "strong": "Joueur fort",
-      "custom": "J'ai déjà un Elo",
-      "customHint": "Entre {min} et {max}",
-      "skip": "Passer",
-      "useCustom": "Utiliser mon Elo"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "Parties de tournoi issues des Lichess Broadcasts (CC BY-SA 4.0) : un fichier par mois, de 1 à 30 Mo. Les parties sont vérifiées coup par coup et le fichier d’origine est conservé intact.",
     "month": "Mois",
     "download": "Télécharger",
-    "imported": "{month} : {games} parties importées ({skipped} ignorées car invalides ou n’appartenant pas aux échecs standard)."
+    "imported": "{month} : {games} parties importées ({skipped} ignorées car invalides ou n’appartenant pas aux échecs standard).",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "Travaillez vos ouvertures et résolvez des problèmes, tout fonctionne sur cet appareil.",
@@ -547,7 +539,8 @@
       "guideFields": "format (doit valoir 1), id, name, version (1.0.0), author, license, description. Puis board et/ou pieces.\nboard.view.tilt : inclinaison de la caméra en degrés (0 = vue de dessus ; au-delà de 0, l’application affiche une vraie scène 3D). board.lighting : exposition, environment (reflets), couleurs de la lumière principale (key) et d’appoint (fill). board.scene : arrière-plan. board.frame : largeur en cases, peinture, biseau, lueur. board.squares.light / dark : couleur, dégradé ou texture, plus gloss, bevel, grid. board.highlights : style fill / ring / glow et couleurs. board.ambient : sweep, particles, vignette.\npieces.model : pièces Staunton 3D avec matériaux blanc et noir. Ou pieces.source : sprites d’images avec un modèle de chemin contenant {piece} (wK, bQ…) et éventuellement {res} (1x, 2x, 4x), plus baseSize, scale, anchor, offsetY, frames. Les deux types acceptent shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) et capture (fade / burst / shatter / dissolve).",
       "guide3dTitle": "Comment créer un thème 3D (le studio en est incapable)",
       "guide3d": "La vraie 3D est intégrée : quand un thème utilise pieces.model, ou que l’échiquier a une inclinaison supérieure à 0, l’application affiche une vraie scène WebGL avec caméra en perspective, lumières, ombres et reflets.\n1. Pièces procédurales. Dans theme.json, définissez pieces.model comme un objet avec le style staunton, un matériau blanc et un matériau noir, et une échelle facultative. Un matériau accepte color, metalness, roughness, clearcoat, transmission (verre), ior, emissive, emissiveIntensity et opacity. Or poli : metalness 1, roughness 0.2. Verre : transmission 0.9, roughness 0.05. Ivoire : roughness 0.3, clearcoat 0.6.\n2. Scène. board.view.tilt (de 0 à 65 degrés) règle l’inclinaison de la caméra par rapport à la vue de dessus. board.lighting règle l’exposition, les reflets et les couleurs de la lumière principale et d’appoint. Les cases, le cadre et la brillance viennent de ce que vous fournissez : peignez deux textures de cases sans raccord à 1024 px (cases claires et foncées) et une pour le cadre.\n3. Animation : pieces.idle, pieces.motion (slide, arc ou hop, avec traînée et anneaux d’impact), pieces.capture (fade, burst, shatter, dissolve), board.ambient (particules, balayage lumineux) et board.frame.glow.\n4. Vos propres pièces modélisées (Blender ou tout autre outil 3D) : rendez les 12 pièces en images transparentes depuis une seule caméra à 1024, 512 et 256 px dans pieces/4x, pieces/2x et pieces/1x, nommées wP, wN, wB, wR, wQ, wK, bP … bK. Définissez pieces.source sur pieces/{res}/{piece}.webp, resolutions sur [\"1x\",\"2x\",\"4x\"], baseSize sur 256 et anchor.y à l’endroit où le pied se trouve dans l’image. N’incorporez pas d’ombre. Elles se dressent comme des billboards dans la scène 3D avec une ombre douce. Pour des pièces animées, rendez une bande horizontale d’images par pièce et définissez pieces.frames et pieces.idle.style sur frames.\n5. Compressez le contenu du dossier en ZIP (theme.json à la racine de l’archive, pas dans un sous-dossier), renommez le fichier en .cctheme et importez-le. En cas de problème, l’importation vous indique exactement lequel.\nLimites : 64 Mo par archive, images jusqu’à 8192 px et 36 mégapixels, png / webp / jpg / svg uniquement. Les maillages 3D personnalisés (glTF) et les shaders ne font pas partie du format 1 : un chargeur de maillages nécessite sa propre revue de sécurité, c’est pourquoi seuls le modèle Staunton procédural et les sprites sont acceptés aujourd’hui."
-    }
+    },
+    "tapHint": "Touchez une carte pour voir ses animations."
   },
   "settings": {
     "appearance": "Apparence",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "Choisissez votre langue",
     "chooseHint": "Les langues sont téléchargées une seule fois, puis fonctionnent hors ligne.",
-    "offlineHint": "Vous êtes hors ligne : seuls l’anglais et les langues déjà installées sont listés.",
     "download": "télécharger",
     "downloading": "Téléchargement…",
     "failed": "Impossible d’installer la langue : {error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "Dernier thème",
       "bots": "Dernier pack de bots",
-      "botsText": "Des packs de bots arrivent bientôt.",
-      "themeText": "Des packs de bots arrivent bientôt.",
       "open": "Voir sur Ko-fi"
+    },
+    "promoTitle": "Nouveau dans la boutique",
+    "promoLater": "Pas maintenant",
+    "ask": {
+      "bots": "Envie de plus de bots ?",
+      "theme": "Envie de plus de thèmes ?"
+    },
+    "askSub": {
+      "bots": "Nouveaux packs de bots sur Ko-fi.",
+      "theme": "Nouveaux thèmes sur Ko-fi."
     }
   },
   "bots": {
-    "subtitle": "Adversaires des packs de bots (.ccbot) : chacun avec son visage, son niveau et son style.",
-    "empty": "Aucun pack de bots. Importez un fichier .ccbot.",
     "import": "Importer un pack de bots",
-    "copyAi": "Copier le format pour une IA",
-    "copied": "Format copié. Collez-le à une IA pour configurer votre bot.",
-    "aiHint": "Un bot sur mesure ? Copiez le format, donnez-le à une IA et décrivez le joueur voulu, puis enregistrez le résultat en pack .ccbot.",
     "remove": "Supprimer",
     "removeConfirm": "Supprimer « {name} » ?",
     "imported": "{name} importé : {n} bots.",
-    "importFailed": "Échec de l'importation du pack"
+    "importFailed": "Échec de l'importation du pack",
+    "noMatch": "Aucun bot ne correspond aux filtres.",
+    "packs": "Packs de bots (importer)",
+    "filter": {
+      "pack": "Pack",
+      "any": "Tous",
+      "style": "Style",
+      "elo": "Elo",
+      "search": "Rechercher"
+    }
   }
 }

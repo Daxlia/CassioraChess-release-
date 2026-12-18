@@ -17,8 +17,7 @@
     "academy": "Akademi",
     "themes": "Temalar",
     "settings": "Ayarlar",
-    "archive": "Arşiv",
-    "bots": "Botlar"
+    "archive": "Arşiv"
   },
   "common": {
     "retry": "Tekrar dene",
@@ -48,7 +47,9 @@
     "first": "İlk hamle",
     "prev": "Önceki hamle",
     "next": "Sonraki hamle",
-    "last": "Son hamle"
+    "last": "Son hamle",
+    "play": "Play",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "Turnuvalar"
     },
     "moves": "Hamleler",
-    "vsEngine": "Stockfish ile oyna",
+    "vsEngine": "Bota karşı oyna",
     "engine": "Motor",
     "you": "Sen",
     "newGame": "Yeni oyun",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "Rakip bot",
       "none": "Standart motor"
-    },
-    "level": {
-      "title": "Ne kadar güçlüsün?",
-      "intro": "Bir başlangıç seviyesi seç. Oyun ayarlarından istediğin zaman değiştirebilirsin. Zaten bir Elo puanın varsa aşağıya yaz.",
-      "beginner": "Başlangıç",
-      "casual": "Ara sıra oynayan",
-      "club": "Kulüp oyuncusu",
-      "strong": "Güçlü oyuncu",
-      "custom": "Zaten bir Elo puanım var",
-      "customHint": "{min} ile {max} arasında",
-      "skip": "Atla",
-      "useCustom": "Elo puanımı kullan"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "Lichess Yayınları'ndan turnuva oyunları (CC BY-SA 4.0): ayda bir dosya, 1-30 MB. Oyunlar hamle hamle denetlenir ve özgün dosya değiştirilmeden saklanır.",
     "month": "Ay",
     "download": "İndir",
-    "imported": "{month}: {games} oyun içe aktarıldı ({skipped} oyun geçersiz veya standart satranç olmadığı için atlandı)."
+    "imported": "{month}: {games} oyun içe aktarıldı ({skipped} oyun geçersiz veya standart satranç olmadığı için atlandı).",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "Açılışları çalış, bulmacaları çöz, her şey bu cihazda çalışır.",
@@ -547,7 +539,8 @@
       "guideFields": "format (1 olmalı), id, name, version (1.0.0), author, license, description. Ardından board ve/veya pieces.\nboard.view.tilt: kameranın derece cinsinden eğimi (0 = yukarıdan görünüm; 0'ın üzerinde uygulama gerçek bir 3B sahne çizer). board.lighting: pozlama, environment (yansımalar), ana ve dolgu ışık renkleri. board.scene: arka plan. board.frame: kare cinsinden genişlik, boya, pah, parlama. board.squares.light / dark: renk, gradyan veya doku; ayrıca gloss, bevel, grid. board.highlights: fill / ring / glow stili ve renkler. board.ambient: sweep, particles, vignette.\npieces.model: beyaz ve siyah malzemeli 3B Staunton taşları. Ya da pieces.source: {piece} (wK, bQ…) ve isteğe bağlı {res} (1x, 2x, 4x) içeren bir yol deseniyle görsel sprite'lar; ayrıca baseSize, scale, anchor, offsetY, frames. Her iki tür de shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) ve capture (fade / burst / shatter / dissolve) kabul eder.",
       "guide3dTitle": "3B tema nasıl yapılır (stüdyo yapamaz)",
       "guide3d": "Gerçek 3B yerleşik olarak gelir: bir tema pieces.model kullandığında veya tahtanın eğimi 0'ın üzerinde olduğunda, uygulama perspektif kamerası, ışıklar, gölgeler ve yansımalarla gerçek bir WebGL sahnesi çizer.\n1. Prosedürel taşlar. theme.json içinde pieces.model değerini staunton stili, bir beyaz ve bir siyah malzeme ve isteğe bağlı bir scale içeren bir nesneye ayarlayın. Malzeme color, metalness, roughness, clearcoat, transmission (cam), ior, emissive, emissiveIntensity ve opacity alır. Parlak altın: metalness 1, roughness 0.2. Cam: transmission 0.9, roughness 0.05. Fildişi: roughness 0.3, clearcoat 0.6.\n2. Sahne. board.view.tilt (0 ile 65 derece) kameranın yukarıdan görünümden ne kadar eğileceğini belirler. board.lighting pozlamayı, yansımaları ve ana ile dolgu ışık renklerini belirler. Kareler, çerçeve ve parlaklık sizin sağladıklarınızdan gelir: 1024 px'lik dikişsiz iki kare dokusu (açık ve koyu kareler) ve çerçeve için bir doku çizin.\n3. Animasyon: pieces.idle, pieces.motion (iz ve çarpma halkalarıyla slide, arc veya hop), pieces.capture (fade, burst, shatter, dissolve), board.ambient (parçacıklar, ışık taraması) ve board.frame.glow.\n4. Kendi modellediğiniz taşlar (Blender veya herhangi bir 3B araç): 12 taşı tek bir kameradan şeffaf görseller olarak 1024, 512 ve 256 px'te pieces/4x, pieces/2x ve pieces/1x klasörlerine render edin; adları wP, wN, wB, wR, wQ, wK, bP … bK olsun. pieces.source değerini pieces/{res}/{piece}.webp, resolutions değerini [\"1x\",\"2x\",\"4x\"], baseSize değerini 256 yapın ve anchor.y değerini taşın ayağının görselde durduğu yere ayarlayın. Gölgeyi görsele işlemeyin. Taşlar 3B sahnede yumuşak bir gölgeyle billboard olarak durur. Animasyonlu taşlar için her taşa bir yatay kare şeridi render edin ve pieces.frames ile pieces.idle.style değerini frames yapın.\n5. Klasörün içeriğini sıkıştırın (theme.json arşivin kökünde olmalı, alt klasörün içinde değil), dosyanın adını .cctheme olarak değiştirin ve içe aktarın. Bir sorun varsa içe aktarma size tam olarak ne olduğunu söyler.\nSınırlar: arşiv başına 64 MB, görseller 8192 px ve 36 megapiksele kadar, yalnızca png / webp / jpg / svg. Özel 3B meshler (glTF) ve shader'lar biçim 1'in parçası değildir: bir mesh yükleyicisi kendi güvenlik incelemesini gerektirir; bu nedenle bugün yalnızca prosedürel Staunton modeli ve sprite'lar kabul edilir."
-    }
+    },
+    "tapHint": "Tap a card to see its animations."
   },
   "settings": {
     "appearance": "Görünüm",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "Dilinizi seçin",
     "chooseHint": "Diller bir kez indirilir, sonra çevrimdışı çalışır.",
-    "offlineHint": "Çevrimdışısınız: yalnızca İngilizce ve zaten yüklü diller listelenir.",
     "download": "indir",
     "downloading": "İndiriliyor…",
     "failed": "Dil yüklenemedi: {error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "En yeni tema",
       "bots": "En yeni bot paketi",
-      "botsText": "Bot paketleri yakında mağazada.",
-      "themeText": "Bot paketleri yakında mağazada.",
       "open": "Ko-fi'de gör"
+    },
+    "promoTitle": "Mağazada yeni",
+    "promoLater": "Şimdi değil",
+    "ask": {
+      "bots": "Daha fazla bot ister misin?",
+      "theme": "Daha fazla tema ister misin?"
+    },
+    "askSub": {
+      "bots": "Ko-fi'de yeni bot paketleri.",
+      "theme": "Ko-fi'de yeni temalar."
     }
   },
   "bots": {
-    "subtitle": "Bot paketlerinden (.ccbot) rakipler: her birinin yüzü, seviyesi ve stili farklı.",
-    "empty": "Henüz bot paketi yok. Bir .ccbot dosyası içe aktarın.",
     "import": "Bot paketini içe aktar",
-    "copyAi": "Biçimi bir yapay zeka için kopyala",
-    "copied": "Biçim kopyalandı. Botunu yapılandırması için bir yapay zekaya yapıştır.",
-    "aiHint": "Özel bot mu? Biçimi kopyala, bir yapay zekaya ver, istediğin oyuncuyu anlat ve sonucu .ccbot paketi olarak kaydet.",
     "remove": "Kaldır",
     "removeConfirm": "“{name}” kaldırılsın mı?",
     "imported": "{name} içe aktarıldı: {n} bot.",
-    "importFailed": "Bot paketi içe aktarılamadı"
+    "importFailed": "Bot paketi içe aktarılamadı",
+    "noMatch": "Filtrelere uyan bot yok.",
+    "packs": "Bot paketleri (içe aktar)",
+    "filter": {
+      "pack": "Paket",
+      "any": "Tümü",
+      "style": "Stil",
+      "elo": "Elo",
+      "search": "Ara"
+    }
   }
 }

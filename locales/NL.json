@@ -17,8 +17,7 @@
     "academy": "Academie",
     "themes": "Thema’s",
     "settings": "Instellingen",
-    "archive": "Archief",
-    "bots": "Bots"
+    "archive": "Archief"
   },
   "common": {
     "retry": "Opnieuw proberen",
@@ -48,7 +47,9 @@
     "first": "Eerste zet",
     "prev": "Vorige zet",
     "next": "Volgende zet",
-    "last": "Laatste zet"
+    "last": "Laatste zet",
+    "play": "Play",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "Toernooien"
     },
     "moves": "Zetten",
-    "vsEngine": "Speel tegen Stockfish",
+    "vsEngine": "Speel tegen een bot",
     "engine": "Engine",
     "you": "Jij",
     "newGame": "Nieuwe partij",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "Tegenstander-bot",
       "none": "Standaardengine"
-    },
-    "level": {
-      "title": "Hoe sterk ben je?",
-      "intro": "Kies een beginniveau. Je kunt het altijd wijzigen in de partij-instellingen. Heb je al een Elo, vul die dan hieronder in.",
-      "beginner": "Beginner",
-      "casual": "Gelegenheidsspeler",
-      "club": "Clubspeler",
-      "strong": "Sterke speler",
-      "custom": "Ik heb al een Elo",
-      "customHint": "Tussen {min} en {max}",
-      "skip": "Overslaan",
-      "useCustom": "Mijn Elo gebruiken"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "Toernooipartijen van Lichess Broadcasts (CC BY-SA 4.0): één bestand per maand, 1-30 MB. Partijen worden zet voor zet gecontroleerd en het originele bestand blijft onaangetast.",
     "month": "Maand",
     "download": "Downloaden",
-    "imported": "{month}: {games} partijen geïmporteerd ({skipped} overgeslagen omdat ze ongeldig zijn of geen standaardschaak betreffen)."
+    "imported": "{month}: {games} partijen geïmporteerd ({skipped} overgeslagen omdat ze ongeldig zijn of geen standaardschaak betreffen).",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "Oefen openingen en los puzzels op, alles draait op dit apparaat.",
@@ -547,7 +539,8 @@
       "guideFields": "format (moet 1 zijn), id, name, version (1.0.0), author, license, description. Daarna board en/of pieces.\nboard.view.tilt: camerahelling in graden (0 = bovenaanzicht; boven 0 rendert de app een echte 3D-scène). board.lighting: belichting, omgeving (reflecties), kleuren van hoofd- en opvullicht. board.scene: achtergrond. board.frame: breedte in velden, verf, afschuining, gloed. board.squares.light / dark: kleur, verloop of textuur, plus glans, afschuining, raster. board.highlights: stijl fill / ring / glow en kleuren. board.ambient: veeg, deeltjes, vignet.\npieces.model: 3D-Staunton-stukken met witte en zwarte materialen. Of pieces.source: afbeeldingssprites met een padpatroon dat {piece} bevat (wK, bQ…) en eventueel {res} (1x, 2x, 4x), plus baseSize, scale, anchor, offsetY, frames. Beide soorten accepteren shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) en capture (fade / burst / shatter / dissolve).",
       "guide3dTitle": "Zo maak je een 3D-thema (de studio kan het niet)",
       "guide3d": "Echte 3D is ingebouwd: wanneer een thema pieces.model gebruikt, of het bord een kanteling boven 0 heeft, rendert de app een echte WebGL-scène met perspectiefcamera, lichten, schaduwen en reflecties.\n1. Procedurele stukken. Stel in theme.json pieces.model in als een object met stijl staunton, een wit en een zwart materiaal en een optionele schaal. Een materiaal accepteert color, metalness, roughness, clearcoat, transmission (glas), ior, emissive, emissiveIntensity en opacity. Gepolijst goud: metalness 1, roughness 0.2. Glas: transmission 0.9, roughness 0.05. Ivoor: roughness 0.3, clearcoat 0.6.\n2. Scène. board.view.tilt (0 tot 65 graden) bepaalt hoe ver de camera uit het bovenaanzicht kantelt. board.lighting bepaalt belichting, reflecties en de kleuren van hoofd- en opvullicht. De velden, de rand en de glans komen uit wat je aanlevert: schilder twee naadloze veldtexturen van 1024 px (lichte en donkere velden) en één voor de rand.\n3. Animatie: pieces.idle, pieces.motion (slide, arc of hop, met spoor en inslagringen), pieces.capture (fade, burst, shatter, dissolve), board.ambient (deeltjes, lichtveeg) en board.frame.glow.\n4. Je eigen gemodelleerde stukken (Blender of een ander 3D-programma): render de 12 stukken als transparante afbeeldingen vanuit één camera op 1024, 512 en 256 px naar pieces/4x, pieces/2x en pieces/1x, met de namen wP, wN, wB, wR, wQ, wK, bP … bK. Stel pieces.source in op pieces/{res}/{piece}.webp, resolutions op [\"1x\",\"2x\",\"4x\"], baseSize op 256 en anchor.y op de plek in de afbeelding waar de voet staat. Bak geen schaduw mee. Ze staan als billboards in de 3D-scène met een zachte schaduw. Render voor geanimeerde stukken één horizontale strook met frames per stuk en stel pieces.frames en pieces.idle.style in op frames.\n5. Zip de inhoud van de map (theme.json in de root van het archief, niet in een submap), hernoem het bestand naar .cctheme en importeer het. Als er iets mis is, vertelt de import je precies wat.\nLimieten: 64 MB per archief, afbeeldingen tot 8192 px en 36 megapixel, alleen png / webp / jpg / svg. Eigen 3D-meshes (glTF) en shaders maken geen deel uit van formaat 1: een meshloader heeft een eigen beveiligingsreview nodig, dus vandaag worden alleen het procedurele Staunton-model en sprites geaccepteerd."
-    }
+    },
+    "tapHint": "Tap a card to see its animations."
   },
   "settings": {
     "appearance": "Uiterlijk",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "Kies je taal",
     "chooseHint": "Talen worden eenmalig gedownload en werken daarna offline.",
-    "offlineHint": "Je bent offline: alleen Engels en al geïnstalleerde talen worden getoond.",
     "download": "downloaden",
     "downloading": "Downloaden…",
     "failed": "De taal kon niet worden geïnstalleerd: {error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "Nieuwste thema",
       "bots": "Nieuwste botpakket",
-      "botsText": "Botpakketten komen binnenkort.",
-      "themeText": "Botpakketten komen binnenkort.",
       "open": "Bekijk op Ko-fi"
+    },
+    "promoTitle": "Nieuw in de winkel",
+    "promoLater": "Niet nu",
+    "ask": {
+      "bots": "Meer bots nodig?",
+      "theme": "Meer thema's nodig?"
+    },
+    "askSub": {
+      "bots": "Nieuwe botpakketten op Ko-fi.",
+      "theme": "Nieuwe thema's op Ko-fi."
     }
   },
   "bots": {
-    "subtitle": "Tegenstanders uit botpakketten (.ccbot): elk met eigen gezicht, niveau en stijl.",
-    "empty": "Nog geen botpakketten. Importeer een .ccbot-bestand.",
     "import": "Botpakket importeren",
-    "copyAi": "Formaat voor een AI kopiëren",
-    "copied": "Formaat gekopieerd. Geef het aan een AI om je bot te configureren.",
-    "aiHint": "Eigen bot? Kopieer het formaat, geef het aan een AI, beschrijf de speler en bewaar het resultaat als .ccbot-pakket.",
     "remove": "Verwijderen",
     "removeConfirm": "“{name}” verwijderen?",
     "imported": "{name} geïmporteerd: {n} bots.",
-    "importFailed": "Botpakket importeren mislukt"
+    "importFailed": "Botpakket importeren mislukt",
+    "noMatch": "Geen bot past bij de filters.",
+    "packs": "Botpakketten (importeren)",
+    "filter": {
+      "pack": "Pakket",
+      "any": "Alle",
+      "style": "Stijl",
+      "elo": "Elo",
+      "search": "Zoeken"
+    }
   }
 }

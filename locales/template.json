@@ -17,8 +17,7 @@
     "academy": "Academy",
     "themes": "Themes",
     "settings": "Settings",
-    "archive": "Archive",
-    "bots": "Bots"
+    "archive": "Archive"
   },
   "common": {
     "retry": "Try again",
@@ -48,7 +47,9 @@
     "first": "First move",
     "prev": "Previous move",
     "next": "Next move",
-    "last": "Last move"
+    "last": "Last move",
+    "play": "Play",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "Tournaments"
     },
     "moves": "Moves",
-    "vsEngine": "Play Stockfish",
+    "vsEngine": "Play a bot",
     "engine": "Engine",
     "you": "You",
     "newGame": "New game",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "Opponent bot",
       "none": "Standard engine"
-    },
-    "level": {
-      "title": "How strong are you?",
-      "intro": "Pick a starting level. You can change it any time in the game setup. If you already have an Elo, enter it below.",
-      "beginner": "Beginner",
-      "casual": "Occasional player",
-      "club": "Club player",
-      "strong": "Strong player",
-      "custom": "I already have an Elo",
-      "customHint": "Between {min} and {max}",
-      "skip": "Skip",
-      "useCustom": "Use my Elo"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "Tournament games from Lichess Broadcasts (CC BY-SA 4.0): one file per month, 1-30 MB. Games are checked move by move and the original file is kept untouched.",
     "month": "Month",
     "download": "Download",
-    "imported": "{month}: {games} games imported ({skipped} skipped because invalid or not standard chess)."
+    "imported": "{month}: {games} games imported ({skipped} skipped because invalid or not standard chess).",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "Practice openings and solve puzzles, everything runs on this device.",
@@ -547,7 +539,8 @@
       "guideFields": "format (must be 1), id, name, version (1.0.0), author, license, description. Then board and/or pieces.\nboard.view.tilt: camera lean in degrees (0 = top view; above 0 the app renders a real 3D scene). board.lighting: exposure, environment (reflections), key and fill colors. board.scene: background. board.frame: width in squares, paint, bevel, glow. board.squares.light / dark: color, gradient or texture, plus gloss, bevel, grid. board.highlights: style fill / ring / glow and colors. board.ambient: sweep, particles, vignette.\npieces.model: 3D Staunton pieces with white and black materials. Or pieces.source: image sprites with a path pattern containing {piece} (wK, bQ…) and optionally {res} (1x, 2x, 4x), plus baseSize, scale, anchor, offsetY, frames. Both kinds accept shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) and capture (fade / burst / shatter / dissolve).",
       "guide3dTitle": "How to make a 3D theme (the studio can't)",
       "guide3d": "Real 3D is built in: when a theme uses pieces.model, or the board has a tilt above 0, the app renders a real WebGL scene with a perspective camera, lights, shadows and reflections.\n1. Procedural pieces. In theme.json set pieces.model to an object with style staunton, a white and a black material, and an optional scale. A material takes color, metalness, roughness, clearcoat, transmission (glass), ior, emissive, emissiveIntensity and opacity. Polished gold: metalness 1, roughness 0.2. Glass: transmission 0.9, roughness 0.05. Ivory: roughness 0.3, clearcoat 0.6.\n2. Scene. board.view.tilt (0 to 65 degrees) sets how far the camera leans from the top view. board.lighting sets exposure, reflections and the key and fill colors. The squares, frame and gloss come from what you provide: paint two seamless square textures at 1024 px (light and dark squares) and one for the frame.\n3. Animation: pieces.idle, pieces.motion (slide, arc or hop, with trail and impact rings), pieces.capture (fade, burst, shatter, dissolve), board.ambient (particles, light sweep) and board.frame.glow.\n4. Your own modeled pieces (Blender or any 3D tool): render the 12 pieces as transparent images from one camera at 1024, 512 and 256 px into pieces/4x, pieces/2x and pieces/1x, named wP, wN, wB, wR, wQ, wK, bP … bK. Set pieces.source to pieces/{res}/{piece}.webp, resolutions to [\"1x\",\"2x\",\"4x\"], baseSize to 256 and anchor.y to where the foot sits in the image. Do not bake a shadow. They stand as billboards in the 3D scene with a soft shadow. For animated pieces render one horizontal strip of frames per piece and set pieces.frames and pieces.idle.style to frames.\n5. Zip the contents of the folder (theme.json at the root of the archive, not inside a subfolder), rename the file to .cctheme and import it. If something is wrong the import tells you exactly what.\nLimits: 64 MB per archive, images up to 8192 px and 36 megapixels, png / webp / jpg / svg only. Custom 3D meshes (glTF) and shaders are not part of format 1: a mesh loader needs its own security review, so today only the procedural Staunton model and sprites are accepted."
-    }
+    },
+    "tapHint": "Tap a card to see its animations."
   },
   "settings": {
     "appearance": "Appearance",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "Choose your language",
     "chooseHint": "Languages are downloaded once and then work offline.",
-    "offlineHint": "You are offline: only English and already installed languages are listed.",
     "download": "download",
     "downloading": "Downloading…",
     "failed": "Could not install the language: {error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "Newest theme",
       "bots": "Newest bot pack",
-      "botsText": "New bot packs are coming to the store.",
-      "themeText": "New bot packs are coming to the store.",
       "open": "View on Ko-fi"
+    },
+    "promoTitle": "New in the store",
+    "promoLater": "Not now",
+    "ask": {
+      "bots": "Want more bots?",
+      "theme": "Want more themes?"
+    },
+    "askSub": {
+      "bots": "New bot packs on Ko-fi.",
+      "theme": "New themes on Ko-fi."
     }
   },
   "bots": {
-    "subtitle": "Opponents from bot packs (.ccbot): each with its own face, level and style of play.",
-    "empty": "No bot packs yet. Import a .ccbot file.",
     "import": "Import bot pack",
-    "copyAi": "Copy the format for an AI",
-    "copied": "Format copied. Paste it to an AI and ask it to configure your bot.",
-    "aiHint": "Want a custom bot? Copy the format, give it to an AI and describe the player you want, then save the result as a .ccbot pack.",
     "remove": "Remove",
     "removeConfirm": "Remove “{name}”?",
     "imported": "Imported {name}: {n} bots.",
-    "importFailed": "Could not import the bot pack"
+    "importFailed": "Could not import the bot pack",
+    "noMatch": "No bot matches these filters.",
+    "packs": "Bot packs (bundles, import)",
+    "filter": {
+      "pack": "Bundle",
+      "any": "All",
+      "style": "Style",
+      "elo": "Elo",
+      "search": "Search"
+    }
   }
 }

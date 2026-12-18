@@ -17,8 +17,7 @@
     "academy": "Akademia",
     "themes": "Motywy",
     "settings": "Ustawienia",
-    "archive": "Archiwum",
-    "bots": "Boty"
+    "archive": "Archiwum"
   },
   "common": {
     "retry": "Spróbuj ponownie",
@@ -48,7 +47,9 @@
     "first": "Pierwszy ruch",
     "prev": "Poprzedni ruch",
     "next": "Następny ruch",
-    "last": "Ostatni ruch"
+    "last": "Ostatni ruch",
+    "play": "Play",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "Turnieje"
     },
     "moves": "Ruchy",
-    "vsEngine": "Graj ze Stockfishem",
+    "vsEngine": "Graj z botem",
     "engine": "Silnik",
     "you": "Ty",
     "newGame": "Nowa partia",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "Bot przeciwnik",
       "none": "Silnik standardowy"
-    },
-    "level": {
-      "title": "Jak mocny jesteś?",
-      "intro": "Wybierz poziom startowy. Możesz go zmienić w dowolnym momencie w ustawieniach partii. Jeśli masz już ranking Elo, wpisz go poniżej.",
-      "beginner": "Początkujący",
-      "casual": "Gracz okazjonalny",
-      "club": "Gracz klubowy",
-      "strong": "Mocny gracz",
-      "custom": "Mam już ranking Elo",
-      "customHint": "Od {min} do {max}",
-      "skip": "Pomiń",
-      "useCustom": "Użyj mojego Elo"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "Partie turniejowe z Lichess Broadcasts (CC BY-SA 4.0): jeden plik na miesiąc, 1-30 MB. Partie są sprawdzane ruch po ruchu, a oryginalny plik pozostaje nietknięty.",
     "month": "Miesiąc",
     "download": "Pobierz",
-    "imported": "{month}: zaimportowano partie: {games} (pominięto: {skipped}, nieprawidłowe lub nie standardowe szachy)."
+    "imported": "{month}: zaimportowano partie: {games} (pominięto: {skipped}, nieprawidłowe lub nie standardowe szachy).",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "Ćwicz debiuty i rozwiązuj zadania, wszystko działa na tym urządzeniu.",
@@ -547,7 +539,8 @@
       "guideFields": "format (musi wynosić 1), id, name, version (1.0.0), author, license, description. Następnie board i/lub pieces.\nboard.view.tilt: pochylenie kamery w stopniach (0 = widok z góry; powyżej 0 aplikacja renderuje prawdziwą scenę 3D). board.lighting: ekspozycja, otoczenie (odbicia), kolory światła głównego i wypełniającego. board.scene: tło. board.frame: szerokość w polach, farba, fazowanie, poświata. board.squares.light / dark: kolor, gradient lub tekstura, a także połysk, fazowanie, siatka. board.highlights: styl fill / ring / glow i kolory. board.ambient: przesuwające się światło, cząsteczki, winieta.\npieces.model: figury Staunton 3D z materiałami białymi i czarnymi. Albo pieces.source: sprite'y obrazkowe ze wzorcem ścieżki zawierającym {piece} (wK, bQ…) i opcjonalnie {res} (1x, 2x, 4x), a także baseSize, scale, anchor, offsetY, frames. Oba rodzaje akceptują shadow, idle (float / breathe / glow / frames), motion (slide / arc / hop, easing, lift, squash, trail, impact) oraz capture (fade / burst / shatter / dissolve).",
       "guide3dTitle": "Jak zrobić motyw 3D (studio tego nie potrafi)",
       "guide3d": "Prawdziwe 3D jest wbudowane: gdy motyw używa pieces.model albo szachownica ma pochylenie powyżej 0, aplikacja renderuje prawdziwą scenę WebGL z kamerą perspektywiczną, światłami, cieniami i odbiciami.\n1. Figury proceduralne. W theme.json ustaw pieces.model na obiekt ze stylem staunton, materiałem białym i czarnym oraz opcjonalną skalą. Materiał przyjmuje color, metalness, roughness, clearcoat, transmission (szkło), ior, emissive, emissiveIntensity i opacity. Polerowane złoto: metalness 1, roughness 0.2. Szkło: transmission 0.9, roughness 0.05. Kość słoniowa: roughness 0.3, clearcoat 0.6.\n2. Scena. board.view.tilt (od 0 do 65 stopni) ustawia, jak bardzo kamera odchyla się od widoku z góry. board.lighting ustawia ekspozycję, odbicia oraz kolory światła głównego i wypełniającego. Pola, rama i połysk pochodzą z tego, co dostarczysz: namaluj dwie bezszwowe tekstury pól w rozdzielczości 1024 px (jasne i ciemne pola) oraz jedną dla ramy.\n3. Animacja: pieces.idle, pieces.motion (slide, arc lub hop, ze śladem i pierścieniami uderzenia), pieces.capture (fade, burst, shatter, dissolve), board.ambient (cząsteczki, przesuwające się światło) i board.frame.glow.\n4. Własne modelowane figury (Blender lub dowolne narzędzie 3D): wyrenderuj 12 figur jako przezroczyste obrazy z jednej kamery w rozdzielczościach 1024, 512 i 256 px do katalogów pieces/4x, pieces/2x i pieces/1x, nazwane wP, wN, wB, wR, wQ, wK, bP … bK. Ustaw pieces.source na pieces/{res}/{piece}.webp, resolutions na [\"1x\",\"2x\",\"4x\"], baseSize na 256 i anchor.y tam, gdzie w obrazie stoi podstawa figury. Nie wypalaj cienia. Stoją jako billboardy w scenie 3D z miękkim cieniem. Dla figur animowanych wyrenderuj jeden poziomy pasek klatek na figurę i ustaw pieces.frames oraz pieces.idle.style na frames.\n5. Spakuj zawartość folderu do ZIP (theme.json w katalogu głównym archiwum, nie w podfolderze), zmień nazwę pliku na .cctheme i zaimportuj go. Jeśli coś jest nie tak, import powie dokładnie co.\nLimity: 64 MB na archiwum, obrazy do 8192 px i 36 megapikseli, tylko png / webp / jpg / svg. Własne siatki 3D (glTF) i shadery nie wchodzą w skład formatu 1: loader siatek wymaga osobnego przeglądu bezpieczeństwa, więc obecnie akceptowane są tylko proceduralny model Staunton i sprite'y."
-    }
+    },
+    "tapHint": "Tap a card to see its animations."
   },
   "settings": {
     "appearance": "Wygląd",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "Wybierz język",
     "chooseHint": "Języki są pobierane raz, a potem działają offline.",
-    "offlineHint": "Jesteś offline: wyświetlane są tylko angielski i już zainstalowane języki.",
     "download": "pobierz",
     "downloading": "Pobieranie…",
     "failed": "Nie udało się zainstalować języka: {error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "Najnowszy motyw",
       "bots": "Najnowszy pakiet botów",
-      "botsText": "Pakiety botów wkrótce w sklepie.",
-      "themeText": "Pakiety botów wkrótce w sklepie.",
       "open": "Zobacz na Ko-fi"
+    },
+    "promoTitle": "Nowość w sklepie",
+    "promoLater": "Nie teraz",
+    "ask": {
+      "bots": "Chcesz więcej botów?",
+      "theme": "Chcesz więcej motywów?"
+    },
+    "askSub": {
+      "bots": "Nowe paczki botów na Ko-fi.",
+      "theme": "Nowe motywy na Ko-fi."
     }
   },
   "bots": {
-    "subtitle": "Rywale z pakietów botów (.ccbot): każdy z twarzą, poziomem i stylem.",
-    "empty": "Brak pakietów. Zaimportuj plik .ccbot.",
     "import": "Importuj pakiet botów",
-    "copyAi": "Kopiuj format dla AI",
-    "copied": "Format skopiowany. Wklej go AI, aby skonfigurować bota.",
-    "aiHint": "Własny bot? Skopiuj format, daj AI, opisz gracza i zapisz wynik jako pakiet .ccbot.",
     "remove": "Usuń",
     "removeConfirm": "Usunąć „{name}”?",
     "imported": "Zaimportowano {name}: {n} botów.",
-    "importFailed": "Nie udało się zaimportować pakietu"
+    "importFailed": "Nie udało się zaimportować pakietu",
+    "noMatch": "Żaden bot nie pasuje do filtrów.",
+    "packs": "Pakiety botów (import)",
+    "filter": {
+      "pack": "Pakiet",
+      "any": "Wszystkie",
+      "style": "Styl",
+      "elo": "Elo",
+      "search": "Szukaj"
+    }
   }
 }

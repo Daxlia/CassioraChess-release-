@@ -17,8 +17,7 @@
     "academy": "아카데미",
     "themes": "테마",
     "settings": "설정",
-    "archive": "기보 보관함",
-    "bots": "봇"
+    "archive": "기보 보관함"
   },
   "common": {
     "retry": "다시 시도",
@@ -48,7 +47,9 @@
     "first": "첫 수",
     "prev": "이전 수",
     "next": "다음 수",
-    "last": "마지막 수"
+    "last": "마지막 수",
+    "play": "Play",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "토너먼트"
     },
     "moves": "수순",
-    "vsEngine": "Stockfish와 대국",
+    "vsEngine": "봇과 대국",
     "engine": "엔진",
     "you": "나",
     "newGame": "새 대국",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "상대 봇",
       "none": "기본 엔진"
-    },
-    "level": {
-      "title": "실력이 어느 정도인가요?",
-      "intro": "시작 레벨을 고르세요. 대국 설정에서 언제든 바꿀 수 있습니다. 이미 Elo가 있다면 아래에 입력하세요.",
-      "beginner": "초보자",
-      "casual": "가끔 두는 사람",
-      "club": "클럽 수준",
-      "strong": "고수",
-      "custom": "이미 Elo가 있어요",
-      "customHint": "{min}에서 {max} 사이",
-      "skip": "건너뛰기",
-      "useCustom": "내 Elo 사용"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "Lichess 중계(CC BY-SA 4.0)의 토너먼트 대국입니다. 월별 파일 하나당 1-30MB이며, 대국은 수마다 검증되고 원본 파일은 그대로 보관됩니다.",
     "month": "월",
     "download": "다운로드",
-    "imported": "{month}: {games}개 대국을 가져왔습니다(유효하지 않거나 표준 체스가 아니어서 {skipped}개 제외)."
+    "imported": "{month}: {games}개 대국을 가져왔습니다(유효하지 않거나 표준 체스가 아니어서 {skipped}개 제외).",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "오프닝을 연습하고 퍼즐을 풀어 보세요, 모든 것이 이 기기에서 실행됩니다.",
@@ -547,7 +539,8 @@
       "guideFields": "format(반드시 1), id, name, version(1.0.0), author, license, description. 그다음 board 및/또는 pieces.\nboard.view.tilt: 카메라 기울기(도 단위, 0 = 위에서 본 시점, 0보다 크면 앱이 실제 3D 장면을 렌더링). board.lighting: 노출, environment(반사), 주광과 보조광 색상. board.scene: 배경. board.frame: 칸 단위 너비, 색칠, 경사면, 광채. board.squares.light / dark: 색상, 그라데이션 또는 텍스처와 광택, 경사면, 격자. board.highlights: fill / ring / glow 스타일과 색상. board.ambient: 스윕, 파티클, 비네트.\npieces.model: 백과 흑 재질을 가진 3D 스타운턴 기물. 또는 pieces.source: {piece}(wK, bQ…)와 선택적으로 {res}(1x, 2x, 4x)를 포함한 경로 패턴의 이미지 스프라이트, 그리고 baseSize, scale, anchor, offsetY, frames. 두 종류 모두 shadow, idle(float / breathe / glow / frames), motion(slide / arc / hop, easing, lift, squash, trail, impact), capture(fade / burst / shatter / dissolve)를 지원합니다.",
       "guide3dTitle": "3D 테마 만드는 법(스튜디오로는 불가능)",
       "guide3d": "실제 3D가 내장되어 있습니다. 테마가 pieces.model을 사용하거나 보드의 tilt가 0보다 크면, 앱이 원근 카메라, 조명, 그림자, 반사가 있는 실제 WebGL 장면을 렌더링합니다.\n1. 절차적 기물. theme.json에서 pieces.model을 style이 staunton인 객체로 설정하고, 백과 흑 재질, 선택적으로 scale을 지정하세요. 재질에는 color, metalness, roughness, clearcoat, transmission(유리), ior, emissive, emissiveIntensity, opacity를 쓸 수 있습니다. 광택 나는 금: metalness 1, roughness 0.2. 유리: transmission 0.9, roughness 0.05. 상아: roughness 0.3, clearcoat 0.6.\n2. 장면. board.view.tilt(0~65도)는 카메라가 위에서 본 시점에서 얼마나 기울어지는지 정합니다. board.lighting은 노출, 반사, 주광과 보조광 색상을 정합니다. 칸, 프레임, 광택은 직접 제공하는 것에서 나옵니다. 1024px의 이음매 없는 칸 텍스처 두 장(밝은 칸, 어두운 칸)과 프레임용 한 장을 그리세요.\n3. 애니메이션: pieces.idle, pieces.motion(slide, arc, hop, trail과 impact 링 포함), pieces.capture(fade, burst, shatter, dissolve), board.ambient(파티클, 빛 스윕), board.frame.glow.\n4. 직접 모델링한 기물(Blender 또는 아무 3D 도구): 12개 기물을 한 카메라에서 투명 이미지로 1024, 512, 256px로 렌더링해 pieces/4x, pieces/2x, pieces/1x에 wP, wN, wB, wR, wQ, wK, bP … bK 이름으로 넣으세요. pieces.source를 pieces/{res}/{piece}.webp로, resolutions를 [\"1x\",\"2x\",\"4x\"]로, baseSize를 256으로, anchor.y를 이미지에서 기물의 밑부분이 놓이는 위치로 설정하세요. 그림자는 구워 넣지 마세요. 기물은 3D 장면에서 부드러운 그림자와 함께 빌보드로 서 있게 됩니다. 애니메이션 기물은 기물마다 프레임을 가로로 이어 붙인 스트립 하나를 렌더링하고 pieces.frames를 설정하며 pieces.idle.style을 frames로 지정하세요.\n5. 폴더의 내용을 압축하고(theme.json은 하위 폴더 안이 아니라 압축 파일 루트에 있어야 합니다), 파일 확장자를 .cctheme으로 바꿔 가져오세요. 문제가 있으면 가져올 때 정확히 알려 줍니다.\n제한: 압축 파일당 64MB, 이미지는 8192px 및 36메가픽셀까지, png / webp / jpg / svg만 가능. 사용자 지정 3D 메시(glTF)와 셰이더는 형식 1에 포함되지 않습니다. 메시 로더에는 별도의 보안 검토가 필요하므로, 현재는 절차적 스타운턴 모델과 스프라이트만 허용됩니다."
-    }
+    },
+    "tapHint": "Tap a card to see its animations."
   },
   "settings": {
     "appearance": "화면",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "언어 선택",
     "chooseHint": "언어는 한 번 내려받으면 오프라인에서도 작동합니다.",
-    "offlineHint": "오프라인 상태입니다. 영어와 이미 설치된 언어만 표시됩니다.",
     "download": "다운로드",
     "downloading": "다운로드 중…",
     "failed": "언어를 설치할 수 없습니다: {error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "최신 테마",
       "bots": "최신 봇 팩",
-      "botsText": "봇 팩이 곧 출시됩니다.",
-      "themeText": "봇 팩이 곧 출시됩니다.",
       "open": "Ko-fi에서 보기"
+    },
+    "promoTitle": "스토어 신상품",
+    "promoLater": "나중에",
+    "ask": {
+      "bots": "봇이 더 필요하세요?",
+      "theme": "테마가 더 필요하세요?"
+    },
+    "askSub": {
+      "bots": "Ko-fi에서 새 봇 팩을 만나보세요.",
+      "theme": "Ko-fi에서 새 테마를 만나보세요."
     }
   },
   "bots": {
-    "subtitle": "봇 팩(.ccbot)의 상대: 각각 고유한 얼굴, 레벨, 스타일을 가집니다.",
-    "empty": "봇 팩이 없습니다. .ccbot 파일을 가져오세요.",
     "import": "봇 팩 가져오기",
-    "copyAi": "AI용 형식 복사",
-    "copied": "형식을 복사했습니다. AI에게 붙여넣어 봇을 설정하세요.",
-    "aiHint": "맞춤 봇? 형식을 복사해 AI에게 주고 원하는 기사를 설명한 뒤 결과를 .ccbot 팩으로 저장하세요.",
     "remove": "삭제",
     "removeConfirm": "“{name}”을(를) 삭제할까요?",
     "imported": "{name} 가져옴: 봇 {n}개.",
-    "importFailed": "봇 팩을 가져오지 못했습니다"
+    "importFailed": "봇 팩을 가져오지 못했습니다",
+    "noMatch": "필터에 맞는 봇이 없습니다.",
+    "packs": "봇 묶음 (가져오기)",
+    "filter": {
+      "pack": "묶음",
+      "any": "전체",
+      "style": "스타일",
+      "elo": "Elo",
+      "search": "검색"
+    }
   }
 }

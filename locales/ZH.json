@@ -17,8 +17,7 @@
     "academy": "学院",
     "themes": "主题",
     "settings": "设置",
-    "archive": "棋谱库",
-    "bots": "机器人"
+    "archive": "棋谱库"
   },
   "common": {
     "retry": "重试",
@@ -48,7 +47,9 @@
     "first": "第一步",
     "prev": "上一步",
     "next": "下一步",
-    "last": "最后一步"
+    "last": "最后一步",
+    "play": "Play",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "锦标赛"
     },
     "moves": "着法",
-    "vsEngine": "对战 Stockfish",
+    "vsEngine": "与机器人对弈",
     "engine": "引擎",
     "you": "你",
     "newGame": "新对局",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "对手机器人",
       "none": "标准引擎"
-    },
-    "level": {
-      "title": "你的水平如何？",
-      "intro": "选择一个起始水平，之后可随时在对局设置中更改。如果你已有等级分，请在下方输入。",
-      "beginner": "初学者",
-      "casual": "偶尔下棋",
-      "club": "俱乐部水平",
-      "strong": "高水平",
-      "custom": "我已有等级分",
-      "customHint": "范围 {min} 到 {max}",
-      "skip": "跳过",
-      "useCustom": "使用我的等级分"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "来自 Lichess Broadcasts 的赛事对局（CC BY-SA 4.0）：每月一个文件，1-30 MB。对局会逐步校验，原始文件保持不变。",
     "month": "月份",
     "download": "下载",
-    "imported": "{month}：已导入 {games} 局（{skipped} 局因无效或非标准国际象棋而被跳过）。"
+    "imported": "{month}：已导入 {games} 局（{skipped} 局因无效或非标准国际象棋而被跳过）。",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "练习开局、解答谜题: : 一切都在本设备上运行。",
@@ -547,7 +539,8 @@
       "guideFields": "format（必须为 1）、id、name、version（1.0.0）、author、license、description。然后是 board 和/或 pieces。\nboard.view.tilt：镜头倾斜角度（0 = 俯视；大于 0 时应用会渲染真正的 3D 场景）。board.lighting：曝光、environment（反射）、主光和补光颜色。board.scene：背景。board.frame：以格子为单位的宽度、涂装、斜面、发光。board.squares.light / dark：颜色、渐变或纹理，以及光泽、斜面、网格。board.highlights：fill / ring / glow 样式和颜色。board.ambient：扫光、粒子、暗角。\npieces.model：带有白色和黑色材质的 3D Staunton 棋子。或者 pieces.source：图片精灵，路径模式中包含 {piece}（wK、bQ…），可选包含 {res}（1x、2x、4x），另外还有 baseSize、scale、anchor、offsetY、frames。两种类型都支持 shadow、idle（float / breathe / glow / frames）、motion（slide / arc / hop、easing、lift、squash、trail、impact）和 capture（fade / burst / shatter / dissolve）。",
       "guide3dTitle": "如何制作 3D 主题（工作室无法做到）",
       "guide3d": "真正的 3D 已内置：当主题使用 pieces.model，或棋盘的 tilt 大于 0 时，应用会渲染带有透视相机、灯光、阴影和反射的真正 WebGL 场景。\n1. 程序化棋子。在 theme.json 中将 pieces.model 设为一个对象，其中 style 为 staunton，包含白色和黑色材质，以及可选的 scale。材质可设置 color、metalness、roughness、clearcoat、transmission（玻璃）、ior、emissive、emissiveIntensity 和 opacity。抛光黄金：metalness 1，roughness 0.2。玻璃：transmission 0.9，roughness 0.05。象牙：roughness 0.3，clearcoat 0.6。\n2. 场景。board.view.tilt（0 到 65 度）设置镜头相对俯视的倾斜程度。board.lighting 设置曝光、反射以及主光和补光颜色。格子、边框和光泽取决于你提供的内容：请绘制两张 1024 px 的无缝格子纹理（浅色格和深色格），以及一张边框纹理。\n3. 动画：pieces.idle、pieces.motion（slide、arc 或 hop，带拖尾和冲击环）、pieces.capture（fade、burst、shatter、dissolve）、board.ambient（粒子、扫光）和 board.frame.glow。\n4. 你自己建模的棋子（Blender 或任何 3D 工具）：从同一台相机以 1024、512 和 256 px 将 12 个棋子渲染为透明图片，分别放入 pieces/4x、pieces/2x 和 pieces/1x，命名为 wP、wN、wB、wR、wQ、wK、bP … bK。将 pieces.source 设为 pieces/{res}/{piece}.webp，resolutions 设为 [\"1x\",\"2x\",\"4x\"]，baseSize 设为 256，并将 anchor.y 设为图片中底座所在的位置。不要烘焙阴影。它们会以公告板的形式站在 3D 场景中，并带有柔和的阴影。对于动画棋子，请为每个棋子渲染一条横向的帧序列，并将 pieces.frames 设置好，pieces.idle.style 设为 frames。\n5. 将文件夹的内容打包为 ZIP（theme.json 位于压缩包根目录，而不是子文件夹内），将文件重命名为 .cctheme 并导入。如果有问题，导入时会明确告诉你。\n限制：每个压缩包 64 MB，图片最大 8192 px 且不超过 36 百万像素，仅支持 png / webp / jpg / svg。自定义 3D 网格（glTF）和着色器不属于格式 1：网格加载器需要单独的安全审查，因此目前只接受程序化 Staunton 模型和精灵图。"
-    }
+    },
+    "tapHint": "Tap a card to see its animations."
   },
   "settings": {
     "appearance": "外观",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "选择你的语言",
     "chooseHint": "语言只需下载一次，之后即可离线使用。",
-    "offlineHint": "你已离线：仅列出英语和已安装的语言。",
     "download": "下载",
     "downloading": "正在下载…",
     "failed": "无法安装该语言：{error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "最新主题",
       "bots": "最新机器人包",
-      "botsText": "机器人包即将上架。",
-      "themeText": "机器人包即将上架。",
       "open": "在 Ko-fi 查看"
+    },
+    "promoTitle": "商店新品",
+    "promoLater": "暂不",
+    "ask": {
+      "bots": "想要更多机器人吗？",
+      "theme": "想要更多主题吗？"
+    },
+    "askSub": {
+      "bots": "Ko-fi 上有新的机器人包。",
+      "theme": "Ko-fi 上有新的主题。"
     }
   },
   "bots": {
-    "subtitle": "来自机器人包（.ccbot）的对手：每个都有自己的头像、等级和风格。",
-    "empty": "还没有机器人包。请导入 .ccbot 文件。",
     "import": "导入机器人包",
-    "copyAi": "为 AI 复制格式",
-    "copied": "格式已复制。把它交给 AI 来配置你的机器人。",
-    "aiHint": "想要定制机器人？复制格式交给 AI，描述想要的棋手，再把结果保存为 .ccbot 包。",
     "remove": "移除",
     "removeConfirm": "移除“{name}”？",
     "imported": "已导入 {name}：{n} 个机器人。",
-    "importFailed": "无法导入机器人包"
+    "importFailed": "无法导入机器人包",
+    "noMatch": "没有符合筛选条件的机器人。",
+    "packs": "机器人合集（导入）",
+    "filter": {
+      "pack": "合集",
+      "any": "全部",
+      "style": "风格",
+      "elo": "等级分",
+      "search": "搜索"
+    }
   }
 }

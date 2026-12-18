@@ -17,8 +17,7 @@
     "academy": "アカデミー",
     "themes": "テーマ",
     "settings": "設定",
-    "archive": "棋譜庫",
-    "bots": "ボット"
+    "archive": "棋譜庫"
   },
   "common": {
     "retry": "再試行",
@@ -48,7 +47,9 @@
     "first": "最初の手",
     "prev": "前の手",
     "next": "次の手",
-    "last": "最後の手"
+    "last": "最後の手",
+    "play": "Play",
+    "pause": "Pause"
   },
   "play": {
     "tab": {
@@ -57,7 +58,7 @@
       "tournaments": "トーナメント"
     },
     "moves": "指し手",
-    "vsEngine": "Stockfish と対局",
+    "vsEngine": "ボットと対戦",
     "engine": "エンジン",
     "you": "あなた",
     "newGame": "新規対局",
@@ -121,18 +122,6 @@
     "bot": {
       "label": "対戦ボット",
       "none": "標準エンジン"
-    },
-    "level": {
-      "title": "あなたの強さは？",
-      "intro": "開始レベルを選んでください。対局設定でいつでも変更できます。すでにElo（レーティング）がある場合は下に入力してください。",
-      "beginner": "初心者",
-      "casual": "たまに指す",
-      "club": "クラブレベル",
-      "strong": "強豪",
-      "custom": "すでにEloがある",
-      "customHint": "{min} から {max} の間",
-      "skip": "スキップ",
-      "useCustom": "自分のEloを使う"
     }
   },
   "archive": {
@@ -178,7 +167,10 @@
     "broadcastText": "Lichess Broadcasts のトーナメント対局（CC BY-SA 4.0）：1か月につき1ファイル、1～30 MB。対局は一手ずつ検証され、元のファイルはそのまま保存されます。",
     "month": "月",
     "download": "ダウンロード",
-    "imported": "{month}：{games} 局をインポートしました（無効または標準チェスでないため {skipped} 局をスキップ）。"
+    "imported": "{month}：{games} 局をインポートしました（無効または標準チェスでないため {skipped} 局をスキップ）。",
+    "cancel": "Cancel",
+    "curated": "Famous games (included)",
+    "curatedLicence": "Public domain"
   },
   "training": {
     "subtitle": "オープニングの練習とパズル: すべてこの端末内で動作します。",
@@ -547,7 +539,8 @@
       "guideFields": "format（1 であること）、id、name、version（1.0.0）、author、license、description。そのあとに board や pieces を記述します。\nboard.view.tilt：カメラの傾き（度）。0 が真上で、0 より大きいと本物の 3D シーンで描画されます。board.lighting：露出、environment（反射）、キーライトとフィルライトの色。board.scene：背景。board.frame：マス単位の幅、塗り、ベベル、グロー。board.squares.light / dark：色、グラデーションまたはテクスチャに加え、光沢、ベベル、グリッド。board.highlights：fill / ring / glow のスタイルと色。board.ambient：スイープ、パーティクル、ビネット。\npieces.model：白と黒のマテリアルを持つ 3D のスタントン型の駒。または pieces.source：{piece}（wK、bQ…）を含み、必要に応じて {res}（1x、2x、4x）も含むパスパターンで指定する画像スプライトと、baseSize、scale、anchor、offsetY、frames。どちらの形式も shadow、idle（float / breathe / glow / frames）、motion（slide / arc / hop、easing、lift、squash、trail、impact）、capture（fade / burst / shatter / dissolve）に対応します。",
       "guide3dTitle": "3D テーマの作り方（スタジオでは作れません）",
       "guide3d": "本物の 3D は組み込み済みです。テーマが pieces.model を使うか、盤の tilt が 0 より大きい場合、アプリは遠近カメラ、ライト、影、反射を備えた本物の WebGL シーンを描画します。\n1. プロシージャル駒。theme.json で pieces.model にオブジェクトを設定します。style は staunton、白と黒のマテリアル、必要なら scale を指定します。マテリアルには color、metalness、roughness、clearcoat、transmission（ガラス）、ior、emissive、emissiveIntensity、opacity を指定できます。磨いた金：metalness 1、roughness 0.2。ガラス：transmission 0.9、roughness 0.05。象牙：roughness 0.3、clearcoat 0.6。\n2. シーン。board.view.tilt（0～65 度）で、カメラが真上からどれだけ傾くかを決めます。board.lighting は露出、反射、キーライトとフィルライトの色を設定します。マス目、フレーム、光沢は用意したものから作られます。継ぎ目のないマスのテクスチャを 1024 px で2枚（明るいマスと暗いマス）、フレーム用に1枚描いてください。\n3. アニメーション：pieces.idle、pieces.motion（slide、arc、hop、トレイルとインパクトリング付き）、pieces.capture（fade、burst、shatter、dissolve）、board.ambient（パーティクル、光のスイープ）、board.frame.glow。\n4. 自作モデルの駒（Blender など任意の 3D ツール）：12 種類の駒を、同じカメラから透過画像として 1024、512、256 px でレンダリングし、pieces/4x、pieces/2x、pieces/1x に wP、wN、wB、wR、wQ、wK、bP … bK という名前で保存します。pieces.source を pieces/{res}/{piece}.webp に、resolutions を [\"1x\",\"2x\",\"4x\"] に、baseSize を 256 に設定し、anchor.y は画像内で駒の足元がある位置にします。影は焼き込まないでください。駒は 3D シーン内でビルボードとして立ち、やわらかい影が付きます。アニメーションする駒は、駒ごとにフレームを横一列に並べたストリップを1枚レンダリングし、pieces.frames を設定して pieces.idle.style を frames にします。\n5. フォルダの中身を ZIP にし（theme.json はサブフォルダの中ではなく、アーカイブのルートに置きます）、拡張子を .cctheme に変えて取り込みます。問題があれば、取り込み時に正確に知らせてくれます。\n制限：アーカイブは 1 つにつき 64 MB、画像は 8192 px・36 メガピクセルまで、png / webp / jpg / svg のみ。独自の 3D メッシュ（glTF）とシェーダーは形式 1 には含まれません。メッシュローダーには専用のセキュリティレビューが必要なため、現時点ではプロシージャルなスタントンモデルとスプライトのみ受け付けます。"
-    }
+    },
+    "tapHint": "Tap a card to see its animations."
   },
   "settings": {
     "appearance": "外観",
@@ -913,7 +906,6 @@
   "language": {
     "choose": "言語を選択",
     "chooseHint": "言語は一度ダウンロードすれば、その後はオフラインで使えます。",
-    "offlineHint": "オフラインです：英語とインストール済みの言語のみ表示されます。",
     "download": "ダウンロード",
     "downloading": "ダウンロード中…",
     "failed": "言語をインストールできませんでした：{error}"
@@ -1300,21 +1292,33 @@
     "latest": {
       "theme": "最新テーマ",
       "bots": "最新ボットパック",
-      "botsText": "ボットパックは近日登場。",
-      "themeText": "ボットパックは近日登場。",
       "open": "Ko-fiで見る"
+    },
+    "promoTitle": "ストアの新着",
+    "promoLater": "今はしない",
+    "ask": {
+      "bots": "ボットをもっと？",
+      "theme": "テーマをもっと？"
+    },
+    "askSub": {
+      "bots": "Ko-fi に新しいボットパックが登場。",
+      "theme": "Ko-fi に新しいテーマが登場。"
     }
   },
   "bots": {
-    "subtitle": "ボットパック（.ccbot）の対戦相手。顔・強さ・棋風はそれぞれ異なります。",
-    "empty": "ボットパックはまだありません。.ccbotファイルを読み込んでください。",
     "import": "ボットパックを読み込む",
-    "copyAi": "AI用にフォーマットをコピー",
-    "copied": "フォーマットをコピーしました。AIに渡してボットを設定してもらいましょう。",
-    "aiHint": "専用ボットがほしい場合は、フォーマットをAIに渡して希望の棋士を説明し、結果を.ccbotパックとして保存します。",
     "remove": "削除",
     "removeConfirm": "「{name}」を削除しますか？",
     "imported": "{name} を読み込みました：{n}体。",
-    "importFailed": "ボットパックを読み込めませんでした"
+    "importFailed": "ボットパックを読み込めませんでした",
+    "noMatch": "フィルターに一致するボットがありません。",
+    "packs": "ボットパック（インポート）",
+    "filter": {
+      "pack": "パック",
+      "any": "すべて",
+      "style": "スタイル",
+      "elo": "Elo",
+      "search": "検索"
+    }
   }
 }
