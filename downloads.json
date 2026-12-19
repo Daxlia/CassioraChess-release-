@@ -5,9 +5,9 @@
       "id": "windows",
       "label": "Windows",
       "file": "CaissoraChess_0.1.0_x64-setup.exe",
-      "url": "",
-      "sha256": "",
-      "size": 0
+      "url": "https://github.com/Daxlia/CassioraChess-release-/releases/download/v0.1.0/CaissoraChess_0.1.0_x64-setup.exe",
+      "sha256": "ac546b6dc85f4e13f9763727a3eae097c84c226ca16495480fa05d13722a0625",
+      "size": 82139910
     },
     {
       "id": "linux-appimage",
