@@ -13,9 +13,9 @@
       "id": "linux-appimage",
       "label": "Linux AppImage",
       "file": "CaissoraChess_0.1.0_amd64.AppImage",
-      "url": "",
-      "sha256": "",
-      "size": 0
+      "url": "https://github.com/Daxlia/CassioraChess-release-/releases/download/v0.1.0/CaissoraChess_0.1.0_amd64.AppImage",
+      "sha256": "95c9df12fff083aab353b3c65c14ecd4633297f66784f69e49afa0c5bbfd8f7a",
+      "size": 168303096
     },
     {
       "id": "linux-deb",
