@@ -21,9 +21,9 @@
       "id": "linux-deb",
       "label": "Linux deb",
       "file": "CaissoraChess_0.1.0_amd64.deb",
-      "url": "",
-      "sha256": "",
-      "size": 0
+      "url": "https://github.com/Daxlia/CassioraChess-release-/releases/download/v0.1.0/CaissoraChess_0.1.0_amd64.deb",
+      "sha256": "c35b619ed04daa0b7da3dd33ce37a3b7f21e57709b3062efa4aa06f46c48b7d0",
+      "size": 91725454
     },
     {
       "id": "android",
