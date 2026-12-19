@@ -29,9 +29,9 @@
       "id": "android",
       "label": "Android",
       "file": "CaissoraChess-app-universal-release.apk",
-      "url": "",
-      "sha256": "",
-      "size": 0
+      "url": "https://github.com/Daxlia/CassioraChess-release-/releases/download/v0.1.0/CaissoraChess-app-universal-release.apk",
+      "sha256": "7e41234430e9499b93499e87b37c477d37421e6ed76f7240c53f88ae9cd57216",
+      "size": 178359290
     }
   ]
 }
