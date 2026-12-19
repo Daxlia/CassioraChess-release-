@@ -1,9 +1,37 @@
 {
   "version": "0.1.0",
   "items": [
-    { "id": "windows", "label": "Windows", "file": "CaissoraChess_0.1.0_x64-setup.exe", "url": "", "sha256": "", "size": 0 },
-    { "id": "linux-appimage", "label": "Linux AppImage", "file": "CaissoraChess_0.1.0_amd64.AppImage", "url": "", "sha256": "", "size": 0 },
-    { "id": "linux-deb", "label": "Linux deb", "file": "CaissoraChess_0.1.0_amd64.deb", "url": "", "sha256": "", "size": 0 },
-    { "id": "android", "label": "Android", "file": "CaissoraChess-app-universal-release.apk", "url": "", "sha256": "", "size": 0 }
+    {
+      "id": "windows",
+      "label": "Windows",
+      "file": "CaissoraChess_0.1.0_x64-setup.exe",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    },
+    {
+      "id": "linux-appimage",
+      "label": "Linux AppImage",
+      "file": "CaissoraChess_0.1.0_amd64.AppImage",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    },
+    {
+      "id": "linux-deb",
+      "label": "Linux deb",
+      "file": "CaissoraChess_0.1.0_amd64.deb",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    },
+    {
+      "id": "android",
+      "label": "Android",
+      "file": "CaissoraChess-app-universal-release.apk",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    }
   ]
 }
