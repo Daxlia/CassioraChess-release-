@@ -28,10 +28,10 @@
       "p.long": "classica", "p.blitz": "blitz", "p.easy": "facile", "p.hard": "difficile",
       "d.kick": "Scarica", "d.h2": "Un installer per sistema.", "d.sub": "Nessuna registrazione. Ogni file ha il suo codice SHA256 per verificarlo.",
       "l.kick": "Trasparenza", "l.h2": "Cosa c'è sotto il cofano.", "l.note": "Il codice sorgente è disponibile su richiesta aprendo una issue nel repository.",
-      "foot": "Gratis, offline, senza pubblicità.", "d.issue": "Problema noto: le aperture extra scaricate dall'app non compaiono ancora. La correzione arriva a gennaio.", "l.pieces": "Pezzi cburnett", "l.puz": "Puzzle e aperture Lichess", "l.av": "Avatar dei bot",
+      "foot": "Gratis, offline, senza pubblicità.", "d.issue": "Problema noto: le aperture extra scaricate dall'app non compaiono ancora. La correzione arriva a gennaio.", "d.issue2": "Problema noto: su alcuni PC Windows il motore può fermarsi nelle partite motore contro motore, con l'errore \"engine process exited\". La correzione arriva a gennaio.", "l.pieces": "Pezzi cburnett", "l.puz": "Puzzle e aperture Lichess", "l.av": "Avatar dei bot",
       soon: "In arrivo", get: "Scarica", copy: "Copia SHA256", copied: "Copiato", err: "Non riesco a leggere l'elenco dei file. Riprova più tardi.", ver: "Versione",
       plat: { windows: "Windows 10/11 (64 bit)", "linux-appimage": "Linux, AppImage", "linux-deb": "Linux, Debian/Ubuntu (.deb)", android: "Android (APK)" },
-      cmd: ["Dxf7 lascia il pezzo in presa: l'alfiere non è più difesso.", "Hai perso un matto in due: Dh5+ e poi Dxf7.", "Il cavallo in e5 attaccava re e torre insieme.", "La pedina in a7 poteva promuovere subito."],
+      cmd: ["Dxf7 lascia il pezzo in presa: l'alfiere non lo difende più.", "Hai perso un matto in due: Dh5+ e poi Dxf7.", "Il cavallo in e5 attaccava re e torre insieme.", "Il pedone in a7 poteva promuovere subito."],
       state: ["analisi", "ragiono", "controllo"], badge: ["Nessun account", "Nessun tracciamento", "Funziona offline", "Nessuna pubblicità"]
     },
     en: {
@@ -56,7 +56,7 @@
       "p.long": "classical", "p.blitz": "blitz", "p.easy": "easy", "p.hard": "hard",
       "d.kick": "Download", "d.h2": "One installer per system.", "d.sub": "No sign-up. Every file comes with its SHA256 so you can verify it.",
       "l.kick": "Transparency", "l.h2": "What's under the hood.", "l.note": "Source code is available on request: open an issue in the repository.",
-      "foot": "Free, offline, no ads.", "d.issue": "Known issue: extra openings downloaded in the app do not show up yet. The fix arrives in January.", "l.pieces": "cburnett pieces", "l.puz": "Lichess puzzles and openings", "l.av": "Bot avatars",
+      "foot": "Free, offline, no ads.", "d.issue": "Known issue: extra openings downloaded in the app do not show up yet. The fix arrives in January.", "d.issue2": "Known issue: on some Windows PCs the engine can stop in engine vs engine games, with the error \"engine process exited\". The fix arrives in January.", "l.pieces": "cburnett pieces", "l.puz": "Lichess puzzles and openings", "l.av": "Bot avatars",
       soon: "Coming soon", get: "Download", copy: "Copy SHA256", copied: "Copied", err: "Could not read the file list. Try again later.", ver: "Version",
       plat: { windows: "Windows 10/11 (64-bit)", "linux-appimage": "Linux, AppImage", "linux-deb": "Linux, Debian/Ubuntu (.deb)", android: "Android (APK)" },
       cmd: ["Qxf7 leaves the piece hanging: the bishop no longer protects it.", "You missed mate in two: Qh5+ then Qxf7.", "The knight on e5 forked king and rook.", "The a7 pawn could have promoted right away."],
@@ -69,14 +69,17 @@
   function applyLang() {
     document.documentElement.dataset.lang = lang; document.documentElement.lang = lang;
     $$("[data-i]").forEach((el) => { const v = T[lang][el.dataset.i]; if (v) el.textContent = v; });
-    renderDownloads(); startCmd(); startBadge();
+    renderDownloads(); startCmd(); startBadge(); renderMarquee(); renderRail();
   }
   $("#lang").addEventListener("click", () => { lang = lang === "it" ? "en" : "it"; try { localStorage.setItem("cc-lang", lang); } catch { /* ok */ } applyLang(); });
 
   /* ---------- marquee ---------- */
-  const words = ["Stockfish 19", "400 a 2600 Elo", "13 bot", "33 lezioni", "Scacchiera 3D", "Puzzle Lichess", "13 lingue", "Windows", "Linux", "Android", "Offline", "Nessuna pubblicità"];
-  const track = $("#track"); const seg = words.map((w) => `<span>${w}</span>`).join(""); track.innerHTML = seg + seg + seg + seg;
-
+  const WORDS = {
+    it: ["Stockfish 19", "400 a 2600 Elo", "13 bot", "33 lezioni", "Scacchiera 3D", "Puzzle Lichess", "13 lingue", "Windows", "Linux", "Android", "Offline", "Nessuna pubblicità"],
+    en: ["Stockfish 19", "400 to 2600 Elo", "13 bots", "33 lessons", "3D board", "Lichess puzzles", "13 languages", "Windows", "Linux", "Android", "Offline", "No ads"]
+  };
+  const track = $("#track");
+  function renderMarquee() { const seg = WORDS[lang].map((w) => `<span>${w}</span>`).join(""); track.innerHTML = seg + seg + seg + seg; }
   /* ---------- bento: lista bot che si riordina da sola ---------- */
   const bots = [["Leo", 400, "leo"], ["Walter", 500, "walter"], ["Priya", 600, "priya"], ["Ruth", 700, "ruth"], ["Tomek", 800, "tomek"], ["Ines", 1200, "ines"], ["Lukas", 1400, "lukas"], ["Yuki", 1650, "yuki"], ["Omar", 1800, "omar"], ["Camila", 2000, "camila"], ["Viktor", 2200, "viktor"], ["Amara", 2400, "amara"], ["Sven", 2600, "sven"]];
   const list = $("#botList"); let order = bots.slice(0, 4).map((_, i) => i * 3 % bots.length);
@@ -105,8 +108,11 @@
     next();
   }
   /* ---------- lezioni e lingue ---------- */
-  const lessons = ["Scacco matto", "Forchette", "Principi d'apertura", "Pedoni", "Torre e alfiere", "Il cavallo", "La donna", "Arrocco", "En passant", "Inchiodature", "Attacchi di scoperta", "Matto in uno", "Stallo", "Infilata", "Doppio attacco", "Matto in due"];
-  $("#rail").innerHTML = [...lessons, ...lessons].map((l) => `<span>${l}</span>`).join("");
+  const LESSONS = {
+    it: ["Scacco matto", "Forchette", "Principi d'apertura", "Pedoni", "Torre e alfiere", "Il cavallo", "La donna", "Arrocco", "En passant", "Inchiodature", "Attacchi di scoperta", "Matto in uno", "Stallo", "Infilata", "Doppio attacco", "Matto in due"],
+    en: ["Checkmate", "Forks", "Opening principles", "Pawns", "Rook and bishop", "The knight", "The queen", "Castling", "En passant", "Pins", "Discovered attacks", "Mate in one", "Stalemate", "Skewers", "Double attack", "Mate in two"]
+  };
+  function renderRail() { $("#rail").innerHTML = [...LESSONS[lang], ...LESSONS[lang]].map((l) => `<span>${l}</span>`).join(""); }
   const names = ["Italiano", "English", "Fran\u00e7ais", "Espa\u00f1ol", "Deutsch", "Portugu\u00eas", "\u0420\u0443\u0441\u0441\u043a\u0438\u0439", "Polski", "\u4e2d\u6587", "\u65e5\u672c\u8a9e", "\ud55c\uad6d\uc5b4", "T\u00fcrk\u00e7e", "Nederlands"];
   const lg = $("#langs"); lg.innerHTML = names.map((n) => `<span>${n}</span>`).join(""); const lspans = $$("span", lg); let li = 0;
   if (!reduce) setInterval(() => { lspans[li % lspans.length].classList.remove("on"); li++; lspans[li % lspans.length].classList.add("on"); }, 900); else lspans[0].classList.add("on");
